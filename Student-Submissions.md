@@ -4,7 +4,7 @@
 
 ### Issues
 
-*
+* https://github.com/lk-geimfari/awesomo/issues/101
 *
 *
 *
@@ -12,7 +12,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/lk-geimfari/awesomo/pull/125
 1. 
 1. 
 1. 
@@ -20,7 +20,7 @@
 
 ### Blog Posts
 
-1. 
+1. Soon 👀 
 1. 
 1. 
 1. 
