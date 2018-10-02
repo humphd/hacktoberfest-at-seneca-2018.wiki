@@ -28,3 +28,7 @@ This is a list of open source projects that our community thinks might be intere
 ## Aviation
 
 * Stratux: https://github.com/cyoung/stratux - Aviation weather and traffic receiver based on RTL-SDR.  Raspberry Pi, Web Based app.
+
+## Social Causes, Technologies
+
+* https://blog.github.com/2018-10-02-join-the-social-impact-hacktoberfest-challenge/ - GitHub's list of repos, projects with a social dimension for Hacktoberfest.
