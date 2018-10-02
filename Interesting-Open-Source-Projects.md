@@ -1,0 +1,18 @@
+This is a list of open source projects that our community thinks might be interesting to other students.  If you find an open source project on GitHub that you like, and you want to make others aware of it, throw some info below.
+
+## Editors
+
+* Visual Studio Code: https://github.com/Microsoft/vscode.  Mostly written in TypeScript (very close to JavaScript), HTML, and CSS.
+* Neovim: https://github.com/neovim/neovim. A fork of Vim written in VimScript and C
+* Xi: https://github.com/xi-editor/xi-editor. Google's Rust-based text editor project.  Written in Rust.
+
+## Browsers
+
+* Brave: https://github.com/brave/brave-browser. A fork of Chrome focused on privacy.  Written in C++, JavaScript, CSS, HTML.
+* Mozilla Focus (iOS): https://github.com/mozilla-mobile/focus-ios. Mostly written in Swift.
+* Mozilla's Developer Tools: https://github.com/devtools-html. Web based dev tools from Firefox.  React, JS, CSS.
+
+## Distributed Systems
+
+* Inter Planetary File System: https://github.com/ipfs.  A peer-to-peer file system written in Go, JS, and other languages.
+* DAT Project: https://github.com/datproject. Distributed Web tools.  JS, CSS.
