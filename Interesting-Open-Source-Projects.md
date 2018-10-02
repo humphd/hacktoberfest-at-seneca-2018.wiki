@@ -6,6 +6,10 @@ This is a list of open source projects that our community thinks might be intere
 * Neovim: https://github.com/neovim/neovim. A fork of Vim written in VimScript and C
 * Xi: https://github.com/xi-editor/xi-editor. Google's Rust-based text editor project.  Written in Rust.
 
+## Android
+
+* [List of open source Android apps](https://blog.aritraroy.in/20-awesome-open-source-android-apps-to-boost-your-development-skills-b62832cf0fa4)
+
 ## Browsers
 
 * Brave: https://github.com/brave/brave-browser. A fork of Chrome focused on privacy.  Written in C++, JavaScript, CSS, HTML.
@@ -16,3 +20,7 @@ This is a list of open source projects that our community thinks might be intere
 
 * Inter Planetary File System: https://github.com/ipfs.  A peer-to-peer file system written in Go, JS, and other languages.
 * DAT Project: https://github.com/datproject. Distributed Web tools.  JS, CSS.
+
+## Gaming
+
+* Cockatrice: https://github.com/Cockatrice/Cockatrice - A cross-platform virtual tabletop for multiplayer card games.  Written in C++
