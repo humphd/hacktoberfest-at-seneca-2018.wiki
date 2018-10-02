@@ -24,3 +24,7 @@ This is a list of open source projects that our community thinks might be intere
 ## Gaming
 
 * Cockatrice: https://github.com/Cockatrice/Cockatrice - A cross-platform virtual tabletop for multiplayer card games.  Written in C++
+
+## Aviation
+
+* Stratux: https://github.com/cyoung/stratux - Aviation weather and traffic receiver based on RTL-SDR.  Raspberry Pi, Web Based app.
