@@ -620,7 +620,7 @@
 
 ### Issues
 
-*
+* https://github.com/joshghent/NodeChat/issues/11
 *
 *
 *
@@ -628,7 +628,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/joshghent/NodeChat/pull/24
 1. 
 1. 
 1. 
