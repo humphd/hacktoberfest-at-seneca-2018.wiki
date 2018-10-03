@@ -280,19 +280,19 @@
 
 
 ***
-## [@Mera](https://github.com/Mera)
+## [@Mera-Gangapersaud](https://github.com/Mera-Gangapersaud)
 
 ### Issues
 
-*
-*
+* https://github.com/sake92/hepek-examples/issues/4
+* https://github.com/kuper-adrian/pubg-royale/issues/2
 *
 *
 *
 
 ### Pull Requests
 
-1. 
+1. https://github.com/sake92/hepek-examples/pull/5
 1. 
 1. 
 1. 
