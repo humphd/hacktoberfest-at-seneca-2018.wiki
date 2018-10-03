@@ -29,6 +29,7 @@ This is a list of open source projects that our community thinks might be intere
 
 * Stratux: https://github.com/cyoung/stratux - Aviation weather and traffic receiver based on RTL-SDR.  Raspberry Pi, Web Based app.
 
-## Social Causes, Technologies
+## Social Causes, Accessibility, Code for People
 
 * https://blog.github.com/2018-10-02-join-the-social-impact-hacktoberfest-challenge/ - GitHub's list of repos, projects with a social dimension for Hacktoberfest.
+* OptiKey: https://github.com/OptiKey/OptiKey/wiki. Eye controlled keyboard, written in C#.  See this cool video on Twitter: https://twitter.com/github/status/1047509333150318593
