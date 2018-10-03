@@ -5,6 +5,7 @@ This is a list of open source projects that our community thinks might be intere
 * Visual Studio Code: https://github.com/Microsoft/vscode.  Mostly written in TypeScript (very close to JavaScript), HTML, and CSS.
 * Neovim: https://github.com/neovim/neovim. A fork of Vim written in VimScript and C
 * Xi: https://github.com/xi-editor/xi-editor. Google's Rust-based text editor project.  Written in Rust.
+* Notepad++ https://github.com/notepad-plus-plus/notepad-plus-plus. Mostly written in C++. There are also some html and Python. Many issues as well as many simple issues for starters.
 
 ## Android
 
