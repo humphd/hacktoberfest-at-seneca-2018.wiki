@@ -32,8 +32,8 @@
 
 ### Issues
 
-*
-*
+* https://github.com/jsonmc/jsonmc/issues/243
+* https://github.com/Microsoft/vscode/issues/58693
 *
 *
 *
