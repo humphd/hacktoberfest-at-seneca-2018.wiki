@@ -844,7 +844,7 @@
 
 ### Issues
 
-*
+* https://github.com/angular/material/issues/11259
 *
 *
 *
