@@ -648,7 +648,7 @@
 
 ### Issues
 
-*
+* https://github.com/mozilla-mobile/focus-ios/issues/1393
 *
 *
 *
