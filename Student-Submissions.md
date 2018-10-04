@@ -816,7 +816,7 @@
 
 ### Issues
 
-*
+* https://github.com/30-seconds/30-seconds-of-code/issues/766
 *
 *
 *
@@ -824,7 +824,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/30-seconds/30-seconds-of-code/pull/767
 1. 
 1. 
 1. 
