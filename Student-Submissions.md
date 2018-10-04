@@ -832,7 +832,7 @@
 
 ### Blog Posts
 
-1. 
+1.  https://azouprogrammingblog.wordpress.com/2018/10/04/release-0-2-blog-post-1/
 1. 
 1. 
 1. 
