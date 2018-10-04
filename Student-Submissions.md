@@ -488,7 +488,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/theelous3/asks/pull/88
 1. 
 1. 
 1. 
