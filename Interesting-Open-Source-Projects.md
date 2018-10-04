@@ -6,6 +6,7 @@ This is a list of open source projects that our community thinks might be intere
 * Neovim: https://github.com/neovim/neovim. A fork of Vim written in VimScript and C
 * Xi: https://github.com/xi-editor/xi-editor. Google's Rust-based text editor project.  Written in Rust.
 * Notepad++ https://github.com/notepad-plus-plus/notepad-plus-plus. Mostly written in C++. There are also some html and Python. Many issues as well as many simple issues for starters.
+* Wordpress's Gutenberg editor plugin https://github.com/WordPress/gutenberg - mostly written in JS.
 
 ## Android
 
