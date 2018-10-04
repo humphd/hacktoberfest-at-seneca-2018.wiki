@@ -1376,7 +1376,7 @@
 
 ### Issues
 
-*
+* https://github.com/Asiatik/codezilla/issues/87
 *
 *
 *
@@ -1384,7 +1384,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/Asiatik/codezilla/pull/168
 1. 
 1. 
 1. 
@@ -1392,7 +1392,7 @@
 
 ### Blog Posts
 
-1. 
+1. Coming Soon...
 1. 
 1. 
 1. 
