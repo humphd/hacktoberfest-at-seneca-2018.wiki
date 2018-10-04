@@ -1600,16 +1600,16 @@
 
 ### Issues
 
-*
-*
+* https://github.com/Passok11/todo-list-node-cli/issues/30
+* https://github.com/jonschlinkert/randomatic/issues/18
 *
 *
 *
 
 ### Pull Requests
 
-1. 
-1. 
+1. https://github.com/Passok11/todo-list-node-cli/pull/31
+1. https://github.com/jonschlinkert/randomatic/pull/19
 1. 
 1. 
 1. 
