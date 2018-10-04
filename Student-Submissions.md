@@ -732,27 +732,27 @@
 
 ### Issues
 
-*
-*
+* https://github.com/mukulgoyal793/HelloWorld/issues/1
+* https://github.com/damcclean/hacktoberfest-finder/issues/20
 *
 *
 *
 
 ### Pull Requests
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. https://github.com/mukulgoyal793/HelloWorld/pull/28
+2. https://github.com/damcclean/hacktoberfest-finder/pull/25
+3. 
+4. 
+5. 
 
 ### Blog Posts
 
 1. 
-1. 
-1. 
-1. 
-1. 
+2. 
+3. 
+4. 
+5. 
 
 
 ***
