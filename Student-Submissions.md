@@ -984,7 +984,7 @@
 
 ### Issues
 
-*
+* https://github.com/TheAlgorithms/Python/issues/374
 *
 *
 *
@@ -992,7 +992,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/TheAlgorithms/Python/pull/412
 1. 
 1. 
 1. 
