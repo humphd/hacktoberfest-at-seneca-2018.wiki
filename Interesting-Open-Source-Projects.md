@@ -38,3 +38,7 @@ This is a list of open source projects that our community thinks might be intere
 
 ## Streaming
 * Open Broadcaster Software - OBS. Free and open source software for video recording and live streaming. Mostly written in C++. Here is a git repo: https://github.com/obsproject
+
+## Misc
+
+* https://github.com/google/flatbuffers - Google Flatbuffers (Serializing data) Multiple language support 
