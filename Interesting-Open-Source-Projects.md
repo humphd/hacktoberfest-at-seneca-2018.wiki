@@ -37,4 +37,4 @@ This is a list of open source projects that our community thinks might be intere
 * OptiKey: https://github.com/OptiKey/OptiKey/wiki. Eye controlled keyboard, written in C#.  See this cool video on Twitter: https://twitter.com/github/status/1047509333150318593
 
 ## Streaming
-Open Broadcaster Software - OBS. Free and open source software for video recording and live streaming. Mostly written in C++. Here is a git repo: https://github.com/obsproject
+* Open Broadcaster Software - OBS. Free and open source software for video recording and live streaming. Mostly written in C++. Here is a git repo: https://github.com/obsproject
