@@ -88,7 +88,7 @@
 
 ### Issues
 
-*
+* [Adding an Easter Egg](https://github.com/lingonsaft/hacktoberfest/issues/484) / [Showing some love](https://github.com/lingonsaft/hacktoberfest/issues/486)
 *
 *
 *
@@ -96,7 +96,7 @@
 
 ### Pull Requests
 
-1. 
+1. [Added hearts Easter Egg](https://github.com/lingonsaft/hacktoberfest/pull/707)
 1. 
 1. 
 1. 
@@ -104,7 +104,7 @@
 
 ### Blog Posts
 
-1. 
+1. [First Hacktoberfest blog post!](https://wordpress.com/post/bhung6494.wordpress.com/44)
 1. 
 1. 
 1. 
