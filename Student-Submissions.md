@@ -1708,3 +1708,33 @@
 
 
 ***
+***
+## [@pooch11](https://github.com/Pooch11)
+
+### Issues
+
+* 
+*
+*
+*
+*
+
+### Pull Requests
+
+1. 
+2. 
+3. 
+4. 
+5. 
+
+### Blog Posts
+
+0. https://operationaladam.wordpress.com/2018/10/02/hacktoberfest-diving-into-spooky-code/ 
+1. 
+2. 
+3. 
+4. 
+5. 
+
+
+***
