@@ -677,7 +677,7 @@
 ### Issues
 
 * https://github.com/filerjs/filer/issues/542
-*
+* https://github.com/Asiatik/codezilla/issues/228
 *
 *
 *
