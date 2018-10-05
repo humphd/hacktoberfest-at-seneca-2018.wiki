@@ -152,7 +152,7 @@
 
 ### Pull Requests
 
-1. 
+1.  https://github.com/KamandPrompt/kamandprompt.github.io/pull/50
 1. 
 1. 
 1. 
