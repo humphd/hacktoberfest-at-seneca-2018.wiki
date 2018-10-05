@@ -676,7 +676,7 @@
 
 ### Issues
 
-*
+* https://github.com/filerjs/filer/issues/542
 *
 *
 *
@@ -684,7 +684,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/filerjs/filer/pull/543
 1. 
 1. 
 1. 
