@@ -144,7 +144,7 @@
 
 ### Issues
 
-*https://github.com/KamandPrompt/kamandprompt.github.io/issues/46
+*  https://github.com/KamandPrompt/kamandprompt.github.io/issues/46
 *
 *
 *
