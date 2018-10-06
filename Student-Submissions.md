@@ -693,7 +693,7 @@
 ### Blog Posts
 
 1. https://deepanjalidotblog.wordpress.com/2018/10/05/hacktoberfest-pr-1/
-1. 
+1. https://deepanjalidotblog.wordpress.com/2018/10/06/hacktoberfest-2018-pr-2/
 1. 
 1. 
 1. 
