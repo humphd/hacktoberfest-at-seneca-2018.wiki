@@ -564,7 +564,7 @@
 
 ### Issues
 
-*
+* https://github.com/Openarl/PathOfBuilding/issues/1184
 *
 *
 *
@@ -572,7 +572,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/Openarl/PathOfBuilding/pull/1219
 1. 
 1. 
 1. 
