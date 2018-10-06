@@ -200,7 +200,7 @@
 
 ### Issues
 
-*https://github.com/MarcosEllys/awesome-newman-html-template/issues/23
+*  https://github.com/MarcosEllys/awesome-newman-html-template/issues/23
 *
 *
 *
