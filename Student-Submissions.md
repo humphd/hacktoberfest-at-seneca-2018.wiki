@@ -636,7 +636,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://coreyjames.me/2018/10/06/hacktoberfest-week-one/
 1. 
 1. 
 1. 
