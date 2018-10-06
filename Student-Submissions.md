@@ -1153,16 +1153,16 @@
 ### Issues
 
 * https://github.com/rgehan/hacktoberfest-2k18-katas/issues/195
-*
-*
+* https://github.com/rgehan/hacktoberfest-2k18-katas/issues/228
+* https://github.com/rgehan/hacktoberfest-2k18-katas/issues/279
 *
 *
 
 ### Pull Requests
 
 1. https://github.com/rgehan/hacktoberfest-2k18-katas/pull/225
-1. 
-1. 
+1. https://github.com/rgehan/hacktoberfest-2k18-katas/pull/251
+1. https://github.com/rgehan/hacktoberfest-2k18-katas/pull/327
 1. 
 1. 
 
