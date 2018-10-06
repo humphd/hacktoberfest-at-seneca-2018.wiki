@@ -649,7 +649,7 @@
 ### Issues
 
 * https://github.com/mozilla-mobile/focus-ios/issues/1393
-*
+* https://github.com/mozilla-mobile/focus-ios/issues/1419
 *
 *
 *
