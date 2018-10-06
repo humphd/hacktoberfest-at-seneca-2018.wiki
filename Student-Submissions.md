@@ -200,7 +200,7 @@
 
 ### Issues
 
-*
+*https://github.com/MarcosEllys/awesome-newman-html-template/issues/23
 *
 *
 *
@@ -208,7 +208,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/MarcosEllys/awesome-newman-html-template/pull/29
 1. 
 1. 
 1. 
