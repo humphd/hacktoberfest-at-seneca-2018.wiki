@@ -580,7 +580,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://brettlarney.wordpress.com/2018/10/07/hacktoberfest-2018/
 1. 
 1. 
 1. 
