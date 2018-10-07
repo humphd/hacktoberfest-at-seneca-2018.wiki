@@ -1264,17 +1264,17 @@
 
 ### Issues
 
-*
-*
-*
-*
+* https://github.com/MicrosoftDocs/Virtualization-Documentation/issues/848
+* https://github.com/TheRedSpy15/Multi-Go/issues/1
+* https://github.com/TheRedSpy15/Multi-Go/issues/3
+* https://github.com/TheRedSpy15/Multi-Go/issues/5
 *
 
 ### Pull Requests
 
-1. 
-1. 
-1. 
+1. https://github.com/MicrosoftDocs/Virtualization-Documentation/pull/866
+1. https://github.com/TheRedSpy15/Multi-Go/pull/4
+1. https://github.com/TheRedSpy15/Multi-Go/pull/6
 1. 
 1. 
 
