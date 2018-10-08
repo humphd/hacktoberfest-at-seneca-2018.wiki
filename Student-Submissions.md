@@ -1280,7 +1280,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://medium.com/seanprashad/hacktoberfest-part-1-ea90f141d61b
 1. 
 1. 
 1. 
