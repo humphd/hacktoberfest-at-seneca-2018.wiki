@@ -1616,7 +1616,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://ywpark1.wordpress.com/2018/10/05/hacktoberfest-contribution-1/
 1. 
 1. 
 1. 
