@@ -60,7 +60,7 @@
 
 ### Issues
 
-*
+* Not required for new features 
 *
 *
 *
@@ -68,7 +68,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/SwifterSwift/SwifterSwift/pull/578
 1. 
 1. 
 1. 
@@ -76,7 +76,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://medium.com/@alexei.kozachenko/swifterswift-a7db62e51e76
 1. 
 1. 
 1. 
