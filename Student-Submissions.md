@@ -788,7 +788,7 @@
 
 ### Issues
 
-*
+1. No issue required for editing a existing localization.
 *
 *
 *
@@ -796,19 +796,19 @@
 
 ### Pull Requests
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. https://github.com/adobe/brackets/pull/14559
+2. 
+3. 
+4. 
+5. 
 
 ### Blog Posts
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. http://ruihui.me/OSD600/2018/10/08/first-pull-request-for-hacktoberfest/
+2. 
+3. 
+4. 
+5. 
 
 
 ***
