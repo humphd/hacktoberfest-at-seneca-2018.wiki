@@ -1364,7 +1364,7 @@
 
 ### Blog Posts
 
-1. https://wordpress.com/post/whilenotzero.wordpress.com/246
+1. https://whilenotzero.wordpress.com/2018/10/08/hacktoberfest-pt-1/
 1. 
 1. 
 1. 
