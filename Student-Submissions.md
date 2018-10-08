@@ -1392,7 +1392,7 @@
 
 ### Blog Posts
 
-1. Coming Soon...
+1. https://stephentopensource.wordpress.com/2018/10/08/release-0-2-1/
 1. 
 1. 
 1. 
