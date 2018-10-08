@@ -396,24 +396,24 @@
 
 ### Issues
 
-*
-*
+*https://github.com/bhavinjawade/Web-Image-Editor/issues/1
+*https://github.com/bhavinjawade/Web-Image-Editor/issues/4
 *
 *
 *
 
 ### Pull Requests
 
-1. 
-1. 
+1. https://github.com/bhavinjawade/Web-Image-Editor/pull/3
+1. https://github.com/bhavinjawade/Web-Image-Editor/pull/5
 1. 
 1. 
 1. 
 
 ### Blog Posts
 
-1. 
-1. 
+1. Tomorrow
+1. Tomorrow
 1. 
 1. 
 1. 
