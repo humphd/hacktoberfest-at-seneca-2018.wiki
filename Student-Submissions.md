@@ -384,7 +384,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://pengqu.wordpress.com/2018/10/08/hacktoberfest-at-seneca-2018-1/
 1. 
 1. 
 1. 
