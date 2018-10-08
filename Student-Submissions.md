@@ -364,11 +364,11 @@
 
 
 ***
-## [@Peng](https://github.com/Peng)
+## [@Peng](https://github.com/Peng-Qu)
 
 ### Issues
 
-*
+* https://github.com/KaisuoLu/ShowTune/issues/1
 *
 *
 *
@@ -376,7 +376,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/KaisuoLu/ShowTune/pull/3
 1. 
 1. 
 1. 
