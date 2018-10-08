@@ -1208,7 +1208,7 @@
 
 ### Issues
 
-*
+* https://github.com/hanss314/PyDanmaku/issues/4
 *
 *
 *
@@ -1216,7 +1216,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/hanss314/PyDanmaku/pull/8
 1. 
 1. 
 1. 
@@ -1224,7 +1224,7 @@
 
 ### Blog Posts
 
-1. 
+1. http://robplusplus.blogspot.com/2018/10/hacktoberfest-pr-1.html
 1. 
 1. 
 1. 
