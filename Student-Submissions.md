@@ -396,8 +396,8 @@
 
 ### Issues
 
-*https://github.com/bhavinjawade/Web-Image-Editor/issues/1
-*https://github.com/bhavinjawade/Web-Image-Editor/issues/4
+* https://github.com/bhavinjawade/Web-Image-Editor/issues/1
+* https://github.com/bhavinjawade/Web-Image-Editor/issues/4
 *
 *
 *
