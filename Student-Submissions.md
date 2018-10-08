@@ -20,7 +20,7 @@
 
 ### Blog Posts
 
-1. Soon 👀 
+1. https://stuartcrust.com/2018/10/hacktoberfest---week-one/
 1. 
 1. 
 1. 
