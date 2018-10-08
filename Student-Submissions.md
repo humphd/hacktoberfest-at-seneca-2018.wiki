@@ -1348,7 +1348,7 @@
 
 ### Issues
 
-*
+* https://github.com/jsonmc/jsonmc/issues/232
 *
 *
 *
@@ -1356,7 +1356,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/jsonmc/jsonmc/commit/0b34cd1d7c99c103c4af4e041489a9fe9494fa63
 1. 
 1. 
 1. 
