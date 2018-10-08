@@ -508,7 +508,7 @@
 
 ### Issues
 
-*
+*https://github.com/vot/dbclone/issues/5
 *
 *
 *
