@@ -256,7 +256,7 @@
 
 ### Issues
 
-*
+* https://github.com/gopalgoel19/gopalgoel19.github.io/issues/3
 *
 *
 *
@@ -264,7 +264,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/gopalgoel19/gopalgoel19.github.io/pull/8
 1. 
 1. 
 1. 
