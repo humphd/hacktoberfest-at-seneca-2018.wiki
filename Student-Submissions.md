@@ -412,8 +412,8 @@
 
 ### Blog Posts
 
-1. Tomorrow
-1. Tomorrow
+1. http://compileofcrap.com/OSD600/3.html
+1. http://compileofcrap.com/OSD600/4.html
 1. 
 1. 
 1. 
