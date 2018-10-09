@@ -872,7 +872,7 @@
 
 ### Issues
 
-*
+* [Add monthly event repeat type based on weekday](https://github.com/pyrox18/SchedulerBot/issues/1)
 *
 *
 *
@@ -880,7 +880,7 @@
 
 ### Pull Requests
 
-1. 
+1. [Fix Issue #1 Add new monthly event repeat type `MonthlyWeekday`](https://github.com/pyrox18/SchedulerBot/pull/5)
 1. 
 1. 
 1. 
@@ -888,7 +888,7 @@
 
 ### Blog Posts
 
-1. 
+1. [First Hacktoberfest Contribution](https://jespiritutech.wordpress.com/2018/10/08/first-hacktoberfest-contribution/)
 1. 
 1. 
 1. 
