@@ -1125,7 +1125,7 @@
 ### Issues
 
 * https://github.com/jsonmc/jsonmc/issues/787
-*
+* https://github.com/gitpoint/git-point/issues/439
 *
 *
 *
