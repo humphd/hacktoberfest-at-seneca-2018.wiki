@@ -1328,7 +1328,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/dereknguyen269/ruby_letters/pull/18
 1. 
 1. 
 1. 
