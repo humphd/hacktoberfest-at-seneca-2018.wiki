@@ -1432,19 +1432,19 @@
 
 ### Issues
 
-*
-*
+* https://github.com/jsonmc/jsonmc/issues/826#issue-368331255
+* https://github.com/jsonmc/jsonmc/issues/824#issue-368318688
 *
 *
 *
 
 ### Pull Requests
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. https://github.com/jsonmc/jsonmc/pull/829#issue-221542888
+2. 
+3. 
+4. 
+5. 
 
 ### Blog Posts
 
