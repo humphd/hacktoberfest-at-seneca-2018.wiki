@@ -1068,7 +1068,7 @@
 
 ### Issues
 
-*
+* https://github.com/Showndarya/Hacktoberfest/issues/337
 *
 *
 *
@@ -1076,7 +1076,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/Showndarya/Hacktoberfest/pull/345
 1. 
 1. 
 1. 
@@ -1084,7 +1084,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://medium.com/@matt.t.phan/hacktoberfest-pt-1-bffd4f5a716e
 1. 
 1. 
 1. 
