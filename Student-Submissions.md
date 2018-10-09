@@ -1404,7 +1404,7 @@
 
 ### Issues
 
-*
+* https://github.com/avjinder/Minimal-Todo/issues/98
 *
 *
 *
@@ -1412,7 +1412,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/avjinder/Minimal-Todo/pull/99
 1. 
 1. 
 1. 
