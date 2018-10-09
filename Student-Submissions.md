@@ -1140,7 +1140,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://wordpress.com/post/hudascoding.wordpress.com/75
 1. 
 1. 
 1. 
