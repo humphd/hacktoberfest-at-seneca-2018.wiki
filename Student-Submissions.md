@@ -228,7 +228,7 @@
 
 ### Issues
 
-*
+* https://github.com/borgbackup/borg/issues/3561
 *
 *
 *
@@ -236,7 +236,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/borgbackup/borg/pull/4105
 1. 
 1. 
 1. 
@@ -244,7 +244,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://joshuablog716228556.wordpress.com/2018/10/09/release-0-2-hacktoberfest/
 1. 
 1. 
 1. 
