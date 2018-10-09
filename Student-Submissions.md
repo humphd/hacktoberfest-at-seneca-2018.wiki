@@ -164,7 +164,7 @@
 1. 
 1. 
 1. 
-1. 
+1.
 
 
 ***
@@ -928,7 +928,7 @@
 
 ### Issues
 
-*
+* https://github.com/falko-org/Falko/issues/336 (blocked waiting for response from maintainer)
 *
 *
 *
@@ -936,7 +936,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/falko-org/Falko/pull/341
 1. 
 1. 
 1. 
