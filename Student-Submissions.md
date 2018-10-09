@@ -1320,7 +1320,7 @@
 
 ### Issues
 
-*https://github.com/dereknguyen269/ruby_letters/issues/4
+* https://github.com/dereknguyen269/ruby_letters/issues/4
 *
 *
 *
