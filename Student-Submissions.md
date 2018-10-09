@@ -200,7 +200,7 @@
 
 ### Issues
 
-*  https://github.com/MarcosEllys/awesome-newman-html-template/issues/23
+*  https://github.com/Showndarya/Hacktoberfest/issues/481
 *
 *
 *
@@ -208,7 +208,7 @@
 
 ### Pull Requests
 
-1. https://github.com/MarcosEllys/awesome-newman-html-template/pull/29
+1. https://github.com/Showndarya/Hacktoberfest/pull/489
 1. 
 1. 
 1. 
