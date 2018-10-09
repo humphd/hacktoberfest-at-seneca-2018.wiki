@@ -1448,11 +1448,11 @@
 
 ### Blog Posts
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. https://thanhnguyen105337150.wordpress.com/2018/10/09/osd600-release-0-2-part-1/
+2. 
+3. 
+4. 
+5. 
 
 
 ***
