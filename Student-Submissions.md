@@ -116,7 +116,7 @@
 
 ### Issues
 
-*
+* [Add a new function removeSpecialCharacters](https://github.com/rgehan/hacktoberfest-2k18-katas/issues/478)
 *
 *
 *
@@ -124,7 +124,7 @@
 
 ### Pull Requests
 
-1. 
+1. [Created function getWordCount](https://github.com/rgehan/hacktoberfest-2k18-katas/pull/477)
 1. 
 1. 
 1. 
@@ -132,7 +132,7 @@
 
 ### Blog Posts
 
-1. 
+1. [Hacktoberfest First Pull Request](https://wordpress.com/post/shawnblog1.wordpress.com/107)
 1. 
 1. 
 1. 
