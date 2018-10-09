@@ -340,7 +340,7 @@
 
 ### Issues
 
-* [(re-used) appendFile test that reveals bug](https://github.com/filerjs/filer/issues/463)
+* [(re-used) appendFile test that reveals bug](https://github.com/filerjs/filer/issues/463). for more info see [here](https://github.com/filerjs/filer/pull/494).
 *
 *
 *
