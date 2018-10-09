@@ -1721,7 +1721,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/cmangos/mangos-tbc/pull/250 
 2. 
 3. 
 4. 
@@ -1730,7 +1730,7 @@
 ### Blog Posts
 
 0. https://operationaladam.wordpress.com/2018/10/02/hacktoberfest-diving-into-spooky-code/ 
-1. 
+1. https://operationaladam.wordpress.com/2018/10/09/hacktoberfest-update/
 2. 
 3. 
 4. 
