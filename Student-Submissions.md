@@ -272,7 +272,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://markkrutikopensource.wordpress.com/2018/10/09/writing-my-first-readme-file/
 1. 
 1. 
 1. 
