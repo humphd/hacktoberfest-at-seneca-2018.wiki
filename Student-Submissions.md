@@ -900,7 +900,7 @@
 
 ### Issues
 
-*
+* https://github.com/zen-audio-player/zen-audio-player.github.io/issues/293
 *
 *
 *
@@ -908,11 +908,11 @@
 
 ### Pull Requests
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. https://github.com/zen-audio-player/zen-audio-player.github.io/pull/296
+2. 
+3. 
+4. 
+5. 
 
 ### Blog Posts
 
