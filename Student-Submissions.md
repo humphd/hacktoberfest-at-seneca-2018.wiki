@@ -1818,7 +1818,7 @@
 
 ### Blog Posts
 
-1. (In-progress) 
+1. https://joshuajadulco.wordpress.com/2018/10/09/1st-pr-for-hacktoberfest-2018/ 
 2. 
 3. 
 4. 
