@@ -1432,7 +1432,7 @@
 
 ### Issues
 
-* https://github.com/avjinder/Minimal-Todo/issues/98
+* [Add Vietnamese language support #98](https://github.com/avjinder/Minimal-Todo/issues/98)
 *
 *
 *
@@ -1440,7 +1440,7 @@
 
 ### Pull Requests
 
-1. https://github.com/avjinder/Minimal-Todo/pull/99
+1. [Fix #98: Add Vietnamese language support #99](https://github.com/avjinder/Minimal-Todo/pull/99)
 1. 
 1. 
 1. 
@@ -1448,7 +1448,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://xdtruong.blogspot.com/2018/10/osd600release02hactoberfectpost1.html
 1. 
 1. 
 1. 
