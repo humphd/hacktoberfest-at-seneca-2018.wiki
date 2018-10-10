@@ -1056,7 +1056,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://karansandhuwebsite.wordpress.com/
 1. 
 1. 
 1. 
