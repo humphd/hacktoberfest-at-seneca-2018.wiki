@@ -452,7 +452,7 @@
 
 ### Issues
 
-* 
+* https://github.com/rgehan/hacktoberfest-2k18-katas/issues/527
 * https://github.com/filerjs/filer/issues/548
 *
 *
