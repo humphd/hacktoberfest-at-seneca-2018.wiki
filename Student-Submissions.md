@@ -1364,7 +1364,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://shawnsblog447499268.wordpress.com/2018/10/10/dps909-0-2-release-pull-request-1/
 1. 
 1. 
 1. 
