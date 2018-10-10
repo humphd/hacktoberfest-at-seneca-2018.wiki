@@ -468,7 +468,7 @@
 
 ### Blog Posts
 
-1. In progress
+1. https://victorkubrak.blogspot.com/2018/10/hacktoberfest-first-pull-request.html
 1. 
 1. 
 1. 
