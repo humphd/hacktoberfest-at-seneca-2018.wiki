@@ -460,7 +460,7 @@
 
 ### Pull Requests
 
-1. In progress
+1. https://github.com/rgehan/hacktoberfest-2k18-katas/pull/567
 1. 
 1. 
 1. 
