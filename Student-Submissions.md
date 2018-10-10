@@ -452,7 +452,7 @@
 
 ### Issues
 
-*
+* https://github.com/filerjs/filer/issues/548
 *
 *
 *
@@ -460,7 +460,7 @@
 
 ### Pull Requests
 
-1. 
+1. In progress
 1. 
 1. 
 1. 
@@ -468,7 +468,7 @@
 
 ### Blog Posts
 
-1. 
+1. In progress
 1. 
 1. 
 1. 
