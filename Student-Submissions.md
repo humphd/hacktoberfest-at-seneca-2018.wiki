@@ -216,7 +216,7 @@
 
 ### Blog Posts
 
-1. 
+1.  https://wordpress.com/view/minyingchen.wordpress.com
 1. 
 1. 
 1. 
