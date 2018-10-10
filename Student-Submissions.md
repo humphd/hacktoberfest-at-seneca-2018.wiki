@@ -972,7 +972,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://medium.com/@jrkong.hfd/first-hacktoberfest-pr-from-docker-to-a-readme-edit-8d6821b2f628
 1. 
 1. 
 1. 
