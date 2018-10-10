@@ -1196,7 +1196,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://pynnl.blogspot.com/2018/10/hacktoberfest-first-5-pr-part-1.html
 1. 
 1. 
 1. 
