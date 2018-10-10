@@ -1084,7 +1084,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://mordax.io/blog/seneca/2018/10/10/Solidity-Docs.html
 1. 
 1. 
 1. 
