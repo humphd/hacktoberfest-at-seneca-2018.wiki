@@ -1572,7 +1572,7 @@
 
 ### Issues
 
-*
+* https://github.com/piyush97/HelloWorld/issues/5
 *
 *
 *
@@ -1580,8 +1580,8 @@
 
 ### Pull Requests
 
-1. 
-1. 
+1. https://github.com/piyush97/HelloWorld/pull/58
+1. https://github.com/piyush97/HelloWorld/pull/57
 1. 
 1. 
 1. 
