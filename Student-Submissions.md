@@ -1852,3 +1852,34 @@
 3. 
 4. 
 5. 
+
+
+***
+## [@charBap - Charlotte Baptist](https://github.com/charBap)
+
+### Issues
+
+* https://github.com/jsonmc/jsonmc/issues/853
+* 
+*
+*
+*
+
+### Pull Requests
+
+1. https://github.com/jsonmc/jsonmc/pull/901
+1. 
+1. 
+1. 
+1. 
+
+### Blog Posts
+
+1. https://mycbprogramming.wordpress.com/2018/10/10/hactoberfest-part-1-osd600/
+1. 
+1. 
+1. 
+1. 
+
+
+***
