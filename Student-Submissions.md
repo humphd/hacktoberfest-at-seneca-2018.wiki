@@ -1847,7 +1847,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://michaeloveralldps909.blogspot.com/2018/10/sometimes-setup-is-harder-than-change.html
 2. 
 3. 
 4. 
