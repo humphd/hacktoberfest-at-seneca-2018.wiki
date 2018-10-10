@@ -1040,7 +1040,7 @@
 
 ### Issues
 
-*
+* https://github.com/gmemstr/notdonemywebsite/issues/2
 *
 *
 *
@@ -1048,7 +1048,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/gmemstr/notdonemywebsite/pull/10
 1. 
 1. 
 1. 
