@@ -1802,7 +1802,7 @@
 
 ### Issues
 
-* 
+*  https://github.com/DipanshKhandelwal/my-zodiac-sign/issues/11
 *
 *
 *
@@ -1810,16 +1810,16 @@
 
 ### Pull Requests
 
-1.
-1. 
-1. 
-1. 
-1. 
+1. https://github.com/DipanshKhandelwal/my-zodiac-sign/pull/13
+2. 
+3. 
+4. 
+5. 
 
 ### Blog Posts
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. (In-progress) 
+2. 
+3. 
+4. 
+5. 
