@@ -284,15 +284,15 @@
 
 ### Issues
 
-* https://github.com/sake92/hepek-examples/issues/4
-* https://github.com/kuper-adrian/pubg-royale/issues/2
+* [Hepek-Examples issues #4](https://github.com/sake92/hepek-examples/issues/4)
+*
 *
 *
 *
 
 ### Pull Requests
 
-1. https://github.com/sake92/hepek-examples/pull/5
+1. [Hepek-Examples PR #5](https://github.com/sake92/hepek-examples/pull/5)
 1. 
 1. 
 1. 
@@ -300,7 +300,7 @@
 
 ### Blog Posts
 
-1. 
+1. [Hacktoberfest -Week One](https://medium.com/merag/hacktoberfest-week-one-aace34f39742)
 1. 
 1. 
 1. 
