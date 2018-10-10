@@ -48,7 +48,7 @@
 
 ### Blog Posts
 
-1. https://wordpress.com/post/ahkol.wordpress.com/90
+1. 
 1. 
 1. 
 1. 
@@ -104,7 +104,7 @@
 
 ### Blog Posts
 
-1. [First Hacktoberfest blog post!](https://wordpress.com/post/bhung6494.wordpress.com/44)
+1. [First Hacktoberfest blog post!](https://bhung6494.wordpress.com/2018/10/04/hacktoberfest-is-here/)
 1. 
 1. 
 1. 
