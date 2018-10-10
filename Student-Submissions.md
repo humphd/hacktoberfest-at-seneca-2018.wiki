@@ -1787,7 +1787,7 @@
 
 ### Blog Posts
 
-0. 
+0. https://wangpansopensource.wordpress.com/2018/10/10/osd600-release-0-2-part-1/
 1. 
 2. 
 3. 
