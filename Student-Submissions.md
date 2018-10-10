@@ -1456,7 +1456,7 @@
 
 
 ***
-## [@thanhcng](https://github.com/thanhcng)
+## [@thanhcng](https://github.com/thanhcng) - Thanh Nguyen
 
 ### Issues
 
