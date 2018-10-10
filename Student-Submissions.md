@@ -1588,7 +1588,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://yevseytsevdps909.blogspot.com/2018/10/it-is-beginning-of-hacktoberfest-in.html
 1. 
 1. 
 1. 
