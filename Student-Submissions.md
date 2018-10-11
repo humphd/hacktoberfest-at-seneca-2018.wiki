@@ -846,7 +846,7 @@
 
 * https://github.com/30-seconds/30-seconds-of-code/issues/766
 * https://github.com/30-seconds/30-seconds-of-code/issues/804
-*
+* https://github.com/Asiatik/codezilla/issues/326
 *
 *
 
@@ -854,7 +854,7 @@
 
 1. https://github.com/30-seconds/30-seconds-of-code/pull/767
 1. https://github.com/30-seconds/30-seconds-of-code/pull/805
-1. 
+1. https://github.com/Asiatik/codezilla/pull/327
 1. 
 1. 
 
@@ -862,7 +862,7 @@
 
 1.  https://azouprogrammingblog.wordpress.com/2018/10/04/release-0-2-blog-post-1/
 1.  https://azouprogrammingblog.wordpress.com/2018/10/06/release-0-2-blog-post-2/
-1. 
+1.  https://azouprogrammingblog.wordpress.com/2018/10/10/release-0-2-blog-post-3-codezilla/
 1. 
 1. 
 
