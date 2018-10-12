@@ -132,7 +132,7 @@
 
 ### Blog Posts
 
-1. [Hacktoberfest First Pull Request](https://wordpress.com/post/shawnblog1.wordpress.com/107)
+1. [Hacktoberfest First Pull Request](https://shawnblog1.wordpress.com/2018/10/09/hacktoberfest-first-pull-request/)
 1. 
 1. 
 1. 
