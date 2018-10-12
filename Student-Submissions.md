@@ -1708,12 +1708,12 @@
 
 
 ***
-## [@YuechengWu](https://github.com/YuechengWu)
+## [@YuechengWu](https://github.com/YuechengWu) Yuecheng Wu
 
 ### Issues
 
 * https://github.com/vot/dbclone/issues/5
-* 
+* https://github.com/svimanet/IRC-Bob/issues/11
 *
 *
 *
