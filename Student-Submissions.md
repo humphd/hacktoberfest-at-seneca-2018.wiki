@@ -924,31 +924,31 @@
 
 
 ***
-## [@jkmdev](https://github.com/jkmdev)
+## [@jkmdev](https://github.com/jkmdev) - Julia McGeoghan
 
 ### Issues
 
 * https://github.com/zen-audio-player/zen-audio-player.github.io/issues/293
-*
-*
+* https://github.com/gothinkster/vue-realworld-example-app/issues/69
+* https://github.com/gothinkster/vue-realworld-example-app/issues/68
 *
 *
 
 ### Pull Requests
 
 1. https://github.com/zen-audio-player/zen-audio-player.github.io/pull/296
-2. 
+2. https://github.com/gothinkster/vue-realworld-example-app/pull/72
 3. 
 4. 
 5. 
 
 ### Blog Posts
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. https://medium.com/@juliakmdev/the-shadow-of-the-ruins-looms-above-filling-you-with-determination-303c4362a5b
+2. 
+3. 
+4. 
+5. 
 
 
 ***
