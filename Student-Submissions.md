@@ -112,7 +112,7 @@
 
 
 ***
-## [@CometS1](https://github.com/CometS1)
+## [@CometS1](https://github.com/CometS1) Shawn Pang
 
 ### Issues
 
