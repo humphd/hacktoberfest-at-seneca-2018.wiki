@@ -847,7 +847,7 @@
 * https://github.com/30-seconds/30-seconds-of-code/issues/766
 * https://github.com/30-seconds/30-seconds-of-code/issues/804
 * https://github.com/Asiatik/codezilla/issues/326
-*
+* https://github.com/DDDGamer/factorio-cheat-sheet/issues/72
 *
 
 ### Pull Requests
@@ -855,7 +855,7 @@
 1. https://github.com/30-seconds/30-seconds-of-code/pull/767
 1. https://github.com/30-seconds/30-seconds-of-code/pull/805
 1. https://github.com/Asiatik/codezilla/pull/327
-1. 
+1. https://github.com/DDDGamer/factorio-cheat-sheet/pull/74
 1. 
 
 ### Blog Posts
