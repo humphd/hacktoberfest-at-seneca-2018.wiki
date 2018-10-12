@@ -1008,7 +1008,7 @@
 
 
 ***
-## [@klymenkoo](https://github.com/klymenkoo)
+## [@klymenkoo](https://github.com/klymenkoo) - Volodymyr Klymenko
 
 ### Issues
 
@@ -1028,7 +1028,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://medium.com/@volodymyrklymenko/hacktoberfest-2018-1-universal-ethereum-payment-system-ios-app-198e70fe1308
 1. 
 1. 
 1. 
