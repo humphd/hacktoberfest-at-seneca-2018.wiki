@@ -1488,7 +1488,7 @@
 
 ### Issues
 
-*
+*  https://github.com/listen1/listen1_chrome_extension/issues/173
 *
 *
 *
@@ -1496,7 +1496,7 @@
 
 ### Pull Requests
 
-1. 
+1.   https://github.com/listen1/listen1_chrome_extension/pull/174
 1. 
 1. 
 1. 
