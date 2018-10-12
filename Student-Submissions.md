@@ -188,7 +188,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://stevenleopensourceblog.wordpress.com/2018/10/11/osd600-release-0-2/
 1. 
 1. 
 1. 
