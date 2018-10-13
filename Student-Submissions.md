@@ -1,6 +1,6 @@
 
 ***
-## [@0xazure](https://github.com/0xazure)
+## [@0xazure](https://github.com/0xazure) - Stuart Crust
 
 ### Issues
 
@@ -28,7 +28,7 @@
 
 
 ***
-## [@AHKol](https://github.com/AHKol)
+## [@AHKol](https://github.com/AHKol) - Adam Kolodko
 
 ### Issues
 
@@ -56,7 +56,7 @@
 
 
 ***
-## [@AlexeiGitH](https://github.com/AlexeiGitH)
+## [@AlexeiGitH](https://github.com/AlexeiGitH) - Oleksii Kozachenko
 
 ### Issues
 
@@ -84,7 +84,7 @@
 
 
 ***
-## [@Casva](https://github.com/Casva)
+## [@Casva](https://github.com/Casva) - Brendan Hung
 
 ### Issues
 
@@ -112,7 +112,7 @@
 
 
 ***
-## [@CometS1](https://github.com/CometS1) Shawn Pang
+## [@CometS1](https://github.com/CometS1) - Shawn Pang
 
 ### Issues
 
@@ -140,7 +140,7 @@
 
 
 ***
-## [@DinahLin](https://github.com/DinahLin)
+## [@DinahLin](https://github.com/DinahLin) - Dan Lin
 
 ### Issues
 
@@ -168,7 +168,7 @@
 
 
 ***
-## [@Dragomegak](https://github.com/Dragomegak)
+## [@Dragomegak](https://github.com/Dragomegak) - Steven Le
 
 ### Issues
 
@@ -196,7 +196,7 @@
 
 
 ***
-## [@Janice0218](https://github.com/Janice0218)
+## [@Janice0218](https://github.com/Janice0218) - Minying Chen
 
 ### Issues
 
@@ -224,7 +224,7 @@
 
 
 ***
-## [@JoshuaRM](https://github.com/JoshuaRM)
+## [@JoshuaRM](https://github.com/JoshuaRM) - Joshua Mayers
 
 ### Issues
 
@@ -252,7 +252,7 @@
 
 
 ***
-## [@MarkKrutik](https://github.com/MarkKrutik)
+## [@MarkKrutik](https://github.com/MarkKrutik) - Mark Krutik
 
 ### Issues
 
@@ -280,7 +280,7 @@
 
 
 ***
-## [@Mera-Gangapersaud](https://github.com/Mera-Gangapersaud)
+## [@Mera-Gangapersaud](https://github.com/Mera-Gangapersaud) - Mera Gangapersaud
 
 ### Issues
 
@@ -308,35 +308,7 @@
 
 
 ***
-## [@Michael](https://github.com/Michael)
-
-### Issues
-
-*
-*
-*
-*
-*
-
-### Pull Requests
-
-1. 
-1. 
-1. 
-1. 
-1. 
-
-### Blog Posts
-
-1. 
-1. 
-1. 
-1. 
-1. 
-
-
-***
-## [@MuchtarSalimov](https://github.com/MuchtarSalimov)
+## [@MuchtarSalimov](https://github.com/MuchtarSalimov) - Muchtar Salimov
 
 ### Issues
 
@@ -364,7 +336,7 @@
 
 
 ***
-## [@Peng](https://github.com/Peng-Qu)
+## [@Peng](https://github.com/Peng-Qu) - Peng Qu
 
 ### Issues
 
@@ -392,7 +364,7 @@
 
 
 ***
-## [@PopeSpaceous](https://github.com/PopeSpaceous) Nathan Misener
+## [@PopeSpaceous](https://github.com/PopeSpaceous) - Nathan Misener
 
 ### Issues
 
@@ -420,7 +392,7 @@
 
 
 ***
-## [@ThomasNolte](https://github.com/ThomasNolte)
+## [@ThomasNolte](https://github.com/ThomasNolte) - Thomas Nolte
 
 ### Issues
 
@@ -448,7 +420,7 @@
 
 
 ***
-## [@VictorKubrak](https://github.com/VictorKubrak)
+## [@VictorKubrak](https://github.com/VictorKubrak) - Victor Kubrak
 
 ### Issues
 
@@ -476,7 +448,7 @@
 
 
 ***
-## [@VinceBackpack](https://github.com/VinceBackpack)
+## [@VinceBackpack](https://github.com/VinceBackpack) - Vincent Wong
 
 ### Issues
 
@@ -504,7 +476,7 @@
 
 
 ***
-## [@YuechengWu](https://github.com/YuechengWu)
+## [@YuechengWu](https://github.com/YuechengWu) - Yuecheng Wu
 
 ### Issues
 
@@ -532,35 +504,7 @@
 
 
 ***
-## [@alexander](https://github.com/alexander)
-
-### Issues
-
-*
-*
-*
-*
-*
-
-### Pull Requests
-
-1. 
-1. 
-1. 
-1. 
-1. 
-
-### Blog Posts
-
-1. 
-1. 
-1. 
-1. 
-1. 
-
-
-***
-## [@alexander-ponomaroff](https://github.com/alexander-ponomaroff)
+## [@alexander-ponomaroff](https://github.com/alexander-ponomaroff) - Alexander Ponomaroff
 
 ### Issues
 
@@ -588,7 +532,7 @@
 
 
 ***
-## [@bblarney](https://github.com/bblarney)
+## [@bblarney](https://github.com/bblarney) - Brett Larney
 
 ### Issues
 
@@ -616,7 +560,7 @@
 
 
 ***
-## [@biskit1](https://github.com/biskit1)
+## [@biskit1](https://github.com/biskit1) - Chaya Danzinger
 
 ### Issues
 
@@ -636,7 +580,7 @@
 
 ### Blog Posts
 
-1. coming
+1. Coming
 1. 
 1. 
 1. 
@@ -644,7 +588,7 @@
 
 
 ***
-## [@coreyjjames](https://github.com/coreyjjames)
+## [@coreyjjames](https://github.com/coreyjjames) - Corey James
 
 ### Issues
 
@@ -672,7 +616,7 @@
 
 
 ***
-## [@danielbogomazov](https://github.com/danielbogomazov)
+## [@danielbogomazov](https://github.com/danielbogomazov) - Daniel Bogomazov
 
 ### Issues
 
@@ -700,7 +644,7 @@
 
 
 ***
-## [@deepanjali19](https://github.com/deepanjali19)
+## [@deepanjali19](https://github.com/deepanjali19) - Deepanjali Gerangal
 
 ### Issues
 
@@ -728,7 +672,7 @@
 
 
 ***
-## [@dleung25](https://github.com/dleung25)
+## [@dleung25](https://github.com/dleung25) - Derrick Leung
 
 ### Issues
 
@@ -756,7 +700,7 @@
 
 
 ***
-## [@dnguneratne](https://github.com/dnguneratne)
+## [@dnguneratne](https://github.com/dnguneratne) - Dilan Guneratne
 
 ### Issues
 
@@ -784,7 +728,7 @@
 
 
 ***
-## [@giantpanpan](https://github.com/giantpanpan)
+## [@giantpanpan](https://github.com/giantpanpan) - Wang Pan
 
 ### Issues
 
@@ -812,7 +756,7 @@
 
 
 ***
-## [@iblacker](https://github.com/iblacker)
+## [@iblacker](https://github.com/iblacker) - Ruihui Yan
 
 ### Issues
 
@@ -840,7 +784,7 @@
 
 
 ***
-## [@itchylol742](https://github.com/itchylol742) Allan Zou
+## [@itchylol742](https://github.com/itchylol742) - Allan Zou
 
 ### Issues
 
@@ -868,7 +812,7 @@
 
 
 ***
-## [@jagmeetb](https://github.com/jagmeetb)
+## [@jagmeetb](https://github.com/jagmeetb) - Jagmeet Bhamber
 
 ### Issues
 
@@ -896,7 +840,7 @@
 
 
 ***
-## [@jespirit](https://github.com/jespirit)
+## [@jespirit](https://github.com/jespirit) - Jeffrey Espiritu
 
 ### Issues
 
@@ -952,7 +896,7 @@
 
 
 ***
-## [@jrkong](https://github.com/jrkong)
+## [@jrkong](https://github.com/jrkong) - Alex Kong
 
 ### Issues
 
@@ -980,7 +924,7 @@
 
 
 ***
-## [@jtj9817](https://github.com/jtj9817)
+## [@jtj9817](https://github.com/jtj9817) - Joshua Jadulco
 
 ### Issues
 
@@ -1036,7 +980,7 @@
 
 
 ***
-## [@ksandhu16](https://github.com/ksandhu16)
+## [@ksandhu16](https://github.com/ksandhu16) - Karan Sandhu
 
 ### Issues
 
@@ -1064,7 +1008,7 @@
 
 
 ***
-## [@mordax](https://github.com/mordax)
+## [@mordax](https://github.com/mordax) - Maya Filipp
 
 ### Issues
 
@@ -1092,7 +1036,7 @@
 
 
 ***
-## [@mphan6](https://github.com/mphan6)
+## [@mphan6](https://github.com/mphan6) - Matthew Phan
 
 ### Issues
 
@@ -1120,7 +1064,7 @@
 
 
 ***
-## [@mskuybeda](https://github.com/mskuybeda)
+## [@mskuybeda](https://github.com/mskuybeda) - Mykola Skuybeda
 
 ### Issues
 
@@ -1148,7 +1092,7 @@
 
 
 ***
-## [@ooHAoo - Huda Al Dallal](https://github.com/ooHAoo)
+## [@ooHAoo](https://github.com/ooHAoo) - Huda Al Dallal
 
 ### Issues
 
@@ -1176,7 +1120,7 @@
 
 
 ***
-## [@pynnl](https://github.com/pynnl) Ryan Vu (Tien Phat)
+## [@pynnl](https://github.com/pynnl) - Ryan Vu (Tien Phat)
 
 ### Issues
 
@@ -1204,7 +1148,7 @@
 
 
 ***
-## [@qwang135](https://github.com/qwang135)
+## [@qwang135](https://github.com/qwang135) - Qingwen Wang
 
 ### Issues
 
@@ -1232,7 +1176,7 @@
 
 
 ***
-## [@rdittrich97](https://github.com/rdittrich97)
+## [@rdittrich97](https://github.com/rdittrich97) - Robert Dittrich
 
 ### Issues
 
@@ -1260,7 +1204,7 @@
 
 
 ***
-## [@saketepe](https://github.com/saketepe)
+## [@saketepe](https://github.com/saketepe) - Oluwaseyi Aketepe
 
 ### Issues
 
@@ -1288,7 +1232,7 @@
 
 
 ***
-## [@seanprashad](https://github.com/seanprashad)
+## [@seanprashad](https://github.com/seanprashad) - Sean Prashad
 
 ### Issues
 
@@ -1316,7 +1260,7 @@
 
 
 ***
-## [@shreenaathia](https://github.com/shreenaathia)
+## [@shreenaathia](https://github.com/shreenaathia) - Shreena Athia
 
 ### Issues
 
@@ -1344,7 +1288,7 @@
 
 
 ***
-## [@sjmathew](https://github.com/sjmathew)
+## [@sjmathew](https://github.com/sjmathew) - Shawn Mathew
 
 ### Issues
 
@@ -1372,7 +1316,7 @@
 
 
 ***
-## [@steaward](https://github.com/steaward)
+## [@steaward](https://github.com/steaward) - Stephen Ward
 
 ### Issues
 
@@ -1400,7 +1344,7 @@
 
 
 ***
-## [@struong9](https://github.com/struong9)
+## [@struong9](https://github.com/struong9) - Stephen Truong
 
 ### Issues
 
@@ -1428,7 +1372,7 @@
 
 
 ***
-## [@susantruong](https://github.com/susantruong)
+## [@susantruong](https://github.com/susantruong) - Xuan Dinh Truong
 
 ### Issues
 
@@ -1484,7 +1428,7 @@
 
 
 ***
-## [@xwang345](https://github.com/xwang345)
+## [@xwang345](https://github.com/xwang345) - Xiaochen Wang
 
 ### Issues
 
@@ -1512,7 +1456,7 @@
 
 
 ***
-## [@y2s82](https://github.com/y2s82)
+## [@y2s82](https://github.com/y2s82) - Yoosuk Sim
 
 ### Issues
 
@@ -1540,7 +1484,7 @@
 
 
 ***
-## [@yatsenko](https://github.com/yatsenko)
+## [@yatsenko-julia](https://github.com/yatsenko-julia) - Yuliya Yatsenko
 
 ### Issues
 
@@ -1568,7 +1512,7 @@
 
 
 ***
-## [@yevseytsev](https://github.com/yevseytsev)
+## [@yevseytsev](https://github.com/yevseytsev) - Andriy Yevseytsev
 
 ### Issues
 
@@ -1596,7 +1540,7 @@
 
 
 ***
-## [@yuzhouChen](https://github.com/yuzhouChen)
+## [@yuzhouChen](https://github.com/yuzhouChen) - Yuzhou Chen
 
 ### Issues
 
@@ -1624,7 +1568,7 @@
 
 
 ***
-## [@ywpark1](https://github.com/ywpark1)
+## [@ywpark1](https://github.com/ywpark1) - Yeonwoo Park
 
 ### Issues
 
@@ -1652,7 +1596,7 @@
 
 
 ***
-## [@zdong11](https://github.com/zdong11)
+## [@zdong11](https://github.com/zdong11) - Zhibo Dong
 
 ### Issues
 
@@ -1680,7 +1624,7 @@
 
 
 ***
-## [@biskit1](https://github.com/biskit1)
+## [@biskit1](https://github.com/biskit1) - Chaya Danzinger
 
 ### Issues
 
@@ -1708,7 +1652,7 @@
 
 
 ***
-## [@YuechengWu](https://github.com/YuechengWu) Yuecheng Wu
+## [@YuechengWu](https://github.com/YuechengWu) - Yuecheng Wu
 
 ### Issues
 
@@ -1736,8 +1680,7 @@
 
 
 ***
-***
-## [@pooch11](https://github.com/Pooch11)
+## [@pooch11](https://github.com/Pooch11) - Adam Pucciano
 
 ### Issues
 
@@ -1750,24 +1693,22 @@
 ### Pull Requests
 
 1. https://github.com/cmangos/mangos-tbc/pull/250 
-2. 
-3. 
-4. 
-5. 
+1. 
+1. 
+1. 
+1. 
 
 ### Blog Posts
 
-0. https://operationaladam.wordpress.com/2018/10/02/hacktoberfest-diving-into-spooky-code/ 
+1. https://operationaladam.wordpress.com/2018/10/02/hacktoberfest-diving-into-spooky-code/ 
 1. https://operationaladam.wordpress.com/2018/10/09/hacktoberfest-update/
-2. 
-3. 
-4. 
-5. 
+1. 
+1. 
+1. 
 
 
 ***
-***
-## [@wpan](https://github.com/giantpanpan)
+## [@wpan](https://github.com/giantpanpan) - Wang Pan
 
 ### Issues
 
@@ -1780,25 +1721,22 @@
 ### Pull Requests
 
 1. https://github.com/piyush97/HelloWorld/pull/24
-2. 
-3. 
-4. 
-5. 
+1. 
+1. 
+1. 
+1. 
 
 ### Blog Posts
 
-0. https://wangpansopensource.wordpress.com/2018/10/10/osd600-release-0-2-part-1/
+1. https://wangpansopensource.wordpress.com/2018/10/10/osd600-release-0-2-part-1/
 1. 
-2. 
-3. 
-4. 
-5. 
+1. 
+1. 
+1. 
 
 
 ***
-
-***
-## [@jtj9817 - Joshua Jadulco](https://github.com/jtj9817)
+## [@jtj9817](https://github.com/jtj9817) - Joshua Jadulco
 
 ### Issues
 
@@ -1811,23 +1749,22 @@
 ### Pull Requests
 
 1. https://github.com/DipanshKhandelwal/my-zodiac-sign/pull/13
-2. 
-3. 
-4. 
-5. 
+1. 
+1. 
+1. 
+1. 
 
 ### Blog Posts
 
 1. https://joshuajadulco.wordpress.com/2018/10/09/1st-pr-for-hacktoberfest-2018/ 
-2. 
-3. 
-4. 
-5. 
+1. 
+1. 
+1. 
+1. 
+
 
 ***
-
-***
-## [@Michael-Overall - Michael Overall](https://github.com/Michael-Overall)
+## [@Michael-Overall](https://github.com/Michael-Overall) - Michael Overall
 
 ### Issues
 
@@ -1840,22 +1777,22 @@
 ### Pull Requests
 
 1. https://github.com/librecores/librecores-web/pull/283
-2. 
-3. 
-4. 
-5. 
+1. 
+1. 
+1. 
+1. 
 
 ### Blog Posts
 
 1. https://michaeloveralldps909.blogspot.com/2018/10/sometimes-setup-is-harder-than-change.html
-2. 
-3. 
-4. 
-5. 
+1. 
+1. 
+1. 
+1. 
 
 
 ***
-## [@charBap - Charlotte Baptist](https://github.com/charBap)
+## [@charBap](https://github.com/charBap) - Charlotte Baptist
 
 ### Issues
 
@@ -1880,6 +1817,3 @@
 1. 
 1. 
 1. 
-
-
-***
