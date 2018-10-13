@@ -840,7 +840,7 @@
 
 
 ***
-## [@itchylol742](https://github.com/itchylol742)
+## [@itchylol742](https://github.com/itchylol742) Allan Zou
 
 ### Issues
 
@@ -863,7 +863,7 @@
 1.  https://azouprogrammingblog.wordpress.com/2018/10/04/release-0-2-blog-post-1/
 1.  https://azouprogrammingblog.wordpress.com/2018/10/06/release-0-2-blog-post-2/
 1.  https://azouprogrammingblog.wordpress.com/2018/10/10/release-0-2-blog-post-3-codezilla/
-1. 
+1.  https://azouprogrammingblog.wordpress.com/2018/10/13/contributing-to-something-i-use-factorio-cheat-sheet/
 1. 
 
 
