@@ -89,7 +89,7 @@
 ### Issues
 
 * [Adding an Easter Egg](https://github.com/lingonsaft/hacktoberfest/issues/484) / [Showing some love](https://github.com/lingonsaft/hacktoberfest/issues/486)
-*
+* [Code Cleanup](https://github.com/eeverman/andhow/issues/384)
 *
 *
 *
@@ -97,7 +97,7 @@
 ### Pull Requests
 
 1. [Added hearts Easter Egg](https://github.com/lingonsaft/hacktoberfest/pull/707)
-1. 
+1. [Removed use of old module](https://github.com/eeverman/andhow/pull/386)
 1. 
 1. 
 1. 
@@ -105,7 +105,7 @@
 ### Blog Posts
 
 1. [First Hacktoberfest blog post!](https://bhung6494.wordpress.com/2018/10/04/hacktoberfest-is-here/)
-1. 
+1. [Second bug fix!](https://bhung6494.wordpress.com/2018/10/13/second-bug-fix/)
 1. 
 1. 
 1. 
