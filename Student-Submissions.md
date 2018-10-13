@@ -817,15 +817,15 @@
 ### Issues
 
 * https://github.com/redditdota/subredditcss/issues/4
+* https://github.com/odota/web/issues/1883
 * https://github.com/angular/material/issues/11259
-*
 *
 *
 
 ### Pull Requests
 
 1. https://github.com/redditdota/subredditcss/pull/5
-1. 
+1. https://github.com/odota/web/pull/1890
 1. 
 1. 
 1. 
