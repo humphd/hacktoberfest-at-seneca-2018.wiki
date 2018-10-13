@@ -1148,13 +1148,13 @@
 
 
 ***
-## [@ooHAoo](https://github.com/ooHAoo)
+## [@ooHAoo - Huda Al Dallal](https://github.com/ooHAoo)
 
 ### Issues
 
 * https://github.com/jsonmc/jsonmc/issues/787
+* https://github.com/mozilla/bedrock/issues/6274
 * https://github.com/gitpoint/git-point/issues/439
-*
 *
 *
 
