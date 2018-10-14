@@ -1377,7 +1377,7 @@
 ### Issues
 
 * [Add Vietnamese language support #98](https://github.com/avjinder/Minimal-Todo/issues/98)
-*
+* https://github.com/sendgrid/open-source-library-data-collector/issues/151
 *
 *
 *
@@ -1385,10 +1385,10 @@
 ### Pull Requests
 
 1. [Fix #98: Add Vietnamese language support #99](https://github.com/avjinder/Minimal-Todo/pull/99)
-1. 
-1. 
-1. 
-1. 
+2. 
+3. 
+4. 
+5. 
 
 ### Blog Posts
 
