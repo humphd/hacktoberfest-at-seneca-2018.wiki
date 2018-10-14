@@ -958,7 +958,7 @@
 
 * https://github.com/TheAlgorithms/Python/issues/374
 * https://github.com/matterinc/DiveLane/issues/40
-*
+* https://github.com/AllAlgorithms/swift/issues/1
 *
 *
 
@@ -966,7 +966,7 @@
 
 1. https://github.com/TheAlgorithms/Python/pull/412
 1. https://github.com/matterinc/DiveLane/pull/45
-1. 
+1. https://github.com/AllAlgorithms/swift/pull/16
 1. 
 1. 
 
