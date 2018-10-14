@@ -425,7 +425,7 @@
 ### Issues
 
 * https://github.com/rgehan/hacktoberfest-2k18-katas/issues/527
-* https://github.com/filerjs/filer/issues/548
+* https://github.com/filerjs/filer/issues/548 https://github.com/filerjs/filer/issues/493
 *
 *
 *
@@ -433,7 +433,7 @@
 ### Pull Requests
 
 1. https://github.com/rgehan/hacktoberfest-2k18-katas/pull/567
-1. 
+1. https://github.com/filerjs/filer/pull/552
 1. 
 1. 
 1. 
