@@ -172,17 +172,17 @@
 
 ### Issues
 
-*
-*
-*
+*https://github.com/abhijitparida/hacktobermap/issues/1
+*https://github.com/naveentata/Sortings-in-different-Languages/issues/1
+*https://github.com/SyamSundarKirubakaran/Android-Jetpack/issues/12
 *
 *
 
 ### Pull Requests
 
-1. 
-1. 
-1. 
+1. https://github.com/abhijitparida/hacktobermap/pull/37
+1. https://github.com/naveentata/Sortings-in-different-Languages/pull/19
+1. https://github.com/SyamSundarKirubakaran/Android-Jetpack/pull/15
 1. 
 1. 
 
