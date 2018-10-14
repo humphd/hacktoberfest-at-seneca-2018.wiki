@@ -637,7 +637,7 @@
 ### Blog Posts
 
 1. https://danielsopensource.blogspot.com/2018/10/hacktober-i.html
-1. 
+1. https://danielsopensource.blogspot.com/2018/10/hacktober-ii.html
 1. 
 1. 
 1. 
