@@ -1673,7 +1673,7 @@
 ### Blog Posts
 
 1. https://yuechengdotblog.wordpress.com/2018/10/09/hacktoberfest-my-first-pull-request/
-1. 
+1. https://yuechengdotblog.wordpress.com/2018/10/14/hacktoberfest-my-second-pull-request/
 1. 
 1. 
 1. 
