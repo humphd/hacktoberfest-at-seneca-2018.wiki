@@ -1013,7 +1013,7 @@
 ### Issues
 
 * Documentation PR, didn't open an Issue
-*
+* https://github.com/ethereum/solidity/issues/5103
 *
 *
 *
@@ -1021,7 +1021,7 @@
 ### Pull Requests
 
 1. https://github.com/ethereum/solidity/pull/5181
-1. 
+1. https://github.com/ethereum/solidity/pull/5213
 1. 
 1. 
 1. 
