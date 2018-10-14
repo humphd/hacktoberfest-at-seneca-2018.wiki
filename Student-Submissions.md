@@ -1349,7 +1349,7 @@
 ### Issues
 
 * https://github.com/Asiatik/codezilla/issues/87
-*
+* https://github.com/erxes/erxes/issues/670
 *
 *
 *
