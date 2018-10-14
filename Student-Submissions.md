@@ -1181,7 +1181,7 @@
 ### Issues
 
 * https://github.com/hanss314/PyDanmaku/issues/4
-*
+* https://github.com/HandBrake/HandBrake-docs/issues/55
 *
 *
 *
@@ -1189,7 +1189,7 @@
 ### Pull Requests
 
 1. https://github.com/hanss314/PyDanmaku/pull/8
-1. 
+1. https://github.com/HandBrake/HandBrake-docs/pull/57
 1. 
 1. 
 1. 
@@ -1197,7 +1197,7 @@
 ### Blog Posts
 
 1. http://robplusplus.blogspot.com/2018/10/hacktoberfest-pr-1.html
-1. 
+1. http://robplusplus.blogspot.com/2018/10/hacktoberfest-pr-2.html
 1. 
 1. 
 1. 
