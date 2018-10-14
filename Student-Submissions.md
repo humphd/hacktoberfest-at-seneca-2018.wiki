@@ -1041,15 +1041,15 @@
 ### Issues
 
 * https://github.com/Showndarya/Hacktoberfest/issues/337
-*
-*
+* https://github.com/30-seconds/30-seconds-of-code/issues/833
+* https://github.com/TheBastionBot/Bastion/issues/118
 *
 *
 
 ### Pull Requests
 
 1. https://github.com/Showndarya/Hacktoberfest/pull/345
-1. 
+2. https://github.com/30-seconds/30-seconds-of-code/pull/838
 1. 
 1. 
 1. 
