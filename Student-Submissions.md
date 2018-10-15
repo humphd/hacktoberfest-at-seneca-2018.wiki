@@ -1785,7 +1785,7 @@
 ### Blog Posts
 
 1. https://mycbprogramming.wordpress.com/2018/10/10/hactoberfest-part-1-osd600/
-1. 
+1. https://mycbprogramming.wordpress.com/2018/10/15/hactoberfest-part-2-osd-600/
 1. 
 1. 
 1. 
