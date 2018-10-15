@@ -13,7 +13,7 @@
 ### Pull Requests
 
 1. https://github.com/lk-geimfari/awesomo/pull/125
-1. 
+1. https://github.com/dplesca/purehugo/pull/26
 1. 
 1. 
 1. 
@@ -21,7 +21,7 @@
 ### Blog Posts
 
 1. https://stuartcrust.com/2018/10/hacktoberfest---week-one/
-1. 
+1. Soon :eyes:
 1. 
 1. 
 1. 
