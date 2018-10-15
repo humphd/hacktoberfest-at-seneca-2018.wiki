@@ -1357,7 +1357,7 @@
 ### Pull Requests
 
 1. https://github.com/Asiatik/codezilla/pull/168
-1. 
+1. https://github.com/erxes/erxes/pull/674
 1. 
 1. 
 1. 
@@ -1365,7 +1365,7 @@
 ### Blog Posts
 
 1. https://stephentopensource.wordpress.com/2018/10/08/release-0-2-1/
-1. 
+1. https://stephentopensource.wordpress.com/2018/10/14/release-0-2-2/
 1. 
 1. 
 1. 
