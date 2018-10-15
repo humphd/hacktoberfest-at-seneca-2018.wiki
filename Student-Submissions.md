@@ -1433,7 +1433,7 @@
 ### Issues
 
 * https://github.com/neovim/neovim/issues/8288
-*
+* https://github.com/CleverRaven/Cataclysm-DDA/issues/25236
 *
 *
 *
@@ -1441,7 +1441,7 @@
 ### Pull Requests
 
 1. https://github.com/neovim/neovim/pull/9085
-1. 
+1. https://github.com/CleverRaven/Cataclysm-DDA/pull/26235
 1. 
 1. 
 1. 
@@ -1449,7 +1449,7 @@
 ### Blog Posts
 
 1. http://shavedyak.blogspot.com/2018/10/working-with-neovim.html
-1. 
+1. https://shavedyak.blogspot.com/2018/10/pwning-my-favorite-game.html
 1. 
 1. 
 1. 
