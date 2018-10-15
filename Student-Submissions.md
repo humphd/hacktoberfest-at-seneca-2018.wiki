@@ -433,7 +433,7 @@
 ### Pull Requests
 
 1. https://github.com/rgehan/hacktoberfest-2k18-katas/pull/567
-1. https://github.com/filerjs/filer/pull/552
+1. https://github.com/filerjs/filer/pull/552 https://github.com/filerjs/filer/pull/502
 1. 
 1. 
 1. 
@@ -441,7 +441,7 @@
 ### Blog Posts
 
 1. https://victorkubrak.blogspot.com/2018/10/hacktoberfest-first-pull-request.html
-1. 
+1. https://victorkubrak.blogspot.com/2018/10/hacktoberfest-second-pull-request.html
 1. 
 1. 
 1. 
