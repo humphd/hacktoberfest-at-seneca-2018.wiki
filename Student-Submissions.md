@@ -397,7 +397,7 @@
 ### Issues
 
 *
-*
+* https://github.com/jsonmc/jsonmc/issues/1219
 *
 *
 *
@@ -405,7 +405,7 @@
 ### Pull Requests
 
 1. 
-1. 
+1. https://github.com/jsonmc/jsonmc/pull/1220
 1. 
 1. 
 1. 
@@ -1028,7 +1028,7 @@
 ### Blog Posts
 
 1. https://medium.com/@matt.t.phan/hacktoberfest-pt-1-bffd4f5a716e
-2. https://medium.com/@matt.t.phan/hacktoberfest-pt-2-92dab4ec3654
+1. 
 1. 
 1. 
 1. 
