@@ -257,7 +257,7 @@
 ### Issues
 
 * https://github.com/gopalgoel19/gopalgoel19.github.io/issues/3
-*
+* https://github.com/Cutwell/Hacktoberfest-Census/issues/2617
 *
 *
 *
@@ -265,7 +265,7 @@
 ### Pull Requests
 
 1. https://github.com/gopalgoel19/gopalgoel19.github.io/pull/8
-1. 
+1. https://github.com/Cutwell/Hacktoberfest-Census/pull/2619
 1. 
 1. 
 1. 
@@ -273,7 +273,7 @@
 ### Blog Posts
 
 1. https://markkrutikopensource.wordpress.com/2018/10/09/writing-my-first-readme-file/
-1. 
+1. https://markkrutikopensource.wordpress.com/2018/10/15/adding-license-file-to-a-github-project/
 1. 
 1. 
 1. 
