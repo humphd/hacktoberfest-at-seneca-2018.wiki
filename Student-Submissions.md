@@ -188,8 +188,8 @@
 
 ### Blog Posts
 
-1. https://stevenleopensourceblog.wordpress.com/2018/10/11/osd600-release-0-2/
-1. 
+1. https://stevenleopensourceblog.wordpress.com/2018/10/11/osd600-release-0-2/ (under week one subheading)
+1. https://stevenleopensourceblog.wordpress.com/2018/10/11/osd600-release-0-2/ (under week two subheading)
 1. 
 1. 
 1. 
