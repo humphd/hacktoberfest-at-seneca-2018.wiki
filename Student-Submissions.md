@@ -329,7 +329,7 @@
 ### Blog Posts
 
 1. [Blog post 1](https://muchtarosd600.home.blog/2018/10/09/hacktoberfest-part-1-osd600/)
-1. 
+1. [Blog post 2](https://muchtarosd600.home.blog/2018/10/15/hacktoberfest-part-2-osd600/)
 1. 
 1. 
 1. 
