@@ -1364,10 +1364,10 @@
 ### Blog Posts
 
 1. https://xdtruong.blogspot.com/2018/10/osd600release02hactoberfectpost1.html
-1. 
-1. 
-1. 
-1. 
+2. https://xdtruong.blogspot.com/2018/10/osd600release02-hacktoberfect-post2.html
+3. 
+4. 
+5. 
 
 
 ***
