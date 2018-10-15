@@ -1179,7 +1179,7 @@
 
 ### Issues
 
-*
+*https://github.com/facebook/osquery/issues/5061
 *
 *
 *
@@ -1195,7 +1195,7 @@
 
 ### Blog Posts
 
-1. 
+1. (https://codingblub.blogspot.com/2018/10/hacktoberfest-blog-1.html) 
 1. 
 1. 
 1. 
