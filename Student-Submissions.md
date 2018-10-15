@@ -474,35 +474,6 @@
 1. 
 1. 
 
-
-***
-## [@YuechengWu](https://github.com/YuechengWu) - Yuecheng Wu
-
-### Issues
-
-* https://github.com/vot/dbclone/issues/5
-*
-*
-*
-*
-
-### Pull Requests
-
-1. 
-1. 
-1. 
-1. 
-1. 
-
-### Blog Posts
-
-1. 
-1. 
-1. 
-1. 
-1. 
-
-
 ***
 ## [@alexander-ponomaroff](https://github.com/alexander-ponomaroff) - Alexander Ponomaroff
 
