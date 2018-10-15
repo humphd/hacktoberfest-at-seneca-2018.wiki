@@ -691,8 +691,8 @@
 
 ### Blog Posts
 
-1. 
-2. 
+1. http://dilanguneratne.ddns.net/happy-hacktoberfest-2018/
+2. http://dilanguneratne.ddns.net/hacktoberfect-finder/
 3. 
 4. 
 5. 
