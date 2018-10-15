@@ -1377,7 +1377,7 @@
 ### Issues
 
 * [Add Vietnamese language support #98](https://github.com/avjinder/Minimal-Todo/issues/98)
-* https://github.com/sendgrid/open-source-library-data-collector/issues/151
+* [quicksort algorithm in python #92](https://github.com/avsingh999/Python-for-beginner/issues/92)
 *
 *
 *
@@ -1385,7 +1385,7 @@
 ### Pull Requests
 
 1. [Fix #98: Add Vietnamese language support #99](https://github.com/avjinder/Minimal-Todo/pull/99)
-2. 
+2. [Fix #92: quicksort algorithm in python #114](https://github.com/avsingh999/Python-for-beginner/pull/114)
 3. 
 4. 
 5. 
