@@ -1195,11 +1195,11 @@
 
 ### Blog Posts
 
-1. (https://codingblub.blogspot.com/2018/10/hacktoberfest-blog-1.html) 
-1. 
-1. 
-1. 
-1. 
+1. https://codingblub.blogspot.com/2018/10/hacktoberfest-blog-1.html
+1. https://codingblub.blogspot.com/2018/10/hacktoberfest-blog-2.html
+1. https://codingblub.blogspot.com/2018/10/hacktoberfest-blog-2_15.html
+1. https://codingblub.blogspot.com/2018/10/hacktoberfest-blog-4.html
+1. https://codingblub.blogspot.com/2018/10/hacktoberfest-blog-5.html
 
 
 ***
