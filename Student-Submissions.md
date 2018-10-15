@@ -229,7 +229,7 @@
 ### Issues
 
 * https://github.com/borgbackup/borg/issues/3561
-*
+* https://github.com/keras-team/keras/issues/11384
 *
 *
 *
@@ -237,7 +237,7 @@
 ### Pull Requests
 
 1. https://github.com/borgbackup/borg/pull/4105
-1. 
+1. https://github.com/keras-team/keras/pull/11405
 1. 
 1. 
 1. 
@@ -245,7 +245,7 @@
 ### Blog Posts
 
 1. https://joshuablog716228556.wordpress.com/2018/10/09/release-0-2-hacktoberfest/
-1. 
+1. https://joshuablog716228556.wordpress.com/2018/10/14/hacktoberfest-week-2/
 1. 
 1. 
 1. 
