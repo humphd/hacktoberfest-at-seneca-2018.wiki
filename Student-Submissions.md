@@ -1014,17 +1014,17 @@
 
 * Documentation PR, didn't open an Issue
 * https://github.com/ethereum/solidity/issues/5103
-*
-*
-*
+* https://github.com/ethereum/solidity/issues/5142
+* Issue was based on code review in another repo: https://github.com/mozilla/Overscripted-Data-Analysis-Challenge/pull/2
+* Better documentation for what needs to be fixed based on code review.
 
 ### Pull Requests
 
 1. https://github.com/ethereum/solidity/pull/5181
 1. https://github.com/ethereum/solidity/pull/5213
-1. 
-1. 
-1. 
+1. https://github.com/ethereum/solidity/pull/5215
+1. https://github.com/biskit1/Overscripted-Data-Analysis-Challenge/pull/1
+1. https://github.com/biskit1/Overscripted-Data-Analysis-Challenge/pull/2
 
 ### Blog Posts
 
