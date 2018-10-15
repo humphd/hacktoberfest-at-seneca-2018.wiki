@@ -1292,7 +1292,7 @@
 ### Issues
 
 * https://github.com/jsonmc/jsonmc/issues/232
-*
+* https://github.com/codemotion/cogear.js/issues/7
 *
 *
 *
@@ -1300,7 +1300,7 @@
 ### Pull Requests
 
 1. https://github.com/jsonmc/jsonmc/pull/241
-1. 
+1. Still awaiting a response from developers
 1. 
 1. 
 1. 
@@ -1308,7 +1308,7 @@
 ### Blog Posts
 
 1. https://whilenotzero.wordpress.com/2018/10/08/hacktoberfest-pt-1/
-1. 
+1. https://whilenotzero.wordpress.com/2018/10/15/hacktoberfest-pt-2/
 1. 
 1. 
 1. 
