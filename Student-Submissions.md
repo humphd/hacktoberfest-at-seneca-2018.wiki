@@ -1789,3 +1789,30 @@
 1. 
 1. 
 1. 
+
+***
+## [@rhayes2](https://github.com/rhayes2) - Ryan Hayes
+
+### Issues
+
+* https://github.com/sagarnayak/RSAEncryption
+* 
+*
+*
+*
+
+### Pull Requests
+
+1. https://github.com/sagarnayak/RSAEncryption/pull/1
+1. 
+1. 
+1. 
+1. 
+
+### Blog Posts
+
+1. http://osd600rhayes2.blogspot.com/2018/10/rsa-encryption-on-strings.html
+1. 
+1. 
+1. 
+1. 
