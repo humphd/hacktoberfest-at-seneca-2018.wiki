@@ -1797,7 +1797,7 @@
 ### Issues
 
 * https://github.com/jsonmc/jsonmc/issues/853
-* 
+* https://github.com/Showndarya/Hacktoberfest/issues/884
 *
 *
 *
@@ -1805,7 +1805,7 @@
 ### Pull Requests
 
 1. https://github.com/jsonmc/jsonmc/pull/901
-1. 
+1. https://github.com/Showndarya/Hacktoberfest/pull/1086
 1. 
 1. 
 1. 
