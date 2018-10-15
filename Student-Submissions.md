@@ -1497,7 +1497,7 @@
 ### Pull Requests
 
 1. https://github.com/piyush97/HelloWorld/pull/58 https://github.com/piyush97/HelloWorld/pull/57
-1. 
+1. https://github.com/yirano/surveyForm-v1/pull/6
 1. 
 1. 
 1. 
@@ -1505,7 +1505,7 @@
 ### Blog Posts
 
 1. https://yevseytsevdps909.blogspot.com/2018/10/it-is-beginning-of-hacktoberfest-in.html
-1. 
+1. https://yevseytsevdps909.blogspot.com/2018/10/hacktoberfest-part-2-2nd-pr-of-release.html
 1. 
 1. 
 1. 
