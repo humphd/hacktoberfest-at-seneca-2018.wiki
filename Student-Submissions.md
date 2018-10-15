@@ -1028,7 +1028,7 @@
 ### Blog Posts
 
 1. https://medium.com/@matt.t.phan/hacktoberfest-pt-1-bffd4f5a716e
-1. 
+2. https://medium.com/@matt.t.phan/hacktoberfest-pt-2-92dab4ec3654
 1. 
 1. 
 1. 
