@@ -973,7 +973,7 @@
 ### Blog Posts
 
 1. https://medium.com/@volodymyrklymenko/hacktoberfest-2018-1-universal-ethereum-payment-system-ios-app-198e70fe1308
-1. 
+1. https://medium.com/@volodymyrklymenko/hacktoberfest-2-graph-algorithms-implementation-in-swift-aea21c73ed8e
 1. 
 1. 
 1. 
