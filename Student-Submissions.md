@@ -803,7 +803,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://medium.com/@jagmeetb/hacktoberfest-week-1-6501b621e919
 1. 
 1. 
 1. 
