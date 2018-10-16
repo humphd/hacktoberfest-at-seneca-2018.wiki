@@ -1068,8 +1068,8 @@
 ### Issues
 
 * https://github.com/jsonmc/jsonmc/issues/787
-* https://github.com/mozilla/bedrock/issues/6274
 * https://github.com/gitpoint/git-point/issues/439
+* https://github.com/Alheimsins/b5-result-text/issues/14
 *
 *
 
