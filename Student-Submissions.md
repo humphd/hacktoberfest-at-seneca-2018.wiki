@@ -21,7 +21,7 @@
 ### Blog Posts
 
 1. https://stuartcrust.com/2018/10/hacktoberfest---week-one/
-1. Soon :eyes:
+1. https://stuartcrust.com/2018/10/hacktoberfest---week-two/
 1. 
 1. 
 1. 
