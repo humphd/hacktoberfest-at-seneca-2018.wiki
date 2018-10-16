@@ -564,7 +564,7 @@
 ### Issues
 
 * https://github.com/joshghent/NodeChat/issues/11
-*
+* no issue for this PR
 *
 *
 *
@@ -572,7 +572,7 @@
 ### Pull Requests
 
 1. https://github.com/joshghent/NodeChat/pull/24
-1. 
+1. https://github.com/OTRChat/NodeChat/pull/27
 1. 
 1. 
 1. 
@@ -580,7 +580,7 @@
 ### Blog Posts
 
 1. https://coreyjames.me/2018/10/06/hacktoberfest-week-one/
-1. 
+1. https://coreyjames.me/2018/10/16/hacktoberfest-week-two-react-and-push-js/
 1. 
 1. 
 1. 
