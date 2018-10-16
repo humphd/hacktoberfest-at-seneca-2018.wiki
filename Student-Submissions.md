@@ -117,7 +117,7 @@
 ### Issues
 
 * [Add a new function removeSpecialCharacters](https://github.com/rgehan/hacktoberfest-2k18-katas/issues/478)
-*
+* [Update file paths to use node's path module](https://github.com/acrosman/image2pattern/issues/8)
 *
 *
 *
@@ -125,7 +125,7 @@
 ### Pull Requests
 
 1. [Created function getWordCount](https://github.com/rgehan/hacktoberfest-2k18-katas/pull/477)
-1. 
+1. [Updated image2pattern.js and prepImage.js to use node paths module](https://github.com/acrosman/image2pattern/pull/15)
 1. 
 1. 
 1. 
@@ -133,7 +133,7 @@
 ### Blog Posts
 
 1. [Hacktoberfest First Pull Request](https://shawnblog1.wordpress.com/2018/10/09/hacktoberfest-first-pull-request/)
-1. 
+1. [Hacktober Second Pull Request](https://shawnblog1.wordpress.com/2018/10/16/hacktober-second-pull-request/)
 1. 
 1. 
 1. 
