@@ -386,7 +386,7 @@
 
 1. http://compileofcrap.com/OSD600/3.html
 1. http://compileofcrap.com/OSD600/4.html
-1. http://compileofcrap.com/OSD600/5.html (Coming Soon)
+1. <!-- http://compileofcrap.com/OSD600/5.html (Coming Soon) -->
 1. 
 1. 
 
