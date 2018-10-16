@@ -1300,7 +1300,7 @@
 ### Pull Requests
 
 1. https://github.com/jsonmc/jsonmc/pull/241
-1. Still awaiting a response from developers
+1. https://github.com/codemotion/awesome-cogear/pull/1
 1. 
 1. 
 1. 
