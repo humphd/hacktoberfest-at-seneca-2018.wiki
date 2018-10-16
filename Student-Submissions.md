@@ -217,7 +217,7 @@
 ### Blog Posts
 
 1. https://minyingchen.wordpress.com/2018/10/10/release-0-2-hacktoberfest/
-1. 
+1. https://wordpress.com/post/minyingchen.wordpress.com/53
 1. 
 1. 
 1. 
