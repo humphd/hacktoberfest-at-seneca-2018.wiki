@@ -859,8 +859,8 @@
 
 ### Blog Posts
 
-1. https://medium.com/@juliakmdev/the-shadow-of-the-ruins-looms-above-filling-you-with-determination-303c4362a5b
-2. 
+1. [Part 1 - The shadow of the ruins looms above, filling you with determination.](https://medium.com/@juliakmdev/the-shadow-of-the-ruins-looms-above-filling-you-with-determination-303c4362a5b)
+2. [Part 2 - Determining Priorities](https://medium.com/@juliakmdev/determining-priorities-c137ee997c76)
 3. 
 4. 
 5. 
