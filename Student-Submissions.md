@@ -731,8 +731,8 @@
 
 ### Issues
 
-1. No issue required for editing a existing localization.
-*
+1. No issue required for editing an existing localization.
+2. https://github.com/poush/H2/issues/28
 *
 *
 *
@@ -740,7 +740,7 @@
 ### Pull Requests
 
 1. https://github.com/adobe/brackets/pull/14559
-2. 
+2. https://github.com/poush/H2/pull/60
 3. 
 4. 
 5. 
@@ -748,7 +748,7 @@
 ### Blog Posts
 
 1. http://ruihui.me/OSD600/2018/10/08/first-pull-request-for-hacktoberfest/
-2. 
+2. http://ruihui.me/OSD600/2018/10/16/pull-request-2/
 3. 
 4. 
 5. 
