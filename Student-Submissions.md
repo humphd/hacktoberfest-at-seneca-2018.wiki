@@ -816,15 +816,15 @@
 ### Issues
 
 * [Add monthly event repeat type based on weekday](https://github.com/pyrox18/SchedulerBot/issues/1)
-*
-*
+* [Date and time ranges will throw KeyNotFoundException](https://github.com/pyrox18/SchedulerBot/issues/14)
+* [+event update and list hang when event has no name](https://github.com/pyrox18/SchedulerBot/issues/13)
 *
 *
 
 ### Pull Requests
 
 1. [Fix Issue #1 Add new monthly event repeat type `MonthlyWeekday`](https://github.com/pyrox18/SchedulerBot/pull/5)
-1. 
+1. [Fix Issue#13 +event update and list will hang](https://github.com/pyrox18/SchedulerBot/pull/17)
 1. 
 1. 
 1. 
@@ -832,7 +832,7 @@
 ### Blog Posts
 
 1. [First Hacktoberfest Contribution](https://jespiritutech.wordpress.com/2018/10/08/first-hacktoberfest-contribution/)
-1. 
+1. [Date, Times, and Parsers](https://jespiritutech.wordpress.com/2018/10/15/dates-times-and-parsers/)
 1. 
 1. 
 1. 
