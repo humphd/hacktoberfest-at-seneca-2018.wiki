@@ -341,7 +341,7 @@
 ### Issues
 
 * https://github.com/KaisuoLu/ShowTune/issues/1
-*
+* https://github.com/KaisuoLu/ShowTune/issues/2
 *
 *
 *
@@ -349,7 +349,7 @@
 ### Pull Requests
 
 1. https://github.com/KaisuoLu/ShowTune/pull/3
-1. 
+1. https://github.com/KaisuoLu/ShowTune/pull/5
 1. 
 1. 
 1. 
