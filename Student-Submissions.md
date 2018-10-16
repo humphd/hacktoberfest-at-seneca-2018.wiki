@@ -872,7 +872,7 @@
 ### Issues
 
 * https://github.com/falko-org/Falko/issues/336 (blocked waiting for response from maintainer)
-*
+* https://github.com/travis-ci/travis-ci/issues/10028
 *
 *
 *
@@ -880,7 +880,7 @@
 ### Pull Requests
 
 1. https://github.com/falko-org/Falko/pull/341
-1. 
+1. https://github.com/travis-ci/travis-tasks/pull/159
 1. 
 1. 
 1. 
@@ -888,7 +888,7 @@
 ### Blog Posts
 
 1. https://medium.com/@jrkong.hfd/first-hacktoberfest-pr-from-docker-to-a-readme-edit-8d6821b2f628
-1. 
+1. https://medium.com/@jrkong.hfd/hacktoberfest-pr-2-updating-travis-cis-github-check-report-c16bdde50a73
 1. 
 1. 
 1. 
