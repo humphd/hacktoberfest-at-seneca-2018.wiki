@@ -1084,7 +1084,7 @@
 ### Blog Posts
 
 1. https://wordpress.com/post/hudascoding.wordpress.com/75
-1. 
+2. https://hudascoding.wordpress.com/2018/10/16/hacktoberfest-so-many-struggles/
 1. 
 1. 
 1. 
