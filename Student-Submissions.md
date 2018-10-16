@@ -824,8 +824,8 @@
 ### Pull Requests
 
 1. [Fix Issue #1 Add new monthly event repeat type `MonthlyWeekday`](https://github.com/pyrox18/SchedulerBot/pull/5)
+1. **Hopefully** Fix Issue#14
 1. [Fix Issue#13 +event update and list will hang](https://github.com/pyrox18/SchedulerBot/pull/17)
-1. 
 1. 
 1. 
 
@@ -833,7 +833,7 @@
 
 1. [First Hacktoberfest Contribution](https://jespiritutech.wordpress.com/2018/10/08/first-hacktoberfest-contribution/)
 1. [Date, Times, and Parsers](https://jespiritutech.wordpress.com/2018/10/15/dates-times-and-parsers/)
-1. 
+1. _WIP_
 1. 
 1. 
 
