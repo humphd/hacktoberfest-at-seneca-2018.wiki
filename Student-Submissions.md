@@ -1266,7 +1266,7 @@
 
 * https://github.com/dereknguyen269/ruby_letters/issues/4
 * https://github.com/MD-AZMAL/MD-AZMAL.github.io/issues/7
-*
+* https://github.com/Novice-Paradigm/Cplusplus/issues/74
 *
 *
 
@@ -1274,7 +1274,7 @@
 
 1. https://github.com/dereknguyen269/ruby_letters/pull/18
 1. https://github.com/MD-AZMAL/MD-AZMAL.github.io/pull/26
-1. 
+1. https://github.com/Novice-Paradigm/Cplusplus/pull/82
 1. 
 1. 
 
