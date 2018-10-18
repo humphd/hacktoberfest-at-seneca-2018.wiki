@@ -763,7 +763,7 @@
 * https://github.com/30-seconds/30-seconds-of-code/issues/804
 * https://github.com/Asiatik/codezilla/issues/326
 * https://github.com/DDDGamer/factorio-cheat-sheet/issues/72
-*
+* https://github.com/techgaun/active-forks/issues/15
 
 ### Pull Requests
 
@@ -771,7 +771,7 @@
 1. https://github.com/30-seconds/30-seconds-of-code/pull/805
 1. https://github.com/Asiatik/codezilla/pull/327
 1. https://github.com/DDDGamer/factorio-cheat-sheet/pull/74
-1. 
+1. https://github.com/techgaun/active-forks/pull/16
 
 ### Blog Posts
 
@@ -779,7 +779,7 @@
 1.  https://azouprogrammingblog.wordpress.com/2018/10/06/release-0-2-blog-post-2/
 1.  https://azouprogrammingblog.wordpress.com/2018/10/10/release-0-2-blog-post-3-codezilla/
 1.  https://azouprogrammingblog.wordpress.com/2018/10/13/contributing-to-something-i-use-factorio-cheat-sheet/
-1. 
+1.  https://azouprogrammingblog.wordpress.com/2018/10/18/release-0-2-part-5-active-forks/
 
 
 ***
