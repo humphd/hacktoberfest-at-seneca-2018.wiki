@@ -202,7 +202,7 @@
 
 *  https://github.com/Showndarya/Hacktoberfest/issues/481
 *  https://github.com/jsonmc/jsonmc/issues/1039
-*
+*  https://github.com/Novice-Paradigm/Cplusplus/issues/75
 *
 *
 
@@ -210,7 +210,7 @@
 
 1. https://github.com/Showndarya/Hacktoberfest/pull/489
 1. https://github.com/jsonmc/jsonmc/pull/1040
-1. 
+1. https://github.com/Novice-Paradigm/Cplusplus/pull/98
 1. 
 1. 
 
