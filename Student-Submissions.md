@@ -1351,7 +1351,7 @@
 
 * [Add Vietnamese language support #98](https://github.com/avjinder/Minimal-Todo/issues/98)
 * [quicksort algorithm in python #92](https://github.com/avsingh999/Python-for-beginner/issues/92)
-*
+* https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4811
 *
 *
 
