@@ -1214,6 +1214,7 @@
 * https://github.com/TheRedSpy15/Multi-Go/issues/5
 * https://github.com/mozilla/addons-frontend/issues/6416
 * https://github.com/mozilla/addons-frontend/issues/6368
+* https://github.com/gohugoio/hugo/issues/5040
 
 ### Pull Requests
 
@@ -1221,7 +1222,7 @@
 1. https://github.com/TheRedSpy15/Multi-Go/pull/4
 1. https://github.com/TheRedSpy15/Multi-Go/pull/6
 1. https://github.com/mozilla/addons-frontend/pull/6620
-1. 
+1. https://github.com/gohugoio/hugo/pull/5339
 
 ### Blog Posts
 
