@@ -1228,7 +1228,7 @@
 
 1. https://medium.com/seanprashad/hacktoberfest-part-1-ea90f141d61b
 1. https://medium.com/seanprashad/hacktoberfest-part-2-a5d18b2b6d4c
-1. 
+1. https://medium.com/seanprashad/hacktoberfest-part-3-191efd86279b
 1. 
 1. 
 
