@@ -945,7 +945,7 @@
 
 1. https://medium.com/@volodymyrklymenko/hacktoberfest-2018-1-universal-ethereum-payment-system-ios-app-198e70fe1308
 1. https://medium.com/@volodymyrklymenko/hacktoberfest-2-graph-algorithms-implementation-in-swift-aea21c73ed8e
-1. 
+1. https://medium.com/@volodymyrklymenko/hacktoberfest-3-ios-11-deprecation-warnings-6569df372948
 1. 
 1. 
 
