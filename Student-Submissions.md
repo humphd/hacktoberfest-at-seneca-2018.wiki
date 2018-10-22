@@ -622,7 +622,7 @@
 * https://github.com/filerjs/filer/issues/542
 * https://github.com/Asiatik/codezilla/issues/228
 * https://github.com/maaslalani/Codev/issues/4
-*
+* https://github.com/smoholkar/Contribute-to-HacktoberFest-2018/issues/17
 *
 
 ### Pull Requests
@@ -630,7 +630,7 @@
 1. https://github.com/filerjs/filer/pull/543
 1. https://github.com/Asiatik/codezilla/pull/274
 1. https://github.com/maaslalani/Codev/pull/18
-1. 
+1. https://github.com/smoholkar/Contribute-to-HacktoberFest-2018/pull/32
 1. 
 
 ### Blog Posts
