@@ -873,7 +873,7 @@
 
 * https://github.com/falko-org/Falko/issues/336 (blocked waiting for response from maintainer)
 * https://github.com/travis-ci/travis-ci/issues/10028
-*
+* https://github.com/Microsoft/vscode/issues/60401
 *
 *
 
@@ -881,7 +881,7 @@
 
 1. https://github.com/falko-org/Falko/pull/341
 1. https://github.com/travis-ci/travis-tasks/pull/159
-1. 
+1. https://github.com/xtermjs/xterm.js/pull/1765
 1. 
 1. 
 
