@@ -1269,7 +1269,7 @@
 * https://github.com/dereknguyen269/ruby_letters/issues/4
 * https://github.com/MD-AZMAL/MD-AZMAL.github.io/issues/7
 * https://github.com/Novice-Paradigm/Cplusplus/issues/74
-*
+* https://github.com/smoholkar/Contribute-to-HacktoberFest-2018/issues/22
 *
 
 ### Pull Requests
