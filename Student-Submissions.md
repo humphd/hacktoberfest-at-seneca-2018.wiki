@@ -145,7 +145,7 @@
 ### Issues
 
 *  https://github.com/KamandPrompt/kamandprompt.github.io/issues/46
-*
+*  https://github.com/jsonmc/jsonmc/issues/611
 *
 *
 *
@@ -153,7 +153,7 @@
 ### Pull Requests
 
 1.  https://github.com/KamandPrompt/kamandprompt.github.io/pull/50
-1. 
+1.  https://github.com/jsonmc/jsonmc/pull/1840
 1. 
 1. 
 1. 
