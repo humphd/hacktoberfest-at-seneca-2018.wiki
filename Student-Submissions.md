@@ -797,7 +797,7 @@
 
 1. https://github.com/redditdota/subredditcss/pull/5
 1. https://github.com/odota/web/pull/1890
-1. 
+1. https://github.com/angular/material/pull/11492
 1. 
 1. 
 
