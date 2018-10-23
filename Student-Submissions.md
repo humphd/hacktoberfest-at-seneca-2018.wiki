@@ -1324,7 +1324,7 @@
 
 * https://github.com/Asiatik/codezilla/issues/87
 * https://github.com/erxes/erxes/issues/670
-*
+* https://github.com/Asiatik/codezilla/issues/361
 *
 *
 
@@ -1332,7 +1332,7 @@
 
 1. https://github.com/Asiatik/codezilla/pull/168
 1. https://github.com/erxes/erxes/pull/674
-1. 
+1. https://github.com/Asiatik/codezilla/pull/362
 1. 
 1. 
 
@@ -1340,7 +1340,7 @@
 
 1. https://stephentopensource.wordpress.com/2018/10/08/release-0-2-1/
 1. https://stephentopensource.wordpress.com/2018/10/14/release-0-2-2/
-1. 
+1. https://stephentopensource.wordpress.com/2018/10/22/release-0-2-3/
 1. 
 1. 
 
