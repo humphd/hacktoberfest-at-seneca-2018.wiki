@@ -371,7 +371,7 @@
 * https://github.com/bhavinjawade/Web-Image-Editor/issues/1
 * https://github.com/bhavinjawade/Web-Image-Editor/issues/4
 * https://github.com/cjlcarvalho/crazy-robots/issues/9
-* https://github.com/cjlcarvalho/crazy-robots/issues/6
+* <!-- https://github.com/cjlcarvalho/crazy-robots/issues/6 -->
 *
 
 ### Pull Requests
@@ -379,7 +379,7 @@
 1. https://github.com/bhavinjawade/Web-Image-Editor/pull/3
 1. https://github.com/bhavinjawade/Web-Image-Editor/pull/5
 1. https://github.com/cjlcarvalho/crazy-robots/pull/10
-1. https://github.com/cjlcarvalho/crazy-robots/pull/13
+1. <!-- https://github.com/cjlcarvalho/crazy-robots/pull/13 -->
 1. 
 
 ### Blog Posts
