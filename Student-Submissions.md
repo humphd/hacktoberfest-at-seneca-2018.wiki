@@ -1001,10 +1001,10 @@
 ### Blog Posts
 
 1. https://mordax.io/blog/seneca/2018/10/10/Solidity-Docs.html
-1. 
-1. 
-1. 
-1. 
+1. https://mordax.io/blog/seneca/2018/10/15/Solidity-signed-type-test.html
+1. https://mordax.io/blog/seneca/2018/10/15/Removing-submodule-mentions.html
+1. https://mordax.io/blog/seneca/2018/10/15/Logic-cleanup.html
+1. https://mordax.io/blog/seneca/2018/10/15/Logic-cleanup.html //2 in 1 post
 
 
 ***
