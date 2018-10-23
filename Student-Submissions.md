@@ -1296,7 +1296,7 @@
 
 * https://github.com/jsonmc/jsonmc/issues/232
 * https://github.com/codemotion/cogear.js/issues/7
-*
+* https://github.com/Trustroots/trustroots/issues/753
 *
 *
 
@@ -1304,7 +1304,7 @@
 
 1. https://github.com/jsonmc/jsonmc/pull/241
 1. https://github.com/codemotion/awesome-cogear/pull/1
-1. 
+1. https://github.com/Trustroots/trustroots/pull/762
 1. 
 1. 
 
@@ -1312,7 +1312,7 @@
 
 1. https://whilenotzero.wordpress.com/2018/10/08/hacktoberfest-pt-1/
 1. https://whilenotzero.wordpress.com/2018/10/15/hacktoberfest-pt-2/
-1. 
+1. https://whilenotzero.wordpress.com/2018/10/23/hacktoberfest-pt-3-using-mongodb/
 1. 
 1. 
 
