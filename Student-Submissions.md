@@ -677,7 +677,7 @@
 
 * https://github.com/mukulgoyal793/HelloWorld/issues/1
 * https://github.com/damcclean/hacktoberfest-finder/issues/20
-*
+* https://github.com/TryGhost/Ghost/issues/10041
 *
 *
 
@@ -685,7 +685,7 @@
 
 1. https://github.com/mukulgoyal793/HelloWorld/pull/28
 2. https://github.com/damcclean/hacktoberfest-finder/pull/25
-3. 
+3. https://github.com/TryGhost/Ghost/pull/10046
 4. 
 5. 
 
@@ -693,7 +693,7 @@
 
 1. http://dilanguneratne.ddns.net/happy-hacktoberfest-2018/
 2. http://dilanguneratne.ddns.net/hacktoberfect-finder/
-3. 
+3. http://dilanguneratne.ddns.net/hactoberfest-part-3-ghost/
 4. 
 5. 
 
