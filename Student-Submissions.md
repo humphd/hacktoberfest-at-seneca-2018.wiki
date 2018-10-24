@@ -302,7 +302,7 @@
 
 1. [Hacktoberfest -Week One](https://medium.com/merag/hacktoberfest-week-one-aace34f39742)
 1. [Hacktoberfest -Week Two](https://medium.com/merag/hacktoberfest-week-two-9c0b8f6cb22d)
-1. 
+1. [Hacktoberfest -Week Three](https://medium.com/merag/hacktoberfest-week-three-6e11cf5febfc)
 1. 
 1. 
 
