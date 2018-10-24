@@ -1215,6 +1215,8 @@
 * https://github.com/mozilla/addons-frontend/issues/6416
 * https://github.com/mozilla/addons-frontend/issues/6368
 * https://github.com/gohugoio/hugo/issues/5040
+* https://github.com/auth0/open-source-template/issues/4
+* https://github.com/openebs/node-disk-manager/issues/166
 
 ### Pull Requests
 
@@ -1223,6 +1225,8 @@
 1. https://github.com/TheRedSpy15/Multi-Go/pull/6
 1. https://github.com/mozilla/addons-frontend/pull/6620
 1. https://github.com/gohugoio/hugo/pull/5339
+1. https://github.com/auth0/open-source-template/pull/5
+1. https://github.com/openebs/node-disk-manager/pull/167
 
 ### Blog Posts
 
