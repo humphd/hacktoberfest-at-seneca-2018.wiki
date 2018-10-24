@@ -931,7 +931,7 @@
 * https://github.com/matterinc/DiveLane/issues/40
 * https://github.com/AllAlgorithms/swift/issues/1
 * https://github.com/brave/brave-ios/issues/342
-*
+* https://github.com/ExpediaDotCom/adaptive-alerting/issues/235
 
 ### Pull Requests
 
@@ -939,7 +939,7 @@
 1. https://github.com/matterinc/DiveLane/pull/45
 1. https://github.com/AllAlgorithms/swift/pull/16
 1. https://github.com/brave/brave-ios/pull/349
-1. 
+1. https://github.com/ExpediaDotCom/adaptive-alerting/pull/237
 
 ### Blog Posts
 
