@@ -1779,7 +1779,7 @@
 
 * https://github.com/jsonmc/jsonmc/issues/853
 * https://github.com/Showndarya/Hacktoberfest/issues/884
-*
+* https://github.com/rsenwar/Make-Your-First-Pull-Request/issues/56
 *
 *
 
@@ -1787,7 +1787,7 @@
 
 1. https://github.com/jsonmc/jsonmc/pull/901
 1. https://github.com/Showndarya/Hacktoberfest/pull/1086
-1. 
+1. https://github.com/rsenwar/Make-Your-First-Pull-Request/pull/74
 1. 
 1. 
 
