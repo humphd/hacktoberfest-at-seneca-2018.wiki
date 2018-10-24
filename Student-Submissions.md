@@ -286,7 +286,7 @@
 
 * [Hepek-Examples issue #4](https://github.com/sake92/hepek-examples/issues/4)
 * [Pubg-royale issue #2](https://github.com/kuper-adrian/pubg-royale/issues/2)
-*
+* [MicrsoftDocs Virtualization Documentation issue #871](https://github.com/MicrosoftDocs/Virtualization-Documentation/issues/871)
 *
 *
 
@@ -294,7 +294,7 @@
 
 1. [Hepek-Examples PR #5](https://github.com/sake92/hepek-examples/pull/5)
 1. [Pubg-royale PR #6](https://github.com/kuper-adrian/pubg-royale/pull/6)
-1. 
+1. [MicrsoftDocs Virtualization Documentation PR #886](https://github.com/MicrosoftDocs/Virtualization-Documentation/pull/886)
 1. 
 1. 
 
