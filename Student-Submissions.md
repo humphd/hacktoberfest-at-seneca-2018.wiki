@@ -119,7 +119,7 @@
 * [Add a new function removeSpecialCharacters](https://github.com/rgehan/hacktoberfest-2k18-katas/issues/478)
 * [Update file paths to use node's path module](https://github.com/acrosman/image2pattern/issues/8)
 * [Dropdown menu does not show in discussion details (Vuejs)](https://github.com/iluminar/goodwork/issues/335)
-*
+* [Improve Search Results](https://github.com/vshelke/bookpro/issues/31)
 *
 
 ### Pull Requests
@@ -127,7 +127,7 @@
 1. [Created function getWordCount](https://github.com/rgehan/hacktoberfest-2k18-katas/pull/477)
 1. [Updated image2pattern.js and prepImage.js to use node paths module](https://github.com/acrosman/image2pattern/pull/15)
 1. [Bugfix Issue #335 : Discussion Details dropdown menu not showing](https://github.com/iluminar/goodwork/pull/352)
-1. 
+1. [Made changes to improve search results](https://github.com/vshelke/bookpro/pull/49)
 1. 
 
 ### Blog Posts
