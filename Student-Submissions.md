@@ -516,7 +516,7 @@
 ### Pull Requests
 
 1. https://github.com/Openarl/PathOfBuilding/pull/1219
-1. 
+1. https://github.com/Microsoft/vscode/pull/61186
 1. 
 1. 
 1. 
@@ -524,7 +524,7 @@
 ### Blog Posts
 
 1. https://brettlarney.wordpress.com/2018/10/07/hacktoberfest-2018/
-1. 
+1. https://brettlarney.wordpress.com/2018/10/24/contributing-to-vscode/
 1. 
 1. 
 1. 
