@@ -1283,7 +1283,7 @@
 1. https://github.com/dereknguyen269/ruby_letters/pull/18
 1. https://github.com/MD-AZMAL/MD-AZMAL.github.io/pull/26
 1. https://github.com/Novice-Paradigm/Cplusplus/pull/82
-1. 
+1. https://github.com/smoholkar/Contribute-to-HacktoberFest-2018/pull/49
 1. 
 
 ### Blog Posts
