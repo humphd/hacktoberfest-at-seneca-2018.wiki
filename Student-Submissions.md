@@ -1549,16 +1549,16 @@
 
 * https://github.com/Passok11/todo-list-node-cli/issues/30
 * https://github.com/jonschlinkert/randomatic/issues/18
-*
-*
+* https://github.com/silogizma/therefore/issues/13
+* https://github.com/floppylab/clean-code/issues/20
 *
 
 ### Pull Requests
 
 1. https://github.com/Passok11/todo-list-node-cli/pull/31
 1. https://github.com/jonschlinkert/randomatic/pull/19
-1. 
-1. 
+1. https://github.com/silogizma/therefore/pull/14
+1. https://github.com/floppylab/clean-code/pull/21
 1. 
 
 ### Blog Posts
