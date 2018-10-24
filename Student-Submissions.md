@@ -1217,6 +1217,7 @@
 * https://github.com/gohugoio/hugo/issues/5040
 * https://github.com/auth0/open-source-template/issues/4
 * https://github.com/openebs/node-disk-manager/issues/166
+* https://github.com/Nexmo/nexmo-cli/issues/159
 
 ### Pull Requests
 
@@ -1227,6 +1228,7 @@
 1. https://github.com/gohugoio/hugo/pull/5339
 1. https://github.com/auth0/open-source-template/pull/5
 1. https://github.com/openebs/node-disk-manager/pull/167
+1. https://github.com/Nexmo/nexmo-cli/pull/184
 
 ### Blog Posts
 
