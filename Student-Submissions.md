@@ -845,7 +845,7 @@
 
 * https://github.com/zen-audio-player/zen-audio-player.github.io/issues/293
 * https://github.com/gothinkster/vue-realworld-example-app/issues/69
-* https://github.com/gothinkster/vue-realworld-example-app/issues/68
+* https://github.com/wonderunit/storyboarder/issues/1312
 *
 *
 
@@ -853,7 +853,7 @@
 
 1. https://github.com/zen-audio-player/zen-audio-player.github.io/pull/296
 2. https://github.com/gothinkster/vue-realworld-example-app/pull/72
-3. 
+3. https://github.com/wonderunit/storyboarder/pull/1416
 4. 
 5. 
 
