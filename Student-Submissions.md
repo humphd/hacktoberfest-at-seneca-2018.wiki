@@ -482,7 +482,7 @@
 * https://github.com/vicky002/AlgoWiki/issues/225
 * https://github.com/Rahul-Vijay/C_plus_plus_Algos/issues/3
 * https://github.com/Rahul-Vijay/C_plus_plus_Algos/issues/41
-*
+* https://github.com/pandas-dev/pandas/issues/23334
 *
 
 ### Pull Requests
@@ -490,7 +490,7 @@
 1. https://github.com/vicky002/AlgoWiki/pull/261
 1. https://github.com/Rahul-Vijay/C_plus_plus_Algos/pull/40
 1. https://github.com/Rahul-Vijay/C_plus_plus_Algos/pull/43
-1. 
+1. https://github.com/pandas-dev/pandas/pull/23336
 1. 
 
 ### Blog Posts
@@ -498,7 +498,7 @@
 1. https://opensource-topics.blogspot.com/2018/10/open-source-contribution-release-021.html
 1. https://opensource-topics.blogspot.com/2018/10/open-source-contribution-release-022.html
 1. Coming soon...
-1. 
+1. Coming soon...
 1. 
 
 
