@@ -211,7 +211,7 @@
 1. https://github.com/Showndarya/Hacktoberfest/pull/489
 1. https://github.com/jsonmc/jsonmc/pull/1040
 1. https://github.com/Novice-Paradigm/Cplusplus/pull/98
-1. 
+1. https://github.com/erxes/erxes-widgets/pull/86
 1. 
 
 ### Blog Posts
