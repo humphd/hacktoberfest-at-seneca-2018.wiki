@@ -593,15 +593,15 @@
 
 * https://github.com/mozilla-mobile/focus-ios/issues/1393
 * https://github.com/mozilla-mobile/focus-ios/issues/1419
-*
-*
+* https://github.com/brave/brave-ios/issues/322
+* https://github.com/mozilla-mobile/focus-ios/issues/1478
 *
 
 ### Pull Requests
 
 1. https://github.com/mozilla-mobile/focus-ios/pull/1416
 1. https://github.com/mozilla-mobile/focus-ios/pull/1420
-1. 
+1. https://github.com/brave/brave-ios/pull/351
 1. 
 1. 
 
