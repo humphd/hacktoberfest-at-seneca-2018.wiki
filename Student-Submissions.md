@@ -162,7 +162,7 @@
 
 1.  https://danosd600.wordpress.com/2018/10/05/release0-2_part1/
 1.  https://danosd600.wordpress.com/2018/10/11/release-0-2-part-2/
-1. 
+1.  https://danosd600.wordpress.com/2018/10/18/release-0-2-part-3/
 1. 
 1.
 
