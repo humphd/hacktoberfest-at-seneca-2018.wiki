@@ -678,23 +678,23 @@
 * https://github.com/mukulgoyal793/HelloWorld/issues/1
 * https://github.com/damcclean/hacktoberfest-finder/issues/20
 * https://github.com/TryGhost/Ghost/issues/10041
-*
-*
+* https://github.com/internetarchive/openlibrary/issues/1426
+* 
 
 ### Pull Requests
 
 1. https://github.com/mukulgoyal793/HelloWorld/pull/28
 2. https://github.com/damcclean/hacktoberfest-finder/pull/25
 3. https://github.com/TryGhost/Ghost/pull/10046
-4. 
+4. https://github.com/internetarchive/openlibrary/pull/1430
 5. 
 
 ### Blog Posts
 
 1. http://dilanguneratne.ddns.net/happy-hacktoberfest-2018/
 2. http://dilanguneratne.ddns.net/hacktoberfect-finder/
-3. http://dilanguneratne.ddns.net/hactoberfest-part-3-ghost/
-4. 
+3. http://dilanguneratne.ddns.net/hacktoberfest-part-3-ghost/
+4. http://dilanguneratne.ddns.net/hacktoberfest-part-4-openlibrary/
 5. 
 
 
