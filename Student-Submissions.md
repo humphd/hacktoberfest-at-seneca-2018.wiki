@@ -602,7 +602,7 @@
 1. https://github.com/mozilla-mobile/focus-ios/pull/1416
 1. https://github.com/mozilla-mobile/focus-ios/pull/1420
 1. https://github.com/brave/brave-ios/pull/351
-1. 
+1. https://github.com/mozilla-mobile/focus-ios/pull/1499
 1. 
 
 ### Blog Posts
