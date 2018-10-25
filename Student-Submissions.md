@@ -517,8 +517,8 @@
 
 1. https://github.com/Openarl/PathOfBuilding/pull/1219
 1. https://github.com/Microsoft/vscode/pull/61186
-1. 
-1. 
+1. https://github.com/Openarl/PathOfBuilding/pull/1237
+1. https://github.com/codyogden/killedbygoogle/pull/141
 1. 
 
 ### Blog Posts
