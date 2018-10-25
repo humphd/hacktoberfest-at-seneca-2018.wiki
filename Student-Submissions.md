@@ -1358,16 +1358,16 @@
 
 * [Add Vietnamese language support #98](https://github.com/avjinder/Minimal-Todo/issues/98)
 * [quicksort algorithm in python #92](https://github.com/avsingh999/Python-for-beginner/issues/92)
-* https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4811
 * [Added one question to the quiz #7](https://github.com/saiij/editable-web-quiz/issues/7)
+* 
 *
 
 ### Pull Requests
 
 1. [Fix #98: Add Vietnamese language support #99](https://github.com/avjinder/Minimal-Todo/pull/99)
 2. [Fix #92: quicksort algorithm in python #114](https://github.com/avsingh999/Python-for-beginner/pull/114)
-3. ongoing
-4. [Fix #7: Added one question to the quiz #36](https://github.com/saiij/editable-web-quiz/pull/36)
+3. [Fix #7: Added one question to the quiz #36](https://github.com/saiij/editable-web-quiz/pull/36)
+4. 
 5. 
 
 ### Blog Posts
