@@ -204,7 +204,7 @@
 *  https://github.com/jsonmc/jsonmc/issues/1039
 *  https://github.com/Novice-Paradigm/Cplusplus/issues/75
 *  https://github.com/erxes/erxes-widgets/issues/79
-*
+*  https://github.com/floppylab/clean-code/issues/11
 
 ### Pull Requests
 
@@ -212,7 +212,7 @@
 1. https://github.com/jsonmc/jsonmc/pull/1040
 1. https://github.com/Novice-Paradigm/Cplusplus/pull/98
 1. https://github.com/erxes/erxes-widgets/pull/86
-1. 
+1. https://github.com/floppylab/clean-code/pull/27
 
 ### Blog Posts
 
