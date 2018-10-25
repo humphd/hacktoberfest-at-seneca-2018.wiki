@@ -490,7 +490,7 @@
 1. https://github.com/vicky002/AlgoWiki/pull/261
 1. https://github.com/Rahul-Vijay/C_plus_plus_Algos/pull/40
 1. https://github.com/Rahul-Vijay/C_plus_plus_Algos/pull/43
-1. https://github.com/pandas-dev/pandas/pull/23336
+1. https://github.com/pandas-dev/pandas/pull/23336, https://github.com/pandas-dev/pandas/pull/23341
 1. 
 
 ### Blog Posts
