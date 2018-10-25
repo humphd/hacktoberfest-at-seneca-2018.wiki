@@ -203,7 +203,7 @@
 *  https://github.com/Showndarya/Hacktoberfest/issues/481
 *  https://github.com/jsonmc/jsonmc/issues/1039
 *  https://github.com/Novice-Paradigm/Cplusplus/issues/75
-*
+*  https://github.com/erxes/erxes-widgets/issues/79
 *
 
 ### Pull Requests
