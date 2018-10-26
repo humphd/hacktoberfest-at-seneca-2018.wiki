@@ -147,7 +147,7 @@
 *  https://github.com/KamandPrompt/kamandprompt.github.io/issues/46
 *  https://github.com/jsonmc/jsonmc/issues/611
 *  https://github.com/Showndarya/Hacktoberfest/issues/355
-*
+*  https://github.com/nghminh163/hacktoberfun/issues/2
 *
 
 ### Pull Requests
@@ -155,7 +155,7 @@
 1.  https://github.com/KamandPrompt/kamandprompt.github.io/pull/50
 1.  https://github.com/jsonmc/jsonmc/pull/1840
 1.  https://github.com/Showndarya/Hacktoberfest/pull/1591
-1. 
+1.  https://github.com/nghminh163/hacktoberfun/pull/92
 1. 
 
 ### Blog Posts
