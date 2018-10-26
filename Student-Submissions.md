@@ -1321,7 +1321,7 @@
 1. https://whilenotzero.wordpress.com/2018/10/08/hacktoberfest-pt-1/
 1. https://whilenotzero.wordpress.com/2018/10/15/hacktoberfest-pt-2/
 1. https://whilenotzero.wordpress.com/2018/10/23/hacktoberfest-pt-3-using-mongodb/
-1. 
+1. https://whilenotzero.wordpress.com/2018/10/26/hacktoberfest-pt-4-rounding-the-bend/
 1. 
 
 
