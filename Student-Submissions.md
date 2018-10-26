@@ -679,7 +679,7 @@
 * https://github.com/damcclean/hacktoberfest-finder/issues/20
 * https://github.com/TryGhost/Ghost/issues/10041
 * https://github.com/internetarchive/openlibrary/issues/1426
-* 
+* https://github.com/auth0/docs/issues/6865
 
 ### Pull Requests
 
@@ -687,7 +687,7 @@
 2. https://github.com/damcclean/hacktoberfest-finder/pull/25
 3. https://github.com/TryGhost/Ghost/pull/10046
 4. https://github.com/internetarchive/openlibrary/pull/1430
-5. 
+5. https://github.com/auth0/docs/pull/6866
 
 ### Blog Posts
 
@@ -695,7 +695,7 @@
 2. http://dilanguneratne.ddns.net/hacktoberfect-finder/
 3. http://dilanguneratne.ddns.net/hacktoberfest-part-3-ghost/
 4. http://dilanguneratne.ddns.net/hacktoberfest-part-4-openlibrary/
-5. 
+5. http://dilanguneratne.ddns.net/hacktoberfest-part-5-auth0/
 
 
 ***
