@@ -372,7 +372,8 @@
 * https://github.com/bhavinjawade/Web-Image-Editor/issues/4
 * https://github.com/cjlcarvalho/crazy-robots/issues/9
 * https://github.com/cjlcarvalho/crazy-robots/issues/6
-*
+* https://github.com/cjlcarvalho/crazy-robots/issues/14
+* https://github.com/cjlcarvalho/crazy-robots/issues/16
 
 ### Pull Requests
 
@@ -380,7 +381,8 @@
 1. https://github.com/bhavinjawade/Web-Image-Editor/pull/5
 1. https://github.com/cjlcarvalho/crazy-robots/pull/10
 1. https://github.com/cjlcarvalho/crazy-robots/pull/13
-1. 
+1. https://github.com/cjlcarvalho/crazy-robots/pull/15
+1. https://github.com/cjlcarvalho/crazy-robots/pull/17
 
 ### Blog Posts
 
@@ -388,7 +390,7 @@
 1. http://compileofcrap.com/OSD600/4.html
 1. http://compileofcrap.com/OSD600/5.html
 1. http://compileofcrap.com/OSD600/6.html
-1. 
+1. http://compileofcrap.com/OSD600/7.html
 
 
 ***
