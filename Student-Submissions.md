@@ -1374,7 +1374,7 @@
 
 1. https://xdtruong.blogspot.com/2018/10/osd600release02hactoberfectpost1.html
 2. https://xdtruong.blogspot.com/2018/10/osd600release02-hacktoberfect-post2.html
-3. 
+3. https://xdtruong.blogspot.com/2018/10/osd600release02-hacktoberfect-post3.html
 4. 
 5. 
 
