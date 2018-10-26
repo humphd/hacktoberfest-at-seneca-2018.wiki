@@ -792,7 +792,7 @@
 * https://github.com/redditdota/subredditcss/issues/4
 * https://github.com/odota/web/issues/1883
 * https://github.com/angular/material/issues/11259
-*
+* https://github.com/redditdota/match-tracker/issues/1
 *
 
 ### Pull Requests
@@ -800,7 +800,7 @@
 1. https://github.com/redditdota/subredditcss/pull/5
 1. https://github.com/odota/web/pull/1890
 1. https://github.com/angular/material/pull/11492
-1. 
+1. https://github.com/redditdota/match-tracker/pull/2
 1. 
 
 ### Blog Posts
