@@ -1389,7 +1389,8 @@
 * https://github.com/Showndarya/Hacktoberfest/issues/884#issuecomment-429974562
 * https://github.com/erxes/erxes-widgets/issues/79#issuecomment-433178894
 * https://github.com/joelnet/MojiScript/issues/221#issuecomment-433229216
-*
+* https://github.com/rgehan/hacktoberfest-2k18-katas/issues/953#issuecomment-433289311
+* https://github.com/rgehan/hacktoberfest-2k18-katas/issues/1057#issue-374238512 
 
 ### Pull Requests
 
@@ -1397,7 +1398,7 @@
 2. https://github.com/Showndarya/Hacktoberfest/pull/1164#issue-223018572
 3. https://github.com/erxes/erxes-widgets/pull/87
 4. https://github.com/joelnet/MojiScript/pull/238
-5. 
+5. https://github.com/rgehan/hacktoberfest-2k18-katas/pull/1056#issue-225980495
 
 ### Blog Posts
 
