@@ -1305,7 +1305,7 @@
 * https://github.com/jsonmc/jsonmc/issues/232
 * https://github.com/codemotion/cogear.js/issues/7
 * https://github.com/Trustroots/trustroots/issues/753
-*
+* https://github.com/Ignitus/Ignitus-Client-Side-Development/issues/142
 *
 
 ### Pull Requests
@@ -1313,7 +1313,7 @@
 1. https://github.com/jsonmc/jsonmc/pull/241
 1. https://github.com/codemotion/awesome-cogear/pull/1
 1. https://github.com/Trustroots/trustroots/pull/762
-1. 
+1. https://github.com/Ignitus/Ignitus-Client-Side-Development/pull/146
 1. 
 
 ### Blog Posts
