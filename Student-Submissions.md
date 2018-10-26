@@ -1362,7 +1362,7 @@
 * [quicksort algorithm in python #92](https://github.com/avsingh999/Python-for-beginner/issues/92)
 * [Added one question to the quiz #7](https://github.com/saiij/editable-web-quiz/issues/7)
 * [Add Selection Sort in C++ #363](https://github.com/Asiatik/codezilla/issues/363)
-*
+* [Add "Queen of Katwe" movie in the list of movies](https://github.com/jsonmc/jsonmc/issues/2133)
 
 ### Pull Requests
 
@@ -1370,7 +1370,7 @@
 2. [Fix #92: quicksort algorithm in python #114](https://github.com/avsingh999/Python-for-beginner/pull/114)
 3. [Fix #7: Added one question to the quiz #36](https://github.com/saiij/editable-web-quiz/pull/36)
 4. [Added Selection Sort in C++ #364](https://github.com/Asiatik/codezilla/pull/364)
-5. 
+5. [Fix #2133 Added "Queen of Katwe" movie #2142](https://github.com/jsonmc/jsonmc/pull/2142)
 
 ### Blog Posts
 
