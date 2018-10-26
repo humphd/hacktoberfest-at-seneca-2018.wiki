@@ -1359,7 +1359,7 @@
 * [Add Vietnamese language support #98](https://github.com/avjinder/Minimal-Todo/issues/98)
 * [quicksort algorithm in python #92](https://github.com/avsingh999/Python-for-beginner/issues/92)
 * [Added one question to the quiz #7](https://github.com/saiij/editable-web-quiz/issues/7)
-* 
+* [Add Selection Sort in C++ #363](https://github.com/Asiatik/codezilla/issues/363)
 *
 
 ### Pull Requests
@@ -1367,7 +1367,7 @@
 1. [Fix #98: Add Vietnamese language support #99](https://github.com/avjinder/Minimal-Todo/pull/99)
 2. [Fix #92: quicksort algorithm in python #114](https://github.com/avsingh999/Python-for-beginner/pull/114)
 3. [Fix #7: Added one question to the quiz #36](https://github.com/saiij/editable-web-quiz/pull/36)
-4. 
+4. [Added Selection Sort in C++ #364](https://github.com/Asiatik/codezilla/pull/364)
 5. 
 
 ### Blog Posts
