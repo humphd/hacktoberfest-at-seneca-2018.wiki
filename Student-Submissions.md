@@ -1536,7 +1536,7 @@
 * https://github.com/jonschlinkert/randomatic/issues/18
 * https://github.com/silogizma/therefore/issues/13
 * https://github.com/floppylab/clean-code/issues/20
-*
+* https://github.com/floppylab/clean-code/issues/14
 
 ### Pull Requests
 
@@ -1544,7 +1544,7 @@
 1. https://github.com/jonschlinkert/randomatic/pull/19
 1. https://github.com/silogizma/therefore/pull/14
 1. https://github.com/floppylab/clean-code/pull/21
-1. 
+1. https://github.com/floppylab/clean-code/pull/29
 
 ### Blog Posts
 
