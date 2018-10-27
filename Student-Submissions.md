@@ -705,16 +705,16 @@
 
 ### Issues
 
-*
-*
+1. https://github.com/piyush97/HelloWorld/issues/5
+2. https://github.com/madduci/opencv_demo/issues/1
 *
 *
 *
 
 ### Pull Requests
 
-1. 
-1. 
+1. https://github.com/piyush97/HelloWorld/pull/24
+2. https://github.com/madduci/opencv_demo/pull/2
 1. 
 1. 
 1. 
