@@ -1234,6 +1234,7 @@
 1. https://github.com/openebs/node-disk-manager/pull/167
 1. https://github.com/Nexmo/nexmo-cli/pull/184
 1. https://github.com/hasura/gitkube/pull/99
+1. https://github.com/mozilla/addons-frontend/pull/6761
 
 ### Blog Posts
 
