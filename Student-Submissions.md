@@ -172,9 +172,9 @@
 
 ### Issues
 
-*https://github.com/abhijitparida/hacktobermap/issues/1
-*https://github.com/naveentata/Sortings-in-different-Languages/issues/1
-*https://github.com/SyamSundarKirubakaran/Android-Jetpack/issues/12
+* https://github.com/abhijitparida/hacktobermap/issues/1
+* https://github.com/naveentata/Sortings-in-different-Languages/issues/1
+* https://github.com/SyamSundarKirubakaran/Android-Jetpack/issues/12
 *
 *
 
@@ -897,34 +897,6 @@
 
 
 ***
-## [@jtj9817](https://github.com/jtj9817) - Joshua Jadulco
-
-### Issues
-
-*
-*
-*
-*
-*
-
-### Pull Requests
-
-1. 
-1. 
-1. 
-1. 
-1. 
-
-### Blog Posts
-
-1. 
-1. 
-1. 
-1. 
-1. 
-
-
-***
 ## [@klymenkoo](https://github.com/klymenkoo) - Volodymyr Klymenko
 
 ### Issues
@@ -1184,7 +1156,7 @@
 
 ### Issues
 
-*https://github.com/facebook/osquery/issues/5061
+* https://github.com/facebook/osquery/issues/5061
 *
 *
 *
@@ -1612,34 +1584,6 @@
 
 
 ***
-## [@biskit1](https://github.com/biskit1) - Chaya Danzinger
-
-### Issues
-
-* 
-*
-*
-*
-*
-
-### Pull Requests
-
-1. 
-1. 
-1. 
-1. 
-1. 
-
-### Blog Posts
-
-1. 
-1. 
-1. 
-1. 
-1. 
-
-
-***
 ## [@YuechengWu](https://github.com/YuechengWu) - Yuecheng Wu
 
 ### Issues
@@ -1805,6 +1749,7 @@
 1. 
 1. 
 1. 
+
 
 ***
 ## [@rhayes2](https://github.com/rhayes2) - Ryan Hayes
