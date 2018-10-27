@@ -1250,16 +1250,16 @@
 
 ### Issues
 
-*
-*
+* https://github.com/piyush97/HelloWorld/issues/5
+* https://github.com/rathoresrikant/HacktoberFestContribute/issues/576
 *
 *
 *
 
 ### Pull Requests
 
-1. 
-1. 
+1. https://github.com/piyush97/HelloWorld/pull/29
+1. https://github.com/rathoresrikant/HacktoberFestContribute/pull/599
 1. 
 1. 
 1. 
