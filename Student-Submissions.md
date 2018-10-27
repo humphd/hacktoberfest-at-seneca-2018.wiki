@@ -1211,10 +1211,8 @@
 ### Issues
 
 * https://github.com/MicrosoftDocs/Virtualization-Documentation/issues/848
-* https://github.com/TheRedSpy15/Multi-Go/issues/1
 * https://github.com/TheRedSpy15/Multi-Go/issues/3
 * https://github.com/TheRedSpy15/Multi-Go/issues/5
-* https://github.com/mozilla/addons-frontend/issues/6416
 * https://github.com/mozilla/addons-frontend/issues/6368
 * https://github.com/gohugoio/hugo/issues/5040
 * https://github.com/auth0/open-source-template/issues/4
