@@ -107,7 +107,7 @@
 1. [First Hacktoberfest blog post!](https://bhung6494.wordpress.com/2018/10/04/hacktoberfest-is-here/)
 1. [Second bug fix!](https://bhung6494.wordpress.com/2018/10/13/second-bug-fix/)
 1. [Third bug fix!](https://bhung6494.wordpress.com/2018/10/26/continuing-with-hacktoberfest/)
-1. 
+1. [Fourth bug fix!](https://bhung6494.wordpress.com/2018/10/26/almost-done/)
 1. 
 
 
