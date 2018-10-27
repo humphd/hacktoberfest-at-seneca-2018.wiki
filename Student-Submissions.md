@@ -934,6 +934,7 @@
 * https://github.com/AllAlgorithms/swift/issues/1
 * https://github.com/brave/brave-ios/issues/342
 * https://github.com/ExpediaDotCom/adaptive-alerting/issues/235
+* https://github.com/mozilla/addons-frontend/issues/6755
 
 ### Pull Requests
 
@@ -942,6 +943,7 @@
 1. https://github.com/AllAlgorithms/swift/pull/16
 1. https://github.com/brave/brave-ios/pull/349
 1. https://github.com/ExpediaDotCom/adaptive-alerting/pull/237
+1. https://github.com/mozilla/addons-frontend/pull/6762
 
 ### Blog Posts
 
