@@ -485,7 +485,7 @@
 * https://github.com/Rahul-Vijay/C_plus_plus_Algos/issues/3
 * https://github.com/Rahul-Vijay/C_plus_plus_Algos/issues/41
 * https://github.com/pandas-dev/pandas/issues/23334
-*
+* https://github.com/pandas-dev/pandas/issues/22872
 
 ### Pull Requests
 
