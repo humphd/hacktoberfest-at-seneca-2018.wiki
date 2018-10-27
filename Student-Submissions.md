@@ -1220,6 +1220,8 @@
 * https://github.com/auth0/open-source-template/issues/4
 * https://github.com/openebs/node-disk-manager/issues/166
 * https://github.com/Nexmo/nexmo-cli/issues/159
+* https://github.com/hasura/gitkube/issues/92
+* https://github.com/mozilla/addons-frontend/issues/2346
 
 ### Pull Requests
 
@@ -1231,6 +1233,7 @@
 1. https://github.com/auth0/open-source-template/pull/5
 1. https://github.com/openebs/node-disk-manager/pull/167
 1. https://github.com/Nexmo/nexmo-cli/pull/184
+1. https://github.com/hasura/gitkube/pull/99
 
 ### Blog Posts
 
