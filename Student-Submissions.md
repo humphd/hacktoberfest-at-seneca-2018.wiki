@@ -493,7 +493,7 @@
 1. https://github.com/Rahul-Vijay/C_plus_plus_Algos/pull/40
 1. https://github.com/Rahul-Vijay/C_plus_plus_Algos/pull/43
 1. https://github.com/pandas-dev/pandas/pull/23336, https://github.com/pandas-dev/pandas/pull/23341
-1. 
+1. https://github.com/pandas-dev/pandas/pull/23370
 
 ### Blog Posts
 
@@ -501,7 +501,7 @@
 1. https://opensource-topics.blogspot.com/2018/10/open-source-contribution-release-022.html
 1. Coming soon...
 1. Coming soon...
-1. 
+1. Coming soon...
 
 
 ***
