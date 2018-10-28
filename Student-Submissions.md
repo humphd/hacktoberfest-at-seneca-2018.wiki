@@ -513,7 +513,7 @@
 *
 *
 *
-*
+* https://github.com/scrabill/how-many-days-until-halloween/issues/226
 
 ### Pull Requests
 
@@ -521,13 +521,13 @@
 1. https://github.com/Microsoft/vscode/pull/61186
 1. https://github.com/Openarl/PathOfBuilding/pull/1237
 1. https://github.com/codyogden/killedbygoogle/pull/141
-1. 
+1. https://github.com/scrabill/how-many-days-until-halloween/pull/256
 
 ### Blog Posts
 
 1. https://brettlarney.wordpress.com/2018/10/07/hacktoberfest-2018/
 1. https://brettlarney.wordpress.com/2018/10/24/contributing-to-vscode/
-1. 
+1. https://brettlarney.wordpress.com/2018/10/28/my-third-contribution/
 1. 
 1. 
 
