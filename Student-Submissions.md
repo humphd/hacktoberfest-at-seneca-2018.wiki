@@ -998,9 +998,9 @@
 
 1. https://github.com/Showndarya/Hacktoberfest/pull/345
 2. https://github.com/30-seconds/30-seconds-of-code/pull/838
-1. 
-1. 
-1. 
+3. https://github.com/rgehan/hacktoberfest-2k18-katas/pull/1045
+4. https://github.com/SwitchbladeBot/switchblade/pull/399
+5. https://github.com/danilowoz/create-vue-content-loader/pull/2
 
 ### Blog Posts
 
