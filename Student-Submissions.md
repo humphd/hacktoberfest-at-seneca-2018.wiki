@@ -539,16 +539,16 @@
 
 * https://github.com/lk-geimfari/awesomo/issues/101
 * https://github.com/lk-geimfari/awesomo/issues/149 
-*
-*
+* https://github.com/Azure/brigade/issues/469
+* https://github.com/pyrox18/SchedulerBot/issues/16
 *
 
 ### Pull Requests
 
 1. https://github.com/lk-geimfari/awesomo/pull/150
 1. 
-1. 
-1. 
+1. https://github.com/Azure/brigade/pull/670
+1. https://github.com/pyrox18/SchedulerBot/pull/21
 1. 
 
 ### Blog Posts
