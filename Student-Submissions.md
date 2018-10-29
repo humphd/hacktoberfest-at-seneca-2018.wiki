@@ -625,7 +625,7 @@
 * https://github.com/Asiatik/codezilla/issues/228
 * https://github.com/maaslalani/Codev/issues/4
 * https://github.com/smoholkar/Contribute-to-HacktoberFest-2018/issues/17
-*
+* https://github.com/AletaHakan/TAAD/issues/34
 
 ### Pull Requests
 
@@ -633,7 +633,7 @@
 1. https://github.com/Asiatik/codezilla/pull/274
 1. https://github.com/maaslalani/Codev/pull/18
 1. https://github.com/smoholkar/Contribute-to-HacktoberFest-2018/pull/32
-1. 
+1. https://github.com/AletaHakan/TAAD/pull/72
 
 ### Blog Posts
 
