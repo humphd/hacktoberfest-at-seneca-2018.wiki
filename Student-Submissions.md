@@ -1008,7 +1008,7 @@
 1. https://medium.com/@matt.t.phan/hacktoberfest-pt-1-bffd4f5a716e
 2. https://medium.com/@matt.t.phan/hacktoberfest-pt-2-92dab4ec3654 (I posted this last week, but it was missing)
 3. https://medium.com/@matt.t.phan/hacktoberfest-pt-3-4a2e3017c56
-1. 
+4. https://medium.com/@matt.t.phan/hacktoberfest-pt-4-203d29b72485 
 1. 
 
 
