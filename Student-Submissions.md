@@ -708,7 +708,7 @@
 
 1. https://github.com/piyush97/HelloWorld/issues/5
 2. https://github.com/madduci/opencv_demo/issues/1
-*
+3. https://github.com/Cadesh/Research_CV_ML/issues/1
 *
 *
 
@@ -716,13 +716,13 @@
 
 1. https://github.com/piyush97/HelloWorld/pull/24
 2. https://github.com/madduci/opencv_demo/pull/2
-1. 
+3. https://github.com/Cadesh/Research_CV_ML/pull/2
 1. 
 1. 
 
 ### Blog Posts
 
-1. 
+1. https://wangpansopensource.wordpress.com/2018/10/10/osd600-release-0-2-part-1/
 1. 
 1. 
 1. 
