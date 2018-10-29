@@ -613,7 +613,7 @@
 1. https://danielsopensource.blogspot.com/2018/10/hacktober-ii.html
 1. https://danielsopensource.blogspot.com/2018/10/hacktoberfest-iii.html
 1. https://danielsopensource.blogspot.com/2018/10/hacktober-iv.html
-1. 
+1. https://danielsopensource.blogspot.com/2018/10/hacktober-v.html
 
 
 ***
