@@ -849,7 +849,7 @@
 * https://github.com/zen-audio-player/zen-audio-player.github.io/issues/293
 * https://github.com/gothinkster/vue-realworld-example-app/issues/69
 * https://github.com/wonderunit/storyboarder/issues/1312
-*
+* --
 *
 
 ### Pull Requests
@@ -857,15 +857,15 @@
 1. https://github.com/zen-audio-player/zen-audio-player.github.io/pull/296
 2. https://github.com/gothinkster/vue-realworld-example-app/pull/72
 3. https://github.com/wonderunit/storyboarder/pull/1416
-4. 
+4. https://github.com/facebook/jest/pull/7157
 5. 
 
 ### Blog Posts
 
-1. https://medium.com/@juliakmdev/the-shadow-of-the-ruins-looms-above-filling-you-with-determination-303c4362a5b
-2. https://medium.com/@juliakmdev/determining-priorities-c137ee997c76
-3. 
-4. 
+1. [Getting Started](https://medium.com/@juliakmdev/the-shadow-of-the-ruins-looms-above-filling-you-with-determination-303c4362a5b)
+2. [Determining Priorities](https://medium.com/@juliakmdev/determining-priorities-c137ee997c76)
+3. [Gaining Confidence](https://medium.com/@juliakmdev/hacktoberfest-03-gaining-confidence-d59797fa4764)
+4. [Strength in Numbers](https://medium.com/@juliakmdev/hacktoberfest-04-strength-in-numbers-ac0db44255b)
 5. 
 
 
