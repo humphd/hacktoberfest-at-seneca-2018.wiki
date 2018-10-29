@@ -1384,9 +1384,9 @@
 
 1. https://thanhnguyen105337150.wordpress.com/2018/10/09/osd600-release-0-2-part-1/
 2. https://thanhnguyen105337150.wordpress.com/2018/10/15/osd600-release-0-2-part-2/
-3. 
-4. 
-5. 
+3. https://thanhnguyen105337150.wordpress.com/2018/10/29/osd600-release-0-2-part-3/
+4. https://thanhnguyen105337150.wordpress.com/2018/10/29/osd600-release-0-2-part-4/
+5. https://thanhnguyen105337150.wordpress.com/2018/10/29/osd600-release-0-2-part-5/
 
 
 ***
