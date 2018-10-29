@@ -1215,7 +1215,7 @@
 1. https://medium.com/seanprashad/hacktoberfest-part-2-a5d18b2b6d4c
 1. https://medium.com/seanprashad/hacktoberfest-part-3-191efd86279b
 1. https://medium.com/seanprashad/fsoss-2018-recap-73e246ab10c1
-1. 
+1. https://medium.com/seanprashad/hacktoberfest-part-4-85ee3fcb8d2d
 
 
 ***
