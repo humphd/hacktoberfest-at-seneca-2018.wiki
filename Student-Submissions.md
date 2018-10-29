@@ -1225,17 +1225,17 @@
 
 * https://github.com/piyush97/HelloWorld/issues/5
 * https://github.com/rathoresrikant/HacktoberFestContribute/issues/576
-*https://github.com/lmcjt37/curated-tv-and-film/issues/3
-*
+* https://github.com/lmcjt37/curated-tv-and-film/issues/3
+* https://github.com/rajibmitra/simple-survey/issues/3 
 *
 
 ### Pull Requests
 
 1. https://github.com/piyush97/HelloWorld/pull/29
-1. https://github.com/rathoresrikant/HacktoberFestContribute/pull/599
-1. https://github.com/lmcjt37/curated-tv-and-film/pull/92 
-1. 
-1. 
+2. https://github.com/rathoresrikant/HacktoberFestContribute/pull/599
+3. https://github.com/lmcjt37/curated-tv-and-film/pull/92 
+4. https://github.com/rajibmitra/simple-survey/pull/33
+5. 
 
 ### Blog Posts
 
