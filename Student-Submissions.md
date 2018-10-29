@@ -1048,15 +1048,15 @@
 * https://github.com/jsonmc/jsonmc/issues/787
 * https://github.com/gitpoint/git-point/issues/439
 * https://github.com/Alheimsins/b5-result-text/issues/14
-*
+* https://github.com/rajibmitra/simple-survey/issues/26
 *
 
 ### Pull Requests
 
 1. https://github.com/jsonmc/jsonmc/pull/789
 2. https://github.com/gitpoint/git-point/pull/834
-1. 
-1. 
+3. 
+4. https://github.com/rajibmitra/simple-survey/pull/27
 1. 
 
 ### Blog Posts
