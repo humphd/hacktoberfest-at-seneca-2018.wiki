@@ -436,7 +436,7 @@
 
 1. https://github.com/rgehan/hacktoberfest-2k18-katas/pull/567
 1. https://github.com/filerjs/filer/pull/552 https://github.com/filerjs/filer/pull/502
-1. 
+1. https://github.com/manrajgrover/algorithms-js/pull/55
 1. 
 1. 
 
