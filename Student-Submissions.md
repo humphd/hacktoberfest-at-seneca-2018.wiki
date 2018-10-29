@@ -1158,7 +1158,7 @@
 
 ### Issues
 
-* https://github.com/facebook/osquery/issues/5061
+* https://github.com/Auios/Aurasm/issues/2
 *
 *
 *
@@ -1166,7 +1166,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/Auios/Aurasm/pull/3
 1. 
 1. 
 1. 
