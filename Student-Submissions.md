@@ -137,6 +137,7 @@
 1. [Hacktoberfest Third Pull Request](https://shawnblog1.wordpress.com/2018/10/22/hacktoberfest-goodwork-pull-request/)
 1. [Hacktoberfest Fourth Pull Request](https://shawnblog1.wordpress.com/2018/10/24/hacktoberfest-bookpro-pull-request/)
 1. [Hacktobefest Fifth Pull Request](https://shawnblog1.wordpress.com/2018/10/28/hacktoberfest-color-the-internet-pull-request/)
+1. [Hacktoberfest Final Summary](https://shawnblog1.wordpress.com/2018/10/29/hacktoberfest-final-sumamry/)
 
 
 ***
