@@ -175,16 +175,16 @@
 * https://github.com/abhijitparida/hacktobermap/issues/1
 * https://github.com/naveentata/Sortings-in-different-Languages/issues/1
 * https://github.com/SyamSundarKirubakaran/Android-Jetpack/issues/12
-*
-*
+* https://github.com/ollelauribostrom/rebus/issues/121
+* https://github.com/guitarrist/backing-tracks-i18n/issues/41
 
 ### Pull Requests
 
 1. https://github.com/abhijitparida/hacktobermap/pull/37
 1. https://github.com/naveentata/Sortings-in-different-Languages/pull/19
 1. https://github.com/SyamSundarKirubakaran/Android-Jetpack/pull/15
-1. 
-1. 
+1. https://github.com/ollelauribostrom/rebus/pull/122
+1. https://github.com/guitarrist/backing-tracks-i18n
 
 ### Blog Posts
 
