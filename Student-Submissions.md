@@ -709,7 +709,7 @@
 1. https://github.com/piyush97/HelloWorld/issues/5
 2. https://github.com/madduci/opencv_demo/issues/1
 3. https://github.com/Cadesh/Research_CV_ML/issues/1
-*
+4. https://github.com/Zenrac/watora-translations/issues/112
 *
 
 ### Pull Requests
@@ -717,7 +717,7 @@
 1. https://github.com/piyush97/HelloWorld/pull/24
 2. https://github.com/madduci/opencv_demo/pull/2
 3. https://github.com/Cadesh/Research_CV_ML/pull/2
-1. 
+4. https://github.com/Zenrac/watora-translations/pull/117 
 1. 
 
 ### Blog Posts
