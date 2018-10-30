@@ -62,8 +62,8 @@
 
 * Not required for new features 
 * Not required for new features 
-*
-*
+* https://github.com/danielgindi/Charts/issues/3480
+* Not required for new features 
 *
 
 ### Pull Requests
