@@ -240,16 +240,17 @@
 1. https://github.com/borgbackup/borg/pull/4105
 1. https://github.com/keras-team/keras/pull/11405
 1. https://github.com/mido/mido/pull/177
-1. 
-1. 
+1. https://github.com/discord-python/hacktoberbot/pull/63
+1. https://github.com/discord-python/hacktoberbot/pull/62
 
 ### Blog Posts
 
 1. https://joshuablog716228556.wordpress.com/2018/10/09/release-0-2-hacktoberfest/
 1. https://joshuablog716228556.wordpress.com/2018/10/14/hacktoberfest-week-2/
 1. https://joshuablog716228556.wordpress.com/2018/10/26/hacktoberfest-meets-study-week/
-1. 
-1. 
+1. https://joshuablog716228556.wordpress.com/2018/10/29/a-grail/
+1. https://joshuablog716228556.wordpress.com/2018/10/30/the-finale/
+1. https://joshuablog716228556.wordpress.com/2018/10/30/first-but-most-certainly-not-the-last/
 
 
 ***
