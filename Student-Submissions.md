@@ -500,8 +500,8 @@
 
 1. https://opensource-topics.blogspot.com/2018/10/open-source-contribution-release-021.html
 1. https://opensource-topics.blogspot.com/2018/10/open-source-contribution-release-022.html
-1. Coming soon...
-1. Coming soon...
+1. https://opensource-topics.blogspot.com/2018/10/open-source-contribution-release-023.html
+1. https://opensource-topics.blogspot.com/2018/10/open-source-contribution-release-024.html
 1. Coming soon...
 
 
