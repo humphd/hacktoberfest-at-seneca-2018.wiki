@@ -568,17 +568,17 @@
 
 * https://github.com/joshghent/NodeChat/issues/11
 * no issue for this PR
-*
-*
-*
+* no issue for this PR
+* no issue for this PR
+* https://github.com/OTRChat/NodeChat/issues/1
 
 ### Pull Requests
 
 1. https://github.com/joshghent/NodeChat/pull/24
 1. https://github.com/OTRChat/NodeChat/pull/27
-1. 
-1. 
-1. 
+1. https://github.com/OTRChat/NodeChat/pull/28
+1. https://github.com/OTRChat/NodeChat/pull/29
+1. https://github.com/OTRChat/NodeChat/pull/30
 
 ### Blog Posts
 
