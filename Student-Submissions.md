@@ -288,22 +288,22 @@
 * [Hepek-Examples issue #4](https://github.com/sake92/hepek-examples/issues/4)
 * [Pubg-royale issue #2](https://github.com/kuper-adrian/pubg-royale/issues/2)
 * [MicrsoftDocs Virtualization Documentation issue #871](https://github.com/MicrosoftDocs/Virtualization-Documentation/issues/871)
-*
-*
+* [MicrosoftDocs WSL issue #265](https://github.com/MicrosoftDocs/WSL/issues/265)
+* [Monaco Docs issue #1154](https://github.com/Microsoft/monaco-editor/issues/1154)
 
 ### Pull Requests
 
 1. [Hepek-Examples PR #5](https://github.com/sake92/hepek-examples/pull/5)
 1. [Pubg-royale PR #6](https://github.com/kuper-adrian/pubg-royale/pull/6)
-1. [MicrsoftDocs Virtualization Documentation PR #886](https://github.com/MicrosoftDocs/Virtualization-Documentation/pull/886)
-1. 
-1. 
+1. [MicrosoftDocs Virtualization Documentation PR #886](https://github.com/MicrosoftDocs/Virtualization-Documentation/pull/886)
+1. [MicrosoftDocs WSL PR #293](https://github.com/MicrosoftDocs/WSL/pull/293)
+1. [Monaco Docs PR #1155](https://github.com/Microsoft/monaco-editor/pull/1155)
 
 ### Blog Posts
 
 1. [Hacktoberfest -Week One](https://medium.com/merag/hacktoberfest-week-one-aace34f39742)
 1. [Hacktoberfest -Week Two](https://medium.com/merag/hacktoberfest-week-two-9c0b8f6cb22d)
-1. [Hacktoberfest -Week Three](https://medium.com/merag/hacktoberfest-week-three-6e11cf5febfc)
+1. [Hacktoberfest -Week Three](https://medium.com/ifme/hacktoberfest-week-three-6e11cf5febfc)
 1. 
 1. 
 
