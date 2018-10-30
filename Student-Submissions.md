@@ -393,6 +393,7 @@
 1. http://compileofcrap.com/OSD600/5.html
 1. http://compileofcrap.com/OSD600/6.html
 1. http://compileofcrap.com/OSD600/7.html
+1. http://compileofcrap.com/OSD600/8.html
 
 
 ***
