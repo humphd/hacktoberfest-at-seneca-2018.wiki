@@ -713,7 +713,7 @@
 2. https://github.com/madduci/opencv_demo/issues/1
 3. https://github.com/Cadesh/Research_CV_ML/issues/1
 4. https://github.com/Zenrac/watora-translations/issues/112
-*
+5. https://github.com/lmcjt37/curated-tv-and-film/issues/3
 
 ### Pull Requests
 
@@ -721,7 +721,7 @@
 2. https://github.com/madduci/opencv_demo/pull/2
 3. https://github.com/Cadesh/Research_CV_ML/pull/2
 4. https://github.com/Zenrac/watora-translations/pull/117 
-1. 
+5. https://github.com/lmcjt37/curated-tv-and-film/pull/127 
 
 ### Blog Posts
 
