@@ -806,7 +806,7 @@
 1. https://github.com/odota/web/pull/1890
 1. https://github.com/angular/material/pull/11492
 1. https://github.com/redditdota/match-tracker/pull/2
-1. 
+1. https://github.com/angular/material/pull/11498
 
 ### Blog Posts
 
