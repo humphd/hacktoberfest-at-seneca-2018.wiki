@@ -70,17 +70,17 @@
 
 1. https://github.com/SwifterSwift/SwifterSwift/pull/578
 2. https://github.com/SwifterSwift/SwifterSwift/pull/587
-1. 
-1. 
-1. 
+3. https://github.com/danielgindi/Charts/pull/3709
+4. https://github.com/SwifterSwift/SwifterSwift/pull/598 
+5. 
 
 ### Blog Posts
 
 1. https://medium.com/@alexei.kozachenko/swifterswift-a7db62e51e76
 2. https://medium.com/@alexei.kozachenko/swifterswift-continued-db87072799cf
-1. 
-1. 
-1. 
+3. https://medium.com/@alexei.kozachenko/charts-df0a96ad2475
+4. 
+5. 
 
 
 ***
