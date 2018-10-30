@@ -1078,7 +1078,7 @@
 * https://github.com/rgehan/hacktoberfest-2k18-katas/issues/228
 * https://github.com/rgehan/hacktoberfest-2k18-katas/issues/279
 * https://github.com/rgehan/hacktoberfest-2k18-katas/issues/325
-*
+* https://github.com/felipemarinho97/iskra-webkit-greeter/issues/16
 
 ### Pull Requests
 
@@ -1086,7 +1086,7 @@
 1. https://github.com/rgehan/hacktoberfest-2k18-katas/pull/251
 1. https://github.com/rgehan/hacktoberfest-2k18-katas/pull/327
 1. https://github.com/rgehan/hacktoberfest-2k18-katas/pull/361
-1. 
+1. https://github.com/felipemarinho97/iskra-webkit-greeter/pull/33
 
 ### Blog Posts
 
@@ -1094,7 +1094,7 @@
 1. https://pynnl.blogspot.com/2018/10/hacktoberfest-first-5-pr-part-2.html
 1. https://pynnl.blogspot.com/2018/10/hacktoberfest-first-5-pr-part-3.html
 1. https://pynnl.blogspot.com/2018/10/hacktoberfest-first-5-pr-part-4.html
-1. 
+1. https://pynnl.blogspot.com/2018/10/hacktoberfest-first-5-pr-part-5.html
 
 
 ***
