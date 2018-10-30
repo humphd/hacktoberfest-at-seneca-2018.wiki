@@ -1285,7 +1285,7 @@
 * https://github.com/codemotion/cogear.js/issues/7
 * https://github.com/Trustroots/trustroots/issues/753
 * https://github.com/Ignitus/Ignitus-Client-Side-Development/issues/142
-*
+* https://github.com/robbyrussell/oh-my-zsh/issues/7371
 
 ### Pull Requests
 
@@ -1293,7 +1293,7 @@
 1. https://github.com/codemotion/awesome-cogear/pull/1
 1. https://github.com/Trustroots/trustroots/pull/762
 1. https://github.com/Ignitus/Ignitus-Client-Side-Development/pull/146
-1. 
+1. https://github.com/robbyrussell/oh-my-zsh/pull/7372
 
 ### Blog Posts
 
@@ -1301,7 +1301,7 @@
 1. https://whilenotzero.wordpress.com/2018/10/15/hacktoberfest-pt-2/
 1. https://whilenotzero.wordpress.com/2018/10/23/hacktoberfest-pt-3-using-mongodb/
 1. https://whilenotzero.wordpress.com/2018/10/26/hacktoberfest-pt-4-rounding-the-bend/
-1. 
+1. https://whilenotzero.wordpress.com/2018/10/30/hacktoberfest-pt-5-shell-languages/
 
 
 ***
