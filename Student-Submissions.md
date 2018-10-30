@@ -821,23 +821,23 @@
 * [Add monthly event repeat type based on weekday](https://github.com/pyrox18/SchedulerBot/issues/1)
 * [Date and time ranges will throw KeyNotFoundException](https://github.com/pyrox18/SchedulerBot/issues/14)
 * [+event update and list hang when event has no name](https://github.com/pyrox18/SchedulerBot/issues/13)
-*
-*
+* [Range slider, min value over max value. #854](https://github.com/seiyria/bootstrap-slider/issues/854)
+* [Typo in the example 14 HTML #792](https://github.com/seiyria/bootstrap-slider/issues/792)
 
 ### Pull Requests
 
 1. [Fix Issue #1 Add new monthly event repeat type `MonthlyWeekday`](https://github.com/pyrox18/SchedulerBot/pull/5)
 1. [Fix issue#14 Date and time ranges will throw `KeyNotFoundException`](https://github.com/pyrox18/SchedulerBot/pull/18)
 1. [Fix Issue#13 +event update and list will hang](https://github.com/pyrox18/SchedulerBot/pull/17)
-1. 
-1. 
+1. [Fix Issue #854 - Range slider, min value over max value. #864](https://github.com/seiyria/bootstrap-slider/pull/864)
+1. [Fix Issue #792 - Typo in the example 14 HTML #866](https://github.com/seiyria/bootstrap-slider/pull/866)
 
 ### Blog Posts
 
 1. [First Hacktoberfest Contribution](https://jespiritutech.wordpress.com/2018/10/08/first-hacktoberfest-contribution/)
 1. [Date, Times, and Parsers](https://jespiritutech.wordpress.com/2018/10/15/dates-times-and-parsers/)
 1. [SchedulerBot: Update an Event](https://jespiritutech.wordpress.com/2018/10/22/schedulerbot-update-an-event/)
-1. 
+1. [Down the "Software" Rabbit Hole](https://jespiritutech.wordpress.com/2018/10/30/down-the-software-rabbit-hole/)
 1. 
 
 
