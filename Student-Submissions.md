@@ -1734,7 +1734,7 @@
 * https://github.com/jsonmc/jsonmc/issues/853
 * https://github.com/Showndarya/Hacktoberfest/issues/884
 * https://github.com/rsenwar/Make-Your-First-Pull-Request/issues/56
-*
+* https://github.com/guitarrist/backing-tracks-i18n/issues/11
 *
 
 ### Pull Requests
@@ -1742,7 +1742,7 @@
 1. https://github.com/jsonmc/jsonmc/pull/901
 1. https://github.com/Showndarya/Hacktoberfest/pull/1086
 1. https://github.com/rsenwar/Make-Your-First-Pull-Request/pull/74
-1. 
+1. https://github.com/guitarrist/backing-tracks-i18n/pull/55
 1. 
 
 ### Blog Posts
