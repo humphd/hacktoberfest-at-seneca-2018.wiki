@@ -441,7 +441,7 @@
 1. https://github.com/filerjs/filer/pull/552 https://github.com/filerjs/filer/pull/502
 1. https://github.com/manrajgrover/algorithms-js/pull/55
 1. https://github.com/prateekkalra/guess-game/pull/20
-1. 
+1. https://github.com/manrajgrover/algorithms-js/pull/56
 
 ### Blog Posts
 
