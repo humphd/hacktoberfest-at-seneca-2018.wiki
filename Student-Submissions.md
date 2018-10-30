@@ -430,7 +430,7 @@
 * https://github.com/rgehan/hacktoberfest-2k18-katas/issues/527
 * https://github.com/filerjs/filer/issues/548 https://github.com/filerjs/filer/issues/493
 *
-*
+* https://github.com/prateekkalra/guess-game/issues/19
 *
 
 ### Pull Requests
@@ -438,7 +438,7 @@
 1. https://github.com/rgehan/hacktoberfest-2k18-katas/pull/567
 1. https://github.com/filerjs/filer/pull/552 https://github.com/filerjs/filer/pull/502
 1. https://github.com/manrajgrover/algorithms-js/pull/55
-1. 
+1. https://github.com/prateekkalra/guess-game/pull/20
 1. 
 
 ### Blog Posts
