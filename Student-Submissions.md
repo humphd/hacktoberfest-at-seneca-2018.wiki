@@ -1186,16 +1186,16 @@
 
 ### Issues
 
-* https://github.com/MicrosoftDocs/Virtualization-Documentation/issues/848
-* https://github.com/TheRedSpy15/Multi-Go/issues/3
-* https://github.com/TheRedSpy15/Multi-Go/issues/5
-* https://github.com/mozilla/addons-frontend/issues/6368
-* https://github.com/gohugoio/hugo/issues/5040
-* https://github.com/auth0/open-source-template/issues/4
-* https://github.com/openebs/node-disk-manager/issues/166
-* https://github.com/Nexmo/nexmo-cli/issues/159
-* https://github.com/hasura/gitkube/issues/92
-* https://github.com/mozilla/addons-frontend/issues/2346
+1. https://github.com/MicrosoftDocs/Virtualization-Documentation/issues/848
+1. https://github.com/TheRedSpy15/Multi-Go/issues/3
+1. https://github.com/TheRedSpy15/Multi-Go/issues/5
+1. https://github.com/mozilla/addons-frontend/issues/6368
+1. https://github.com/gohugoio/hugo/issues/5040
+1. https://github.com/auth0/open-source-template/issues/4
+1. https://github.com/openebs/node-disk-manager/issues/166
+1. https://github.com/Nexmo/nexmo-cli/issues/159
+1. https://github.com/hasura/gitkube/issues/92
+1. https://github.com/mozilla/addons-frontend/issues/2346
 
 ### Pull Requests
 
