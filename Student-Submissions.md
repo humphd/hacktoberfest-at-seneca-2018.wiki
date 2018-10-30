@@ -1486,9 +1486,9 @@
 
 * https://github.com/piyush97/HelloWorld/issues/5
 * https://github.com/yirano/surveyForm-v1/issues/5
-*
-*
-*
+* https://github.com/manrajgrover/algorithms-js/issues/10 (Find Divisors)
+* https://github.com/manrajgrover/algorithms-js/issues/9 (Shortest Distance by Floyd Warshall)
+* https://github.com/manrajgrover/algorithms-js/issues/9 (Shortest Distance by Dijkstra)
 
 ### Pull Requests
 
