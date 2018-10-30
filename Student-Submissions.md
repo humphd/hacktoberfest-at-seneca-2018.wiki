@@ -624,27 +624,28 @@
 
 ### Issues
 
-* https://github.com/filerjs/filer/issues/542
-* https://github.com/Asiatik/codezilla/issues/228
-* https://github.com/maaslalani/Codev/issues/4
-* https://github.com/smoholkar/Contribute-to-HacktoberFest-2018/issues/17
-* https://github.com/AletaHakan/TAAD/issues/34
+* [Issue 1](https://github.com/filerjs/filer/issues/542)
+* [Issue 2](https://github.com/Asiatik/codezilla/issues/228)
+* [Issue 3](https://github.com/maaslalani/Codev/issues/4)
+* [Issue 4](https://github.com/smoholkar/Contribute-to-HacktoberFest-2018/issues/17)
+* [Issue 5](https://github.com/AletaHakan/TAAD/issues/34)
 
 ### Pull Requests
 
-1. https://github.com/filerjs/filer/pull/543
-1. https://github.com/Asiatik/codezilla/pull/274
-1. https://github.com/maaslalani/Codev/pull/18
-1. https://github.com/smoholkar/Contribute-to-HacktoberFest-2018/pull/32
-1. https://github.com/AletaHakan/TAAD/pull/72
+1. [PR 1](https://github.com/filerjs/filer/pull/543)
+1. [PR 2](https://github.com/Asiatik/codezilla/pull/274)
+1. [PR 3](https://github.com/maaslalani/Codev/pull/18)
+1. [PR 4](https://github.com/smoholkar/Contribute-to-HacktoberFest-2018/pull/32)
+1. [PR 5](https://github.com/AletaHakan/TAAD/pull/72)
 
 ### Blog Posts
 
-1. https://deepanjalidotblog.wordpress.com/2018/10/05/hacktoberfest-pr-1/
-1. https://deepanjalidotblog.wordpress.com/2018/10/06/hacktoberfest-2018-pr-2/
-1. https://deepanjalidotblog.wordpress.com/2018/10/24/hacktoberfest-2018-pr-3/
-1. https://deepanjalidotblog.wordpress.com/2018/10/24/hacktoberfest-2018-pr-4/
-1. https://deepanjalidotblog.wordpress.com/2018/10/28/hacktoberfest-2018-pr-5/
+1. [PR 1 blog](https://deepanjalidotblog.wordpress.com/2018/10/05/hacktoberfest-pr-1/)
+1. [PR 2 blog](https://deepanjalidotblog.wordpress.com/2018/10/06/hacktoberfest-2018-pr-2/)
+1. [PR 3 blog](https://deepanjalidotblog.wordpress.com/2018/10/24/hacktoberfest-2018-pr-3/)
+1. [PR 4 blog](https://deepanjalidotblog.wordpress.com/2018/10/24/hacktoberfest-2018-pr-4/)
+1. [PR 5 blog](https://deepanjalidotblog.wordpress.com/2018/10/28/hacktoberfest-2018-pr-5/)
+1. [Hacktoberfest Touchdown](https://deepanjalidotblog.wordpress.com/2018/10/30/hacktoberfest-touchdown/)
 
 
 ***
