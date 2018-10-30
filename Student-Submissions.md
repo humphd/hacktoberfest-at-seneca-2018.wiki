@@ -1705,26 +1705,26 @@
 ### Issues
 
 *  https://github.com/librecores/librecores-web/issues/271
-*
-*
-*
-*
+*  https://github.com/srepollock/divine-engine/issues/39
+*  https://github.com/srepollock/divine-engine/issues/38
+*  https://github.com/killercup/static-filez/issues/5
+*  https://github.com/mozilla-services/axe-selenium-python/issues/160
 
 ### Pull Requests
 
 1. https://github.com/librecores/librecores-web/pull/283
-1. 
-1. 
-1. 
-1. 
+1. https://github.com/srepollock/divine-engine/pull/40
+1. https://github.com/srepollock/divine-engine/pull/43
+1. https://github.com/killercup/static-filez/pull/7
+1. https://github.com/mozilla-services/axe-selenium-python/pull/162
 
 ### Blog Posts
 
 1. https://michaeloveralldps909.blogspot.com/2018/10/sometimes-setup-is-harder-than-change.html
-1. 
-1. 
-1. 
-1. 
+1.
+1.
+1.
+1.
 
 
 ***
