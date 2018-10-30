@@ -794,7 +794,7 @@
 * https://github.com/odota/web/issues/1883
 * https://github.com/angular/material/issues/11259
 * https://github.com/redditdota/match-tracker/issues/1
-*
+* https://github.com/angular/material/issues/11473
 
 ### Pull Requests
 
