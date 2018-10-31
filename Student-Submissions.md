@@ -737,7 +737,7 @@
 1. https://wangpansopensource.wordpress.com/2018/10/10/osd600-release-0-2-part-1/
 2. https://wangpansopensource.wordpress.com/2018/10/31/osd600-release-0-2-part-2/ 
 3. https://wangpansopensource.wordpress.com/2018/10/31/osd600-release-0-2-part-3/ 
-1. 
+4. https://wangpansopensource.wordpress.com/2018/10/31/osd600-release-0-2-part-4/ 
 1. 
 
 
