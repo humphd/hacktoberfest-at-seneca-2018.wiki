@@ -224,6 +224,7 @@
 1. https://minyingchen.wordpress.com/2018/10/19/release-0-2-hacktoberfest-3/
 1. https://minyingchen.wordpress.com/2018/10/27/release-0-2-hacktoberfest-4/
 1. https://minyingchen.wordpress.com/2018/10/27/release-0-2-hacktoberfest-5/
+1. https://minyingchen.wordpress.com/2018/10/31/release-0-2-conclusion/
 
 
 ***
