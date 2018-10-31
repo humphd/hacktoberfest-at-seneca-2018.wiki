@@ -1728,7 +1728,7 @@
 * https://github.com/Showndarya/Hacktoberfest/issues/884
 * https://github.com/rsenwar/Make-Your-First-Pull-Request/issues/56
 * https://github.com/guitarrist/backing-tracks-i18n/issues/11
-*
+* https://github.com/rathoresrikant/HacktoberFestContribute/issues/745
 
 ### Pull Requests
 
@@ -1736,7 +1736,7 @@
 1. https://github.com/Showndarya/Hacktoberfest/pull/1086
 1. https://github.com/rsenwar/Make-Your-First-Pull-Request/pull/74
 1. https://github.com/guitarrist/backing-tracks-i18n/pull/55
-1. 
+1. https://github.com/rathoresrikant/HacktoberFestContribute/pull/746
 
 ### Blog Posts
 
