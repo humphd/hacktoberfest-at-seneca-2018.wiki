@@ -946,7 +946,7 @@
 * https://github.com/SamuelGrave/mussum-ipsum-addon/issues/4
 * https://github.com/DanRoeSparks/ansible-apachevhosts-nginxlb/issues/5
 * https://github.com/forestgeo/fgeo.abundance/issues/73
-*
+* https://github.com/quelea-projection/Quelea/issues/45
 
 ### Pull Requests
 
@@ -954,7 +954,7 @@
 1. https://github.com/SamuelGrave/mussum-ipsum-addon/pull/11
 1. https://github.com/DanRoeSparks/ansible-apachevhosts-nginxlb/pull/11
 1. https://github.com/forestgeo/fgeo.abundance/pull/79
-1. 
+1. https://github.com/ksandhu16/Quelea/pull/new/issue-45
 
 ### Blog Posts
 
@@ -962,7 +962,7 @@
 1. https://karansandhuwebsite.wordpress.com/2018/10/15/second-pull-request/
 1. https://karansandhuwebsite.wordpress.com/2018/10/30/third-pull-request/
 1. https://karansandhuwebsite.wordpress.com/2018/10/31/pull-request-4/
-1. 
+1. https://karansandhuwebsite.wordpress.com/2018/10/31/pull-request-5/
 
 
 ***
