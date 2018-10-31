@@ -454,7 +454,7 @@
 1. https://victorkubrak.blogspot.com/2018/10/hacktoberfest-third-pull-request.html
 1. https://victorkubrak.blogspot.com/2018/10/hacktoberfest-fourth-pull-request.html
 1. https://victorkubrak.blogspot.com/2018/10/hacktoberfest-fifth-pull-request.html
-1. 
+1. https://victorkubrak.blogspot.com/2018/10/hacktoberfest-summary.html
 
 
 ***
