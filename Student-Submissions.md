@@ -1143,17 +1143,17 @@
 
 * https://github.com/hanss314/PyDanmaku/issues/4
 * https://github.com/HandBrake/HandBrake-docs/issues/55
-*
-*
+* https://github.com/CleverRaven/Cataclysm-DDA/issues/24097
+* https://github.com/CleverRaven/Cataclysm-DDA/issues/25235
 *
 
 ### Pull Requests
 
 1. https://github.com/hanss314/PyDanmaku/pull/8
 1. https://github.com/HandBrake/HandBrake-docs/pull/57
-1. 
-1. 
-1. 
+1. https://github.com/auth0/Auth0.Android/pull/202
+1. https://github.com/CleverRaven/Cataclysm-DDA/pull/26462
+1. https://github.com/CleverRaven/Cataclysm-DDA/pull/26460
 
 ### Blog Posts
 
