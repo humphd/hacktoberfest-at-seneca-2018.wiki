@@ -1761,7 +1761,7 @@
 1. https://github.com/filerjs/filer/pull/485
 1. https://github.com/gentlecat/counter/pull/58
 1. https://github.com/Omkar-Ajnadkar/Hello-World/pull/1260
-1. 
+1. https://github.com/characterdog/bmi-calculator/pull/14
 
 ### Blog Posts
 
