@@ -1111,7 +1111,7 @@
 
 ### Issues
 
-*
+* https://github.com/shrey183/Symbolic-Calculator/issues/7
 *
 *
 *
@@ -1119,7 +1119,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/shrey183/Symbolic-Calculator/pull/26
 1. 
 1. 
 1. 
@@ -1127,7 +1127,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://qwang135.wordpress.com/2018/10/05/qingwen-wangs-blog/
 1. 
 1. 
 1. 
