@@ -1071,7 +1071,7 @@
 3. https://hudascoding.wordpress.com/2018/10/30/hacktoberfest-non-coding-related/
 4. https://hudascoding.wordpress.com/2018/10/31/hacktoberfest-small-change-but-helpful/
 5. https://hudascoding.wordpress.com/2018/10/31/hacktoberfest-final-of-a-great-beginning/
-
+6. hudascoding.wordpress.com/2018/10/31/hacktoberfest-beginning-to-a-good-start/
 
 ***
 ## [@pynnl](https://github.com/pynnl) - Ryan Vu (Tien Phat)
