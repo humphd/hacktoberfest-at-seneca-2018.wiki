@@ -1753,23 +1753,26 @@
 ### Issues
 
 * https://github.com/sagarnayak/RSAEncryption
-* https://github.com/filerjs/filer/issues/467
 * https://github.com/gentlecat/counter/issues/49
 * No Issue
-*
+* No Issue
+* https://github.com/utkarsh22garg/ChatEncrypter/issues/2
+
 
 ### Pull Requests
 
 1. https://github.com/sagarnayak/RSAEncryption/pull/1
-1. https://github.com/filerjs/filer/pull/485
 1. https://github.com/gentlecat/counter/pull/58
 1. https://github.com/Omkar-Ajnadkar/Hello-World/pull/1260
-1. 
+1. https://github.com/characterdog/bmi-calculator/pull/14
+1. https://github.com/utkarsh22garg/ChatEncrypter/pull/1
+1. https://github.com/utkarsh22garg/ChatEncrypter/pull/3
 
 ### Blog Posts
 
 1. http://osd600rhayes2.blogspot.com/2018/10/rsa-encryption-on-strings.html
-1. https://osd600rhayes2.blogspot.com/2018/09/lab-2-chmod.html
 1. https://osd600rhayes2.blogspot.com/2018/10/the-non-longer-persistant-counter.html
 1. https://osd600rhayes2.blogspot.com/2018/10/learning-xojo.html
-1. 
+1. https://osd600rhayes2.blogspot.com/2018/10/adding-simple-radios-ends-in-bot-madness.html
+1. https://osd600rhayes2.blogspot.com/2018/10/documenting-installing-chatencryptor.html
+1. https://osd600rhayes2.blogspot.com/2018/10/fixing-double-import-chatencryptor.html
