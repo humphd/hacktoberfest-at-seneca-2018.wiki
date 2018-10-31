@@ -1585,11 +1585,11 @@
 
 ### Issues
 
-*https://github.com/xxczaki/xa/issues/6
-*https://github.com/only2dhir/angular6-hide-sidenav-example/issues/1
-*https://github.com/only2dhir/angular6-hide-sidenav-example/issues/1
-*https://github.com/only2dhir/angular6-hide-sidenav-example/issues/1
-*https://github.com/maliksahil/SPFxAngularCLI/issues/12
+* https://github.com/xxczaki/xa/issues/6
+* https://github.com/only2dhir/angular6-hide-sidenav-example/issues/1
+* https://github.com/only2dhir/angular6-hide-sidenav-example/issues/1
+* https://github.com/only2dhir/angular6-hide-sidenav-example/issues/1
+* https://github.com/maliksahil/SPFxAngularCLI/issues/12
 
 ### Pull Requests
 
