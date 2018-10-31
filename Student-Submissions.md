@@ -1232,7 +1232,7 @@
 * https://github.com/rathoresrikant/HacktoberFestContribute/issues/576
 * https://github.com/lmcjt37/curated-tv-and-film/issues/3
 * https://github.com/rajibmitra/simple-survey/issues/3 
-*https://github.com/rajibmitra/simple-survey/issues/5
+* https://github.com/rajibmitra/simple-survey/issues/5
 
 ### Pull Requests
 
