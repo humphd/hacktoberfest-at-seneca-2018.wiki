@@ -1166,8 +1166,8 @@
 ### Issues
 
 * https://github.com/Auios/Aurasm/issues/2
-*
-*
+* https://github.com/Auios/Aurasm/issues/4
+* 
 *
 *
 
