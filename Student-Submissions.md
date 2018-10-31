@@ -92,7 +92,7 @@
 * [Code Cleanup](https://github.com/eeverman/andhow/issues/384)
 * [Documentation](https://github.com/TheRenegadeCoder/sample-programs/issues/590)
 * [Added new rule](https://github.com/wemake-services/wemake-python-styleguide/issues/288)
-*
+* [Translate Google Play Texts](https://github.com/guitarrist/backing-tracks-i18n/issues/42)
 
 ### Pull Requests
 
@@ -100,7 +100,7 @@
 1. [Removed use of old module](https://github.com/eeverman/andhow/pull/386)
 1. [Updated documentation to match template](https://github.com/TheRenegadeCoder/sample-programs/pull/600)
 1. [Added rule for too long variable name](https://github.com/wemake-services/wemake-python-styleguide/pull/291)
-1. 
+1. [Added French translations](https://github.com/guitarrist/backing-tracks-i18n/pull/47)
 
 ### Blog Posts
 
@@ -108,7 +108,7 @@
 1. [Second bug fix!](https://bhung6494.wordpress.com/2018/10/13/second-bug-fix/)
 1. [Third bug fix!](https://bhung6494.wordpress.com/2018/10/26/continuing-with-hacktoberfest/)
 1. [Fourth bug fix!](https://bhung6494.wordpress.com/2018/10/26/almost-done/)
-1. 
+1. [Last bug!](https://bhung6494.wordpress.com/2018/10/31/aaand-were-done/)
 
 
 ***
