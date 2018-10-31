@@ -52,7 +52,8 @@
 1. https://ahkol.wordpress.com/2018/10/31/attempt-then-abandonment/
 1. https://ahkol.wordpress.com/2018/10/31/attempt-then-abandonment/
 1. https://ahkol.wordpress.com/2018/10/31/attempt-then-abandonment/
-1.
+1. https://ahkol.wordpress.com/2018/10/31/working-on-vscode/
+1. https://ahkol.wordpress.com/2018/10/31/0-2-final-thoughts/
 
 
 ***
