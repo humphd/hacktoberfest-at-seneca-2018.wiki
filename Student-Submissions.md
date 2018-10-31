@@ -109,6 +109,7 @@
 1. [Third bug fix!](https://bhung6494.wordpress.com/2018/10/26/continuing-with-hacktoberfest/)
 1. [Fourth bug fix!](https://bhung6494.wordpress.com/2018/10/26/almost-done/)
 1. [Last bug!](https://bhung6494.wordpress.com/2018/10/31/aaand-were-done/)
+1. [Hacktoberfest Recap](https://bhung6494.wordpress.com/2018/10/31/hacktoberfest-recap/)
 
 
 ***
