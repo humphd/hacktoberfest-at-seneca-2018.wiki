@@ -1648,32 +1648,6 @@
 1. 
 
 
-***
-## [@wpan](https://github.com/giantpanpan) - Wang Pan
-
-### Issues
-
-* https://github.com/piyush97/HelloWorld/issues/5
-*
-*
-*
-*
-
-### Pull Requests
-
-1. https://github.com/piyush97/HelloWorld/pull/24
-1. 
-1. 
-1. 
-1. 
-
-### Blog Posts
-
-1. https://wangpansopensource.wordpress.com/2018/10/10/osd600-release-0-2-part-1/
-1. 
-1. 
-1. 
-1. 
 
 
 ***
