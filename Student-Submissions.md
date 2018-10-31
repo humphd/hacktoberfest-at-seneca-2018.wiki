@@ -1061,7 +1061,7 @@
 
 1. https://github.com/jsonmc/jsonmc/pull/789
 2. https://github.com/gitpoint/git-point/pull/834
-3. 
+3. https://github.com/Alheimsins/b5-result-text/pull/34
 4. https://github.com/rajibmitra/simple-survey/pull/27
 5. https://github.com/rajibmitra/simple-survey/pull/69
 
