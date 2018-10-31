@@ -1783,7 +1783,7 @@
 
 ### Issues
 
-*  (
+*  (No Issue)
 * 
 * 
 * 
@@ -1792,7 +1792,7 @@
 
 ### Pull Requests
 
-1. 
+1. https://github.com/RomchyFCC/GitHub-Practice-For-All/pull/162
 1. 
 1. 
 1. 
