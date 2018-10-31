@@ -448,7 +448,7 @@
 1. https://victorkubrak.blogspot.com/2018/10/hacktoberfest-first-pull-request.html
 1. https://victorkubrak.blogspot.com/2018/10/hacktoberfest-second-pull-request.html
 1. https://victorkubrak.blogspot.com/2018/10/hacktoberfest-third-pull-request.html
-1. 
+1. https://victorkubrak.blogspot.com/2018/10/hacktoberfest-fourth-pull-request.html
 1. 
 
 
