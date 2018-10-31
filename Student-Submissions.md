@@ -941,8 +941,8 @@
 
 * https://github.com/gmemstr/notdonemywebsite/issues/2
 * https://github.com/SamuelGrave/mussum-ipsum-addon/issues/4
+* https://github.com/DanRoeSparks/ansible-apachevhosts-nginxlb/issues/5
 
-*
 *
 *
 
@@ -950,7 +950,7 @@
 
 1. https://github.com/gmemstr/notdonemywebsite/pull/10
 1. https://github.com/SamuelGrave/mussum-ipsum-addon/pull/11
-1. 
+1. https://github.com/DanRoeSparks/ansible-apachevhosts-nginxlb/pull/11
 1. 
 1. 
 
@@ -958,7 +958,7 @@
 
 1. https://karansandhuwebsite.wordpress.com/2018/10/09/first-pull-request-issue2-blog/
 1. https://karansandhuwebsite.wordpress.com/2018/10/15/second-pull-request/
-1. 
+1. https://karansandhuwebsite.wordpress.com/2018/10/30/third-pull-request/
 1. 
 1. 
 
