@@ -1113,25 +1113,25 @@
 
 * https://github.com/shrey183/Symbolic-Calculator/issues/7
 * https://github.com/RamyAlshurafa/AniFlix/issues/16
-*
-*
-*
+* https://github.com/Tib-ved/Algorithms/issues/2
+* https://github.com/DevNaga/learning/issues/63
+* https://github.com/jsonmc/jsonmc/issues/2277
 
 ### Pull Requests
 
 1. https://github.com/shrey183/Symbolic-Calculator/pull/26
 1. https://github.com/RamyAlshurafa/AniFlix/pull/18
-1. 
-1. 
-1. 
+1. https://github.com/Tib-ved/Algorithms/pull/23
+1. https://github.com/DevNaga/learning/pull/70
+1. https://github.com/jsonmc/jsonmc/pull/2572
 
 ### Blog Posts
 
 1. https://qwang135.wordpress.com/2018/10/05/qingwen-wangs-blog/
 1. https://qwang135.wordpress.com/2018/10/11/release-2-part-2-fix-issue16/
-1. 
-1. 
-1. 
+1. https://qwang135.wordpress.com/2018/10/17/release-2-part-3-fix-issue2/
+1. https://qwang135.wordpress.com/2018/10/26/release-2-part-1-fix-issue7/
+1. https://qwang135.wordpress.com/2018/10/31/release-2-part-5-fix-issue2277/
 
 
 ***
