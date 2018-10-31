@@ -1499,7 +1499,7 @@
 * https://github.com/yirano/surveyForm-v1/issues/5
 * https://github.com/manrajgrover/algorithms-js/issues/10 (Find Divisors)
 * https://github.com/manrajgrover/algorithms-js/issues/8 (Longest common substring)
-* 
+* https://github.com/manrajgrover/algorithms-js/issues/10 (Inverse of first 'n' numbers)
 
 ### Pull Requests
 
@@ -1507,7 +1507,7 @@
 1. https://github.com/yirano/surveyForm-v1/pull/6
 1. https://github.com/manrajgrover/algorithms-js/pull/59 (Find Divisors)
 1. https://github.com/manrajgrover/algorithms-js/pull/60 (Longest common substring)
-1. 
+1. https://github.com/manrajgrover/algorithms-js/pull/61 (Inverse of first 'n' numbers)
 
 ### Blog Posts
 
