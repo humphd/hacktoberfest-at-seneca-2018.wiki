@@ -1312,6 +1312,7 @@
 1. https://whilenotzero.wordpress.com/2018/10/23/hacktoberfest-pt-3-using-mongodb/
 1. https://whilenotzero.wordpress.com/2018/10/26/hacktoberfest-pt-4-rounding-the-bend/
 1. https://whilenotzero.wordpress.com/2018/10/30/hacktoberfest-pt-5-shell-languages/
+1. https://whilenotzero.wordpress.com/2018/10/31/hacktoberfest-concluding-thoughts/
 
 
 ***
