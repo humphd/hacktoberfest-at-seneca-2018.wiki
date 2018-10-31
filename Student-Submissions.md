@@ -1054,7 +1054,7 @@
 * https://github.com/gitpoint/git-point/issues/439
 * https://github.com/Alheimsins/b5-result-text/issues/14
 * https://github.com/rajibmitra/simple-survey/issues/26
-*
+* https://github.com/rajibmitra/simple-survey/issues/4
 
 ### Pull Requests
 
@@ -1062,15 +1062,15 @@
 2. https://github.com/gitpoint/git-point/pull/834
 3. 
 4. https://github.com/rajibmitra/simple-survey/pull/27
-1. 
+5. 
 
 ### Blog Posts
 
 1. https://wordpress.com/post/hudascoding.wordpress.com/75
 2. https://hudascoding.wordpress.com/2018/10/16/hacktoberfest-so-many-struggles/
-1. 
-1. 
-1. 
+3. 
+4. 
+5. 
 
 
 ***
