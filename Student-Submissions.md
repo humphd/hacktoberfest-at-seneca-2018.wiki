@@ -149,7 +149,7 @@
 *  https://github.com/jsonmc/jsonmc/issues/611
 *  https://github.com/Showndarya/Hacktoberfest/issues/355
 *  https://github.com/nghminh163/hacktoberfun/issues/2
-*
+*  https://github.com/DevNaga/learning/issues/55
 
 ### Pull Requests
 
@@ -157,7 +157,7 @@
 1.  https://github.com/jsonmc/jsonmc/pull/1840
 1.  https://github.com/Showndarya/Hacktoberfest/pull/1591
 1.  https://github.com/nghminh163/hacktoberfun/pull/92
-1. 
+1.  https://github.com/DevNaga/learning/pull/81
 
 ### Blog Posts
 
