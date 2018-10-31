@@ -1776,3 +1776,31 @@
 1. https://osd600rhayes2.blogspot.com/2018/10/adding-simple-radios-ends-in-bot-madness.html
 1. https://osd600rhayes2.blogspot.com/2018/10/documenting-installing-chatencryptor.html
 1. https://osd600rhayes2.blogspot.com/2018/10/fixing-double-import-chatencryptor.html
+
+
+***
+## [@dleung25](https://github.com/dleung25) - Derrick Leung
+
+### Issues
+
+* 
+* 
+* 
+* 
+*
+
+
+### Pull Requests
+
+1. 
+1. 
+1. 
+1. 
+1. 
+### Blog Posts
+
+1.
+1. 
+1. 
+1. 
+1. 
