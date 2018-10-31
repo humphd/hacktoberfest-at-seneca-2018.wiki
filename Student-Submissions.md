@@ -1658,7 +1658,7 @@
 ### Issues
 
 *  https://github.com/DipanshKhandelwal/my-zodiac-sign/issues/11
-*
+*  https://github.com/project-travel-mate/Travel-Mate/issues/534
 *
 *
 *
@@ -1666,7 +1666,7 @@
 ### Pull Requests
 
 1. https://github.com/DipanshKhandelwal/my-zodiac-sign/pull/13
-1. 
+1. https://github.com/project-travel-mate/Travel-Mate/pull/545	
 1. 
 1. 
 1. 
