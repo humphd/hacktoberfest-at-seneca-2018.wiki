@@ -320,7 +320,7 @@
 * [(re-used) appendFile test that reveals bug](https://github.com/filerjs/filer/issues/463). for more info see [here](https://github.com/filerjs/filer/pull/494).
 * [Remove Hard-coded values from TicTacToe game](https://github.com/mattiadg/BoardGames/issues/19)
 * https://github.com/mrhut10/todaysCuriosity/issues/33
-*
+* https://github.com/SyamSundarKirubakaran/Android-Jetpack/issues/7
 *
 
 ### Pull Requests
@@ -336,7 +336,7 @@
 1. [Blog post 1](https://muchtarosd600.home.blog/2018/10/09/hacktoberfest-part-1-osd600/)
 1. [Blog post 2](https://muchtarosd600.home.blog/2018/10/15/hacktoberfest-part-2-osd600/)
 1. https://muchtarosd600.home.blog/2018/10/31/hacktoberfest-part-3-osd600/
-1. https://github.com/SyamSundarKirubakaran/Android-Jetpack/issues/7
+1. 
 1. 
 
 
