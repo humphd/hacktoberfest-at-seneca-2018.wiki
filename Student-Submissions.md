@@ -419,9 +419,9 @@
 
 ### Blog Posts
 
-1. 
-1. 
-1. 
+1. https://nolte96.wordpress.com/2018/10/30/hacktoberfest-contribution-1/
+1. https://nolte96.wordpress.com/2018/10/30/hackoberfest-contribution-2/
+1. https://nolte96.wordpress.com/2018/10/30/hackoberfest-contribution-3/
 1. 
 1. 
 
