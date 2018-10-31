@@ -1159,9 +1159,10 @@
 
 1. http://robplusplus.blogspot.com/2018/10/hacktoberfest-pr-1.html
 1. http://robplusplus.blogspot.com/2018/10/hacktoberfest-pr-2.html
-1. 
-1. 
-1. 
+1. https://robplusplus.blogspot.com/2018/10/hacktoberfest-pr-3.html
+1. https://robplusplus.blogspot.com/2018/10/hacktoberfest-pr-4.html
+1. https://robplusplus.blogspot.com/2018/10/hacktoberfest-pr-5.html
+1. https://robplusplus.blogspot.com/2018/10/hacktoberfest-review.html
 
 
 ***
