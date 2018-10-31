@@ -1250,11 +1250,12 @@
 
 ### Blog Posts
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. https://shreenasopensource.wordpress.com/2018/10/28/hacktoberfest-issue-1/
+2. https://shreenasopensource.wordpress.com/2018/10/28/hacktoberfest-issue-2/
+3. https://shreenasopensource.wordpress.com/2018/10/30/hacktoberfest-issue-3/ 
+4. https://shreenasopensource.wordpress.com/2018/10/31/hacktoberfest-issue-4/ 
+5. https://shreenasopensource.wordpress.com/2018/10/31/hacktoberfest-issue-5/
+6. https://shreenasopensource.wordpress.com/2018/10/31/hacktoberfest-reflection/ 
 
 
 ***
