@@ -936,7 +936,7 @@
 1. https://medium.com/@volodymyrklymenko/hacktoberfest-2-graph-algorithms-implementation-in-swift-aea21c73ed8e
 1. https://medium.com/@volodymyrklymenko/hacktoberfest-3-ios-11-deprecation-warnings-6569df372948
 1. https://medium.com/@volodymyrklymenko/hacktoberfest-4-java-code-cleanup-37b011957bc5
-1. 
+1. https://medium.com/@volodymyrklymenko/hacktoberfest-5-mozilla-add-ons-front-end-873145637eb7
 
 
 ***
