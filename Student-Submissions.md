@@ -1363,7 +1363,7 @@
 3. https://xdtruong.blogspot.com/2018/10/osd600release02-hacktoberfect-post3.html
 4. https://xdtruong.blogspot.com/2018/10/osd600release02-hacktoberfect-post4.html
 5. https://xdtruong.blogspot.com/2018/10/osd600release02-hacktoberfect-post5.html
-6.
+6. https://xdtruong.blogspot.com/2018/10/osd600release02-hacktoberfect-summary.html
 
 ***
 ## [@thanhcng](https://github.com/thanhcng) - Thanh Nguyen
