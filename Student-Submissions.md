@@ -1463,19 +1463,19 @@
 
 ### Issues
 
-*
-*
-*
-*
-*
+* https://github.com/codyogden/killedbygoogle/issues/183
+* https://github.com/petrkle/periodic-table/issues/18
+* https://github.com/ClassicPress/ClassicPress/issues/181
+* https://github.com/freedomofpress/securedrop-sdk/issues/30
+* https://github.com/filerjs/filer/issues/556
 
 ### Pull Requests
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. https://github.com/codyogden/killedbygoogle/pull/154
+1. https://github.com/petrkle/periodic-table/pull/41
+1. https://github.com/ClassicPress/ClassicPress/pull/187
+1. https://github.com/freedomofpress/securedrop-sdk/pull/36
+1. https://github.com/filerjs/filer/pull/557
 
 ### Blog Posts
 
