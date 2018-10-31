@@ -459,8 +459,8 @@
 
 * https://github.com/theelous3/asks/issues/87
 * https://github.com/filerjs/filer/issues/551
-*
-*
+* https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4907
+* https://github.com/cjlcarvalho/crazy-robots/issues/18
 *
 
 ### Pull Requests
@@ -468,7 +468,7 @@
 1. https://github.com/theelous3/asks/pull/88
 1. https://github.com/filerjs/filer/pull/553
 1. 
-1. 
+1. https://github.com/cjlcarvalho/crazy-robots/pull/19
 1. 
 
 ### Blog Posts
