@@ -1706,8 +1706,9 @@
 
 1. https://michaeloveralldps909.blogspot.com/2018/10/sometimes-setup-is-harder-than-change.html
 1. https://michaeloveralldps909.blogspot.com/2018/10/perspective-maintainers-vs-contributors.html
-1.
+1. https://michaeloveralldps909.blogspot.com/2018/10/another-simple-pr.html
 1. https://michaeloveralldps909.blogspot.com/2018/10/ambition-and-value-of-good-repo.html
+1. https://michaeloveralldps909.blogspot.com/2018/10/ensuring-changes-touch-all-relevant.html
 1.
 
 
