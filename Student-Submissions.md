@@ -1066,9 +1066,9 @@
 
 ### Blog Posts
 
-1. https://wordpress.com/post/hudascoding.wordpress.com/75
+1. https://hudascoding.wordpress.com/2018/10/09/hacktoberfest-first-time/
 2. https://hudascoding.wordpress.com/2018/10/16/hacktoberfest-so-many-struggles/
-3. 
+3. https://hudascoding.wordpress.com/2018/10/30/hacktoberfest-non-coding-related/
 4. https://hudascoding.wordpress.com/2018/10/31/hacktoberfest-small-change-but-helpful/
 5. https://hudascoding.wordpress.com/2018/10/31/hacktoberfest-final-of-a-great-beginning/
 
