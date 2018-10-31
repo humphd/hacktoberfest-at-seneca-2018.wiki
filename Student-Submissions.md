@@ -1412,18 +1412,18 @@
 ### Issues
 
 *  https://github.com/listen1/listen1_chrome_extension/issues/173
-*
-*
-*
-*
+*  https://github.com/jsonmc/jsonmc/issues/2607
+*  https://github.com/Asiatik/codezilla/issues/370
+*  https://github.com/salomonelli/best-resume-ever/issues/313
+*  https://github.com/docschina/webpack.js.org/issues/378
 
 ### Pull Requests
 
 1.   https://github.com/listen1/listen1_chrome_extension/pull/174
-1. 
-1. 
-1. 
-1. 
+1.   https://github.com/jsonmc/jsonmc/pull/2613
+1.   https://github.com/Asiatik/codezilla/pull/385
+1.   https://github.com/salomonelli/best-resume-ever/pull/314
+1.   https://github.com/docschina/webpack.js.org/pull/548
 
 ### Blog Posts
 
