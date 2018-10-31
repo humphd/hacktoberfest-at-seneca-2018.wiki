@@ -848,13 +848,11 @@
 ***
 ## [@jkmdev](https://github.com/jkmdev) - Julia McGeoghan
 
-### Issues
-
 * https://github.com/zen-audio-player/zen-audio-player.github.io/issues/293
 * https://github.com/gothinkster/vue-realworld-example-app/issues/69
 * https://github.com/wonderunit/storyboarder/issues/1312
-* ------
-*
+* --N/A--
+* --N/A--
 
 ### Pull Requests
 
@@ -862,7 +860,7 @@
 2. https://github.com/gothinkster/vue-realworld-example-app/pull/72
 3. https://github.com/wonderunit/storyboarder/pull/1416
 4. https://github.com/facebook/jest/pull/7157
-5. 
+5. https://github.com/wonderunit/storyboarder/pull/1428
 
 ### Blog Posts
 
@@ -871,6 +869,7 @@
 3. 
 4. [Strength in Numbers](https://medium.com/@juliakmdev/hacktoberfest-04-strength-in-numbers-ac0db44255b)
 5. 
+
 
 
 ***
