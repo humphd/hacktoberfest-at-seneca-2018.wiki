@@ -307,7 +307,8 @@
 1. [Hacktoberfest -Week Two](https://medium.com/merag/hacktoberfest-week-two-9c0b8f6cb22d)
 1. [Hacktoberfest -Week Three](https://medium.com/ifme/hacktoberfest-week-three-6e11cf5febfc)
 1. [Hacktoberfest - Interlude](https://medium.com/merag/hacktoberfest-interlude-b970d0dffb46)
-1. Hacktoberfest - Week Four
+1. [Hacktoberfest - Week Four](https://medium.com/merag/hacktoberfest-week-four-91954ca87dcf)
+1. [Hacktoberfest Summary](https://medium.com/merag/hactoberfest-2k18-36180a101ee0)
 
 
 ***
