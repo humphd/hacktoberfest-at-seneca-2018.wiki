@@ -1069,7 +1069,7 @@
 1. https://wordpress.com/post/hudascoding.wordpress.com/75
 2. https://hudascoding.wordpress.com/2018/10/16/hacktoberfest-so-many-struggles/
 3. 
-4. 
+4. https://hudascoding.wordpress.com/2018/10/31/hacktoberfest-small-change-but-helpful/
 5. 
 
 
