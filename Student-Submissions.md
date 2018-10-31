@@ -1062,7 +1062,7 @@
 2. https://github.com/gitpoint/git-point/pull/834
 3. 
 4. https://github.com/rajibmitra/simple-survey/pull/27
-5. 
+5. https://github.com/rajibmitra/simple-survey/pull/69
 
 ### Blog Posts
 
