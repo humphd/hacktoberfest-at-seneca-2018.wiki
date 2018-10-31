@@ -261,27 +261,29 @@
 
 ### Issues
 
-* https://github.com/gopalgoel19/gopalgoel19.github.io/issues/3
-* https://github.com/Cutwell/Hacktoberfest-Census/issues/2617
-*
-*
-*
+1. https://github.com/gopalgoel19/gopalgoel19.github.io/issues/3
+2. https://github.com/Cutwell/Hacktoberfest-Census/issues/2617
+3. https://github.com/sudz123/Happy_Hacking/issues/406
+4. https://github.com/zero-to-mastery/Halloween-Hacktoberfest/issues/320
+5. https://github.com/gopalgoel19/gopalgoel19.github.io/issues/30
 
 ### Pull Requests
 
 1. https://github.com/gopalgoel19/gopalgoel19.github.io/pull/8
-1. https://github.com/Cutwell/Hacktoberfest-Census/pull/2619
-1. 
-1. 
-1. 
+2. https://github.com/Cutwell/Hacktoberfest-Census/pull/2619
+3. https://github.com/sudz123/Happy_Hacking/pull/407
+4. https://github.com/zero-to-mastery/Halloween-Hacktoberfest/pull/321
+5. https://github.com/gopalgoel19/gopalgoel19.github.io/pull/33
 
 ### Blog Posts
 
 1. https://markkrutikopensource.wordpress.com/2018/10/09/writing-my-first-readme-file/
-1. https://markkrutikopensource.wordpress.com/2018/10/15/adding-license-file-to-a-github-project/
-1. 
-1. 
-1. 
+2. https://markkrutikopensource.wordpress.com/2018/10/15/adding-license-file-to-a-github-project/
+3. https://markkrutikopensource.wordpress.com/2018/10/31/3rd-bug-fix/
+4. https://markkrutikopensource.wordpress.com/2018/10/31/4th-bug-fix-more-html-fixs/
+5. https://markkrutikopensource.wordpress.com/2018/10/31/5th-bug-fix-recreating-a-website-in-react/
+6. https://markkrutikopensource.wordpress.com/2018/10/31/experience-gained-during-hacktoberfest/
+
 
 
 ***
