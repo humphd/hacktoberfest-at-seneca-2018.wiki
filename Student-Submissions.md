@@ -412,18 +412,19 @@
 ### Pull Requests
 
 1. https://github.com/arrlancore/react-coming-soon-template/pull/20
-1. https://github.com/jsonmc/jsonmc/pull/1220
-1. https://github.com/Remeic/genesia/pull/19
-1. 
-1. 
+2. https://github.com/jsonmc/jsonmc/pull/1220
+3. https://github.com/Remeic/genesia/pull/19
+4. 
+5. 
 
 ### Blog Posts
 
 1. https://nolte96.wordpress.com/2018/10/30/hacktoberfest-contribution-1/
-1. https://nolte96.wordpress.com/2018/10/30/hackoberfest-contribution-2/
-1. https://nolte96.wordpress.com/2018/10/30/hackoberfest-contribution-3/
-1. 
-1. 
+2. https://nolte96.wordpress.com/2018/10/30/hackoberfest-contribution-2/
+3. https://nolte96.wordpress.com/2018/10/30/hackoberfest-contribution-3/
+4. 
+5. 
+6. https://nolte96.wordpress.com/2018/10/31/hackoberfest-summary/
 
 
 ***
