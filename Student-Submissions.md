@@ -1506,7 +1506,7 @@
 1. https://github.com/piyush97/HelloWorld/pull/58 https://github.com/piyush97/HelloWorld/pull/57
 1. https://github.com/yirano/surveyForm-v1/pull/6
 1. https://github.com/manrajgrover/algorithms-js/pull/59 (Find Divisors)
-1. (Longest common substring)
+1. https://github.com/manrajgrover/algorithms-js/pull/60 (Longest common substring)
 1. 
 
 ### Blog Posts
