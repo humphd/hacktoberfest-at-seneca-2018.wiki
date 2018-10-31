@@ -1442,25 +1442,28 @@
 
 * https://github.com/neovim/neovim/issues/8288
 * https://github.com/CleverRaven/Cataclysm-DDA/issues/25236
-*
-*
-*
+* https://github.com/CleverRaven/Cataclysm-DDA/issues/26369
+* https://github.com/CleverRaven/Cataclysm-DDA/issues/25615
+* https://github.com/CleverRaven/Cataclysm-DDA/issues/25209
 
 ### Pull Requests
 
 1. https://github.com/neovim/neovim/pull/9085
 1. https://github.com/CleverRaven/Cataclysm-DDA/pull/26235
-1. 
-1. 
-1. 
+1. https://github.com/CleverRaven/Cataclysm-DDA/pull/26384
+1. https://github.com/CleverRaven/Cataclysm-DDA/pull/26417
+1. https://github.com/CleverRaven/Cataclysm-DDA/pull/26421
+1. https://github.com/CleverRaven/Cataclysm-DDA/pull/26459
 
 ### Blog Posts
 
 1. http://shavedyak.blogspot.com/2018/10/working-with-neovim.html
 1. https://shavedyak.blogspot.com/2018/10/pwning-my-favorite-game.html
-1. 
-1. 
-1. 
+1. https://shavedyak.blogspot.com/2018/10/meet-grinder.html
+1. https://shavedyak.blogspot.com/2018/10/all-about-accuracy.html
+1. https://shavedyak.blogspot.com/2018/10/meat-grinder-hannibal-style.html
+1. https://shavedyak.blogspot.com/2018/10/researching-awl-pike.html
+1. https://shavedyak.blogspot.com/2018/10/the-hectoberfest.html
 
 
 ***
@@ -1777,7 +1780,6 @@
 1. https://osd600rhayes2.blogspot.com/2018/10/adding-simple-radios-ends-in-bot-madness.html
 1. https://osd600rhayes2.blogspot.com/2018/10/documenting-installing-chatencryptor.html
 1. https://osd600rhayes2.blogspot.com/2018/10/fixing-double-import-chatencryptor.html
-1. https://osd600rhayes2.blogspot.com/2018/10/release-02.html
 
 
 ***
