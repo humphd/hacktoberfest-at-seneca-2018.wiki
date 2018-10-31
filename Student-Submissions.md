@@ -878,7 +878,7 @@
 2. [Determining Priorities](https://medium.com/@juliakmdev/determining-priorities-c137ee997c76)
 3. [Gaining Confidence](https://medium.com/@juliakmdev/hacktoberfest-03-gaining-confidence-d59797fa4764)
 4. [Strength in Numbers](https://medium.com/@juliakmdev/hacktoberfest-04-strength-in-numbers-ac0db44255b)
-5. 
+5. [Improving My Toolkit](https://medium.com/@juliakmdev/hacktoberfest-05-improving-my-toolkit-86fcf356df2e)
 
 
 
