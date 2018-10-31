@@ -319,7 +319,7 @@
 
 * [(re-used) appendFile test that reveals bug](https://github.com/filerjs/filer/issues/463). for more info see [here](https://github.com/filerjs/filer/pull/494).
 * [Remove Hard-coded values from TicTacToe game](https://github.com/mattiadg/BoardGames/issues/19)
-*
+* https://github.com/mrhut10/todaysCuriosity/issues/33
 *
 *
 
@@ -327,7 +327,7 @@
 
 1. [Filer appendFile implementation fix](https://github.com/filerjs/filer/pull/546)
 1. [PR for Remove Hard-coded values](https://github.com/mattiadg/BoardGames/pull/24)
-1. 
+1. https://github.com/mrhut10/todaysCuriosity/pull/40
 1. 
 1. 
 
@@ -335,7 +335,7 @@
 
 1. [Blog post 1](https://muchtarosd600.home.blog/2018/10/09/hacktoberfest-part-1-osd600/)
 1. [Blog post 2](https://muchtarosd600.home.blog/2018/10/15/hacktoberfest-part-2-osd600/)
-1. 
+1. https://muchtarosd600.home.blog/2018/10/31/hacktoberfest-part-3-osd600/
 1. 
 1. 
 
