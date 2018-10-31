@@ -403,17 +403,17 @@
 
 ### Issues
 
-*
+* https://github.com/arrlancore/react-coming-soon-template/issues/1
 * https://github.com/jsonmc/jsonmc/issues/1219
-*
+* https://github.com/Remeic/genesia/issues/9
 *
 *
 
 ### Pull Requests
 
-1. 
+1. https://github.com/arrlancore/react-coming-soon-template/pull/20
 1. https://github.com/jsonmc/jsonmc/pull/1220
-1. 
+1. https://github.com/Remeic/genesia/pull/19
 1. 
 1. 
 
