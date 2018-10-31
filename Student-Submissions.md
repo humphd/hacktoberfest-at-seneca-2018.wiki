@@ -1562,6 +1562,7 @@
 1. https://ywpark1.wordpress.com/2018/10/28/hacktoberfest-contribution-3/
 1. https://ywpark1.wordpress.com/2018/10/29/hacktoberfest-contribution-4/
 1. https://ywpark1.wordpress.com/2018/10/30/hacktoberfest-contribution-5/
+1. https://ywpark1.wordpress.com/2018/10/31/hacktoberfest-review/
 
 
 ***
