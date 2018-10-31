@@ -1427,11 +1427,11 @@
 
 ### Blog Posts
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1.  https://medium.com/@xiaochenwang/release-0-2-part-a4bcebe1c6b1 
+1.  https://medium.com/@xiaochenwang/release-0-2-part-2-b8806ddc7112
+1.  https://medium.com/@xiaochenwang/release-0-2-part-3-193a5e62c772
+1.  https://medium.com/@xiaochenwang/release-0-2-part-4-2866d99dd11a
+1.  https://medium.com/@xiaochenwang/release-0-2-part-ccc3bbdfd03a
 
 
 ***
