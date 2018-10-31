@@ -538,6 +538,7 @@
 1. https://brettlarney.wordpress.com/2018/10/28/my-third-contribution/
 1. https://brettlarney.wordpress.com/2018/10/30/my-4th-open-source-contribution/
 1. https://brettlarney.wordpress.com/2018/10/30/my-final-pull-request-for-october/
+1. https://brettlarney.wordpress.com/2018/10/31/hacktoberfest-post-mortem/
 
 
 ***
