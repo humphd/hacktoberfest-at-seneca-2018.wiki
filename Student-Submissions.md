@@ -1495,15 +1495,15 @@
 * https://github.com/piyush97/HelloWorld/issues/5
 * https://github.com/yirano/surveyForm-v1/issues/5
 * https://github.com/manrajgrover/algorithms-js/issues/10 (Find Divisors)
-* https://github.com/manrajgrover/algorithms-js/issues/9 (Shortest Distance by Floyd Warshall)
-* https://github.com/manrajgrover/algorithms-js/issues/9 (Shortest Distance by Dijkstra)
+* https://github.com/manrajgrover/algorithms-js/issues/8 (Longest common substring)
+* 
 
 ### Pull Requests
 
 1. https://github.com/piyush97/HelloWorld/pull/58 https://github.com/piyush97/HelloWorld/pull/57
 1. https://github.com/yirano/surveyForm-v1/pull/6
 1. https://github.com/manrajgrover/algorithms-js/pull/59 (Find Divisors)
-1. 
+1. (Longest common substring)
 1. 
 
 ### Blog Posts
