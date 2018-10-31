@@ -1316,23 +1316,24 @@
 * https://github.com/erxes/erxes/issues/670
 * https://github.com/Asiatik/codezilla/issues/361
 * https://github.com/dipakkr/A-to-Z-Resources-for-Students/issues/451
-*
+* https://github.com/Asiatik/codezilla/issues/372
 
 ### Pull Requests
 
 1. https://github.com/Asiatik/codezilla/pull/168
-1. https://github.com/erxes/erxes/pull/674
-1. https://github.com/Asiatik/codezilla/pull/362
-1. https://github.com/dipakkr/A-to-Z-Resources-for-Students/pull/542
-1. 
+2. https://github.com/erxes/erxes/pull/674
+3. https://github.com/Asiatik/codezilla/pull/362
+4. https://github.com/dipakkr/A-to-Z-Resources-for-Students/pull/542
+5. https://github.com/Asiatik/codezilla/pull/374
 
 ### Blog Posts
 
 1. https://stephentopensource.wordpress.com/2018/10/08/release-0-2-1/
-1. https://stephentopensource.wordpress.com/2018/10/14/release-0-2-2/
-1. https://stephentopensource.wordpress.com/2018/10/22/release-0-2-3/
-1. https://stephentopensource.wordpress.com/2018/10/24/release-0-2-4/
-1. 
+2. https://stephentopensource.wordpress.com/2018/10/14/release-0-2-2/
+3. https://stephentopensource.wordpress.com/2018/10/22/release-0-2-3/
+4. https://stephentopensource.wordpress.com/2018/10/24/release-0-2-4/
+5. https://stephentopensource.wordpress.com/2018/10/31/release-0-2-5/
+6. https://stephentopensource.wordpress.com/2018/10/31/release-0-2-overview
 
 
 ***
