@@ -702,11 +702,12 @@
 
 ### Blog Posts
 
-1. http://dilanguneratne.ddns.net/happy-hacktoberfest-2018/
-2. http://dilanguneratne.ddns.net/hacktoberfect-finder/
+1. http://dilanguneratne.ddns.net/hacktoberfest-part-1-happy-hacktoberfest-2018/
+2. http://dilanguneratne.ddns.net/hacktoberfest-part-2-hacktoberfect-finder/
 3. http://dilanguneratne.ddns.net/hacktoberfest-part-3-ghost/
 4. http://dilanguneratne.ddns.net/hacktoberfest-part-4-openlibrary/
 5. http://dilanguneratne.ddns.net/hacktoberfest-part-5-auth0/
+6. http://dilanguneratne.ddns.net/reflecting-on-hacktoberfest-2018/
 
 
 ***
