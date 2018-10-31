@@ -1784,7 +1784,7 @@
 
 ### Issues
 
-*  (No Issue)
+*  https://github.com/RomchyFCC/GitHub-Practice-For-All/issues/149
 * 
 * 
 * 
@@ -1800,7 +1800,7 @@
 1. 
 ### Blog Posts
 
-1.
+1. https://derrickwhleung.wordpress.com/2018/10/31/hacktoberfest-pr-1-github-practice-for-all
 1. 
 1. 
 1. 
