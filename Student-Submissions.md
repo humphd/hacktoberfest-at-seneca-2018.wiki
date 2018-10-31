@@ -794,6 +794,7 @@
 1.  https://azouprogrammingblog.wordpress.com/2018/10/10/release-0-2-blog-post-3-codezilla/
 1.  https://azouprogrammingblog.wordpress.com/2018/10/13/contributing-to-something-i-use-factorio-cheat-sheet/
 1.  https://azouprogrammingblog.wordpress.com/2018/10/18/release-0-2-part-5-active-forks/
+1.  https://azouprogrammingblog.wordpress.com/2018/10/31/release-0-2-blog-post-6-summary/
 
 
 ***
