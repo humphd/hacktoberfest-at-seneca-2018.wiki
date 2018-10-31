@@ -33,26 +33,26 @@
 ### Issues
 
 * https://github.com/jsonmc/jsonmc/issues/243
+* https://github.com/jsonmc/jsonmc/issues/2505
+* https://github.com/jsonmc/jsonmc/issues/2506
+* https://github.com/jsonmc/jsonmc/issues/2502
 * https://github.com/Microsoft/vscode/issues/58693
-*
-*
-*
 
 ### Pull Requests
 
 1. https://github.com/jsonmc/jsonmc/pull/557
-1. 
-1. 
-1. 
-1. 
+1. https://github.com/jsonmc/jsonmc/pull/2510
+1. https://github.com/jsonmc/jsonmc/pull/2509
+1. https://github.com/jsonmc/jsonmc/pull/2504
+1. https://github.com/Microsoft/vscode-html-languageservice/pull/38
 
 ### Blog Posts
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. https://ahkol.wordpress.com/2018/10/08/the-json-movie-collection/
+1. https://ahkol.wordpress.com/2018/10/31/attempt-then-abandonment/
+1. https://ahkol.wordpress.com/2018/10/31/attempt-then-abandonment/
+1. https://ahkol.wordpress.com/2018/10/31/attempt-then-abandonment/
+1.
 
 
 ***
@@ -1753,7 +1753,7 @@
 * https://github.com/filerjs/filer/issues/467
 * https://github.com/gentlecat/counter/issues/49
 * No Issue
-* No Issue
+*
 
 ### Pull Requests
 
@@ -1761,7 +1761,7 @@
 1. https://github.com/filerjs/filer/pull/485
 1. https://github.com/gentlecat/counter/pull/58
 1. https://github.com/Omkar-Ajnadkar/Hello-World/pull/1260
-1. https://github.com/characterdog/bmi-calculator/pull/14
+1. 
 
 ### Blog Posts
 
@@ -1769,4 +1769,4 @@
 1. https://osd600rhayes2.blogspot.com/2018/09/lab-2-chmod.html
 1. https://osd600rhayes2.blogspot.com/2018/10/the-non-longer-persistant-counter.html
 1. https://osd600rhayes2.blogspot.com/2018/10/learning-xojo.html
-1. https://osd600rhayes2.blogspot.com/2018/10/adding-simple-radios-ends-in-bot-madness.html
+1. 
