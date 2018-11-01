@@ -512,7 +512,7 @@
 1. https://opensource-topics.blogspot.com/2018/10/open-source-contribution-release-023.html
 1. https://opensource-topics.blogspot.com/2018/10/open-source-contribution-release-024.html
 1. https://opensource-topics.blogspot.com/2018/10/open-source-contribution-release-025.html
-1. Summary blog coming soon...
+1. Summary blog: https://opensource-topics.blogspot.com/2018/10/open-source-contribution-release-02.html
 
 
 ***
