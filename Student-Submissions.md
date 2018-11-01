@@ -1661,10 +1661,10 @@
 
 0. https://operationaladam.wordpress.com/2018/10/02/hacktoberfest-diving-into-spooky-code/ 
 1. https://operationaladam.wordpress.com/2018/10/09/hacktoberfest-update/
-2. https://wordpress.com/post/operationaladam.wordpress.com/171
-3. https://wordpress.com/post/operationaladam.wordpress.com/172
-4. https://wordpress.com/post/operationaladam.wordpress.com/174
-5. https://wordpress.com/post/operationaladam.wordpress.com/179
+2. https://operationaladam.wordpress.com/2018/10/31/hacktoberfest-update-2/
+3. https://operationaladam.wordpress.com/2018/10/31/hacktoberfest-update-3/
+4. https://operationaladam.wordpress.com/2018/10/31/hacktoberfest-update-4/
+5. https://operationaladam.wordpress.com/2018/10/31/hacktoberfest-update-5/
 
 
 
