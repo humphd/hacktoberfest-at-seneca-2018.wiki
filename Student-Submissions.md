@@ -739,9 +739,9 @@
 1. http://ruihui.me/OSD600/2018/10/08/first-pull-request-for-hacktoberfest/
 2. http://ruihui.me/OSD600/2018/10/16/pull-request-2/
 3. http://ruihui.me/OSD600/2018/10/31/pull-request-3/
-4. 
-5. 
-
+4. http://ruihui.me/OSD600/2018/10/31/pull-request-4/
+5. http://ruihui.me/OSD600/2018/10/31/pull-request-5/
+6. 
 
 ***
 ## [@itchylol742](https://github.com/itchylol742) - Allan Zou
