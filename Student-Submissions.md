@@ -480,7 +480,7 @@
 ### Blog Posts
 
 1. https://vincent20180916.blogspot.com/2018/10/my-first-hacktoberfest-issuepr.html
-1. 
+1. https://vincent20180916.blogspot.com/2018/10/my-second-hacktoberfest-2018-journey.html
 1. 
 1. 
 1. 
