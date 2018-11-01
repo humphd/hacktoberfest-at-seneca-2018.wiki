@@ -1155,7 +1155,7 @@
 1. https://github.com/Auios/Aurasm/pull/6
 1. https://github.com/Auios/Aurasm/pull/8 
 1. https://github.com/Auios/Aurasm/pull/10
-1. 
+1. https://github.com/PopeSpaceous/Solitary/pull/121
 
 ### Blog Posts
 
