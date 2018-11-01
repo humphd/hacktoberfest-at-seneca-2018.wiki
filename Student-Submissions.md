@@ -1523,11 +1523,11 @@
 
 ### Blog Posts
 
-1. yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab1
-2. yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab2
-3. yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab3
-4. yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab4
-5. yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab5
+1. https://yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab1
+2. https://yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab2
+3. https://yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab3
+4. https://yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab4
+5. https://yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab5
 
 
 ***
