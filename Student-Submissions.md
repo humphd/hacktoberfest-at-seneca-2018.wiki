@@ -1496,7 +1496,7 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 
 1. https://yevseytsevdps909.blogspot.com/2018/10/it-is-beginning-of-hacktoberfest-in.html
 1. https://yevseytsevdps909.blogspot.com/2018/10/hacktoberfest-part-2-2nd-pr-of-release.html
-1. https://yevseytsevdps909.blogspot.com/2018/10/hacktoberfest-part-3-3nd-pr-of-release.html
+1. https://yevseytsevdps909.blogspot.com/2018/11/third-week-of-hacktoberfest-and-third.html
 1. https://yevseytsevdps909.blogspot.com/2018/10/hacktoberfest-part-4-4nd-pr-of-release.html
 1. https://yevseytsevdps909.blogspot.com/2018/10/hacktoberfest-part-5-5nd-pr-of-release.html
 1. https://yevseytsevdps909.blogspot.com/2018/10/hacktoberfest-final-blog-post.html
