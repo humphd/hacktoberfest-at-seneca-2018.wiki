@@ -913,6 +913,7 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 1. https://medium.com/@volodymyrklymenko/hacktoberfest-3-ios-11-deprecation-warnings-6569df372948
 1. https://medium.com/@volodymyrklymenko/hacktoberfest-4-java-code-cleanup-37b011957bc5
 1. https://medium.com/@volodymyrklymenko/hacktoberfest-5-mozilla-add-ons-front-end-873145637eb7
+1. https://medium.com/@volodymyrklymenko/hacktoberfest-2018-summary-3d48843cb39e
 
 
 ***
