@@ -713,7 +713,7 @@
 3. https://wangpansopensource.wordpress.com/2018/10/31/osd600-release-0-2-part-3/ 
 4. https://wangpansopensource.wordpress.com/2018/10/31/osd600-release-0-2-part-4/ 
 5. https://wangpansopensource.wordpress.com/2018/10/31/osd600-release-0-2-part-5/ 
-
+6. https://wangpansopensource.wordpress.com/2018/11/01/hacktoberfest-recap/
 
 ***
 ## [@iblacker](https://github.com/iblacker) - Ruihui Yan
