@@ -1489,7 +1489,7 @@
 
 ### Blog Posts
 
-1. https://wordpress.com/post/yatsenkojulia.wordpress.com/19
+1. https://yatsenkojulia.wordpress.com/2018/11/01/first-pull-request-for-hacktoberfest-2018/
 1. 
 1. 
 1. 
