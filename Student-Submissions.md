@@ -658,34 +658,6 @@
 
 
 ***
-## [@dleung25](https://github.com/dleung25) - Derrick Leung
-
-### Issues
-
-*
-*
-*
-*
-*
-
-### Pull Requests
-
-1. 
-1. 
-1. 
-1. 
-1. 
-
-### Blog Posts
-
-1. 
-1. 
-1. 
-1. 
-1. 
-
-
-***
 ## [@dnguneratne](https://github.com/dnguneratne) - Dilan Guneratne
 
 ### Issues
