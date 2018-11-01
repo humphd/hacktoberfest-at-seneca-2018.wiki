@@ -1489,7 +1489,7 @@
 
 ### Blog Posts
 
-1. 
+1. https://wordpress.com/post/yatsenkojulia.wordpress.com/19
 1. 
 1. 
 1. 
