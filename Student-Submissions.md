@@ -367,9 +367,9 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 
 1. https://pengqu.wordpress.com/2018/10/08/hacktoberfest-at-seneca-2018-1/
 1. https://pengqu.wordpress.com/2018/10/16/hacktoberfest-at-seneca-2018-2/
-1. 
-1. 
-1. 
+1. https://pengqu.wordpress.com/2018/11/01/hacktoberfest-at-seneca-2018-3/
+1. https://pengqu.wordpress.com/2018/11/01/hacktoberfest-at-seneca-2018-4/
+1. https://pengqu.wordpress.com/2018/11/01/hacktoberfest-at-seneca-2018-5/
 
 
 ***
