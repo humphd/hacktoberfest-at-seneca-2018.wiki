@@ -1165,7 +1165,7 @@
 1. https://codingblub.blogspot.com/2018/10/hacktoberfest-blog-2_15.html
 1. https://codingblub.blogspot.com/2018/10/hacktoberfest-blog-4.html
 1. https://codingblub.blogspot.com/2018/10/hacktoberfest-blog-5.html
-
+1. https://codingblub.blogspot.com/2018/10/hacktoberfest-6-recap.html
 
 ***
 ## [@seanprashad](https://github.com/seanprashad) - Sean Prashad
