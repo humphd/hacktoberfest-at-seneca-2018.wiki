@@ -5,26 +5,25 @@
 ### Issues
 
 * https://github.com/lk-geimfari/awesomo/issues/101
-*
-*
-*
-*
+* https://github.com/rustwasm/book/issues/127
+* https://github.com/diesel-rs/diesel/issues/1891
 
 ### Pull Requests
 
 1. https://github.com/lk-geimfari/awesomo/pull/125
 1. https://github.com/dplesca/purehugo/pull/26
 1. https://github.com/rustwasm/book/pull/128
-1. 
-1. 
+1. https://github.com/dplesca/purehugo/pull/28
+1. https://github.com/rustwasm/book/pull/129
 
 ### Blog Posts
 
-1. https://stuartcrust.com/2018/10/hacktoberfest---week-one/
-1. https://stuartcrust.com/2018/10/hacktoberfest---week-two/
-1. https://stuartcrust.com/2018/10/hacktoberfest---week-three/
-1. 
-1. 
+1. https://stuartcrust.com/2018/10/hacktoberfest-week-one/
+1. https://stuartcrust.com/2018/10/hacktoberfest-week-two/
+1. https://stuartcrust.com/2018/10/hacktoberfest-week-three/
+1. https://stuartcrust.com/2018/10/hacktoberfest-week-four/
+1. https://stuartcrust.com/2018/10/hacktoberfest-week-five/
+1. Soon 👀 
 
 
 ***
