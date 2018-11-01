@@ -261,29 +261,27 @@
 
 ### Issues
 
-1. https://github.com/gopalgoel19/gopalgoel19.github.io/issues/3
-2. https://github.com/Cutwell/Hacktoberfest-Census/issues/2617
-3. https://github.com/sudz123/Happy_Hacking/issues/406
-4. https://github.com/zero-to-mastery/Halloween-Hacktoberfest/issues/320
-5. https://github.com/gopalgoel19/gopalgoel19.github.io/issues/30
+* https://github.com/gopalgoel19/gopalgoel19.github.io/issues/3
+* https://github.com/Cutwell/Hacktoberfest-Census/issues/2617
+*
+*
+*
 
 ### Pull Requests
 
 1. https://github.com/gopalgoel19/gopalgoel19.github.io/pull/8
-2. https://github.com/Cutwell/Hacktoberfest-Census/pull/2619
-3. https://github.com/sudz123/Happy_Hacking/pull/407
-4. https://github.com/zero-to-mastery/Halloween-Hacktoberfest/pull/321
-5. https://github.com/gopalgoel19/gopalgoel19.github.io/pull/33
+1. https://github.com/Cutwell/Hacktoberfest-Census/pull/2619
+1. 
+1. 
+1. 
 
 ### Blog Posts
 
 1. https://markkrutikopensource.wordpress.com/2018/10/09/writing-my-first-readme-file/
-2. https://markkrutikopensource.wordpress.com/2018/10/15/adding-license-file-to-a-github-project/
-3. https://markkrutikopensource.wordpress.com/2018/10/31/3rd-bug-fix/
-4. https://markkrutikopensource.wordpress.com/2018/10/31/4th-bug-fix-more-html-fixs/
-5. https://markkrutikopensource.wordpress.com/2018/10/31/5th-bug-fix-recreating-a-website-in-react/
-6. https://markkrutikopensource.wordpress.com/2018/10/31/experience-gained-during-hacktoberfest/
-
+1. https://markkrutikopensource.wordpress.com/2018/10/15/adding-license-file-to-a-github-project/
+1. 
+1. 
+1. 
 
 
 ***
@@ -1175,16 +1173,16 @@
 
 * https://github.com/Auios/Aurasm/issues/2
 * https://github.com/Auios/Aurasm/issues/4
-* 
-*
-*
+* https://github.com/Auios/Aurasm/issues/7
+* https://github.com/Auios/Aurasm/issues/9
+* https://github.com/PopeSpaceous/Solitary/issues/120
 
 ### Pull Requests
 
 1. https://github.com/Auios/Aurasm/pull/3
 1. https://github.com/Auios/Aurasm/pull/6
-1. 
-1. 
+1. https://github.com/Auios/Aurasm/pull/8 
+1. https://github.com/Auios/Aurasm/pull/10
 1. 
 
 ### Blog Posts
@@ -1289,7 +1287,7 @@
 1. https://shawnsblog447499268.wordpress.com/2018/10/16/dps909-0-2-release-pull-request-2/
 1. https://shawnsblog447499268.wordpress.com/2018/10/28/dps909-0-2-release-pull-request-3/
 1. https://shawnsblog447499268.wordpress.com/2018/10/31/dps909-0-2-release-pull-request-4/
-1. https://shawnsblog447499268.wordpress.com/2018/11/01/dps909-0-2-release-pull-request-5/
+1. 
 
 
 ***
@@ -1489,7 +1487,7 @@
 
 ### Blog Posts
 
-1. https://yatsenkojulia.wordpress.com/2018/11/01/first-pull-request-for-hacktoberfest-2018/
+1. 
 1. 
 1. 
 1. 
@@ -1587,27 +1585,27 @@
 
 ### Issues
 
-* https://github.com/xxczaki/xa/issues/6
-* https://github.com/only2dhir/angular6-hide-sidenav-example/issues/1
-* https://github.com/only2dhir/angular6-hide-sidenav-example/issues/1
-* https://github.com/only2dhir/angular6-hide-sidenav-example/issues/1
-* https://github.com/maliksahil/SPFxAngularCLI/issues/12
+*
+*
+*
+*
+*
 
 ### Pull Requests
 
-1. https://github.com/zdong11/xa/pull/1
-1. https://github.com/only2dhir/angular6-hide-sidenav-example/pull/2   
-1. https://github.com/zdong11/angular6-hide-sidenav-example/pull/1
-1. https://github.com/zdong11/angular6-hide-sidenav-example/pull/2
-1. https://github.com/zdong11/SPFxAngularCLI/pull/1
+1. 
+1. 
+1. 
+1. 
+1. 
 
 ### Blog Posts
 
-1. https://wordpress.com/post/zhiboopensource.wordpress.com/40
-1. https://wordpress.com/post/zhiboopensource.wordpress.com/38
-1. https://wordpress.com/post/zhiboopensource.wordpress.com/42
-1. https://wordpress.com/post/zhiboopensource.wordpress.com/44
-1. https://wordpress.com/post/zhiboopensource.wordpress.com/46
+1. 
+1. 
+1. 
+1. 
+1. 
 
 
 ***
@@ -1643,28 +1641,27 @@
 
 ### Issues
 
-* https://github.com/cmangos/issues/issues/1705 
-* https://github.com/docker/docker.github.io/issues/7369
-* https://github.com/cjlcarvalho/crazy-robots/issues/1
+* 
+*
+*
 *
 *
 
 ### Pull Requests
 
 1. https://github.com/cmangos/mangos-tbc/pull/250 
-2. https://github.com/cmangos/mangos-tbc/pull/253
-3. https://github.com/cmangos/mangos-tbc/pull/254
-4. https://github.com/cjlcarvalho/crazy-robots/pull/22
-5. https://github.com/docker/docker.github.io/pull/7603
+1. 
+1. 
+1. 
+1. 
 
 ### Blog Posts
 
-0. https://operationaladam.wordpress.com/2018/10/02/hacktoberfest-diving-into-spooky-code/ 
+1. https://operationaladam.wordpress.com/2018/10/02/hacktoberfest-diving-into-spooky-code/ 
 1. https://operationaladam.wordpress.com/2018/10/09/hacktoberfest-update/
-2. https://operationaladam.wordpress.com/2018/10/31/hacktoberfest-update-2/
-3. https://operationaladam.wordpress.com/2018/10/31/hacktoberfest-update-3/
-4. https://operationaladam.wordpress.com/2018/10/31/hacktoberfest-update-4/
-5. https://operationaladam.wordpress.com/2018/10/31/hacktoberfest-update-5/
+1. 
+1. 
+1. 
 
 
 
