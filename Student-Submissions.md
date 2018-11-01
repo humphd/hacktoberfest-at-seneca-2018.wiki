@@ -1082,7 +1082,7 @@
 1. https://pynnl.blogspot.com/2018/10/hacktoberfest-first-5-pr-part-3.html
 1. https://pynnl.blogspot.com/2018/10/hacktoberfest-first-5-pr-part-4.html
 1. https://pynnl.blogspot.com/2018/10/hacktoberfest-first-5-pr-part-5.html
-
+1. https://pynnl.blogspot.com/2018/10/hacktoberfest-2018-first-5-pr.html
 
 ***
 ## [@qwang135](https://github.com/qwang135) - Qingwen Wang
