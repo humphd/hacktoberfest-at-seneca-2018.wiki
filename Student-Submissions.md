@@ -351,7 +351,7 @@
 * https://github.com/KaisuoLu/ShowTune/issues/2
 * https://github.com/anmolrishi/ProgrammingHub/issues/11
 * https://github.com/KaisuoLu/ShowTune/issues/6
-*
+* https://github.com/KaisuoLu/ShowTune/issues/8
 
 ### Pull Requests
 
@@ -359,7 +359,7 @@
 1. https://github.com/KaisuoLu/ShowTune/pull/5
 1. https://github.com/anmolrishi/ProgrammingHub/pull/60
 1. https://github.com/KaisuoLu/ShowTune/pull/7
-1. 
+1. https://github.com/KaisuoLu/ShowTune/pull/9
 
 ### Blog Posts
 
