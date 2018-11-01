@@ -933,7 +933,7 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 1. https://github.com/SamuelGrave/mussum-ipsum-addon/pull/11
 1. https://github.com/DanRoeSparks/ansible-apachevhosts-nginxlb/pull/11
 1. https://github.com/forestgeo/fgeo.abundance/pull/79
-1. https://github.com/ksandhu16/Quelea/pull/new/issue-45
+1. https://github.com/quelea-projection/Quelea/pull/66
 
 ### Blog Posts
 
