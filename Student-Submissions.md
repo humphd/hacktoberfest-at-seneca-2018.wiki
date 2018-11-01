@@ -1655,25 +1655,25 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 
 *  https://github.com/DipanshKhandelwal/my-zodiac-sign/issues/11
 *  https://github.com/project-travel-mate/Travel-Mate/issues/534
-*
-*
-*
+*  https://github.com/project-travel-mate/Travel-Mate/issues/511
+*  https://github.com/project-travel-mate/Travel-Mate/issues/494
+*  https://github.com/project-travel-mate/Travel-Mate/issues/224
 
 ### Pull Requests
 
 1. https://github.com/DipanshKhandelwal/my-zodiac-sign/pull/13
 1. https://github.com/project-travel-mate/Travel-Mate/pull/545	
-1. 
-1. 
+1. https://github.com/project-travel-mate/Travel-Mate/pull/548
+1. https://github.com/project-travel-mate/Travel-Mate/pull/549
 1. 
 
 ### Blog Posts
 
 1. https://joshuajadulco.wordpress.com/2018/10/09/1st-pr-for-hacktoberfest-2018/ 
-1. 
-1. 
-1. 
-1. 
+1. (Work In Progress)
+1. (Work In Progress)
+1. (Work In Progress)
+1. (Work In Progress)
 
 
 ***
