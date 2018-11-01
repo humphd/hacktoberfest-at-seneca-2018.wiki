@@ -65,7 +65,7 @@
 * Not required for new features 
 * https://github.com/danielgindi/Charts/issues/3480
 * Not required for new features 
-*
+* Not required for new features 
 
 ### Pull Requests
 
@@ -73,15 +73,16 @@
 2. https://github.com/SwifterSwift/SwifterSwift/pull/587
 3. https://github.com/danielgindi/Charts/pull/3709
 4. https://github.com/SwifterSwift/SwifterSwift/pull/598 
-5. 
+5. https://github.com/SwifterSwift/SwifterSwift/pull/599
 
 ### Blog Posts
 
 1. https://medium.com/@alexei.kozachenko/swifterswift-a7db62e51e76
 2. https://medium.com/@alexei.kozachenko/swifterswift-continued-db87072799cf
 3. https://medium.com/@alexei.kozachenko/charts-df0a96ad2475
-4. 
-5. 
+4. https://medium.com/@alexei.kozachenko/encodable-swifterswift-part-3-94bef0dabb16
+5. https://medium.com/@alexei.kozachenko/decodable-more-extensions-for-swifterswift-8a98a53938f6
+6. https://medium.com/@alexei.kozachenko/october-2018-projects-45ed5be57e
 
 
 ***
