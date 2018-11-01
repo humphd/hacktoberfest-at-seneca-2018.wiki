@@ -1567,27 +1567,27 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 
 ### Issues
 
-*
-*
-*
-*
-*
+* https://github.com/xxczaki/xa/issues/6
+* https://github.com/only2dhir/angular6-hide-sidenav-example/issues/1
+* https://github.com/only2dhir/angular6-hide-sidenav-example/issues/1
+* https://github.com/only2dhir/angular6-hide-sidenav-example/issues/1
+* https://github.com/maliksahil/SPFxAngularCLI/issues/12
 
 ### Pull Requests
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. https://github.com/zdong11/xa/pull/1
+1. https://github.com/only2dhir/angular6-hide-sidenav-example/pull/2
+1. https://github.com/zdong11/angular6-hide-sidenav-example/pull/1
+1. https://github.com/zdong11/angular6-hide-sidenav-example/pull/2
+1. https://github.com/zdong11/SPFxAngularCLI/pull/1
 
 ### Blog Posts
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. https://wordpress.com/post/zhiboopensource.wordpress.com/40
+1. https://wordpress.com/post/zhiboopensource.wordpress.com/38
+1. https://wordpress.com/post/zhiboopensource.wordpress.com/42
+1. https://wordpress.com/post/zhiboopensource.wordpress.com/44
+1. https://wordpress.com/post/zhiboopensource.wordpress.com/46
 
 
 ***
