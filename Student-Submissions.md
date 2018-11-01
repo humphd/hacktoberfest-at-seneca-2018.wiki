@@ -827,7 +827,7 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 1. [Date, Times, and Parsers](https://jespiritutech.wordpress.com/2018/10/15/dates-times-and-parsers/)
 1. [SchedulerBot: Update an Event](https://jespiritutech.wordpress.com/2018/10/22/schedulerbot-update-an-event/)
 1. [Down the "Software" Rabbit Hole](https://jespiritutech.wordpress.com/2018/10/30/down-the-software-rabbit-hole/)
-1. 
+1. [Hacktoberfest Is Over!](https://jespiritutech.wordpress.com/2018/11/01/hacktoberfest-is-over/)
 
 
 ***
