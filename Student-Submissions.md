@@ -721,17 +721,17 @@
 
 1. No issue required for editing an existing localization.
 2. https://github.com/poush/H2/issues/28
-*
-*
-*
+3. https://github.com/vimark1/typist/issues/89
+4. https://github.com/vimark1/typist/issues/93
+5. https://github.com/poush/H2/issues/83
 
 ### Pull Requests
 
 1. https://github.com/adobe/brackets/pull/14559
 2. https://github.com/poush/H2/pull/60
-3. 
-4. 
-5. 
+3. https://github.com/vimark1/typist/pull/90
+4. https://github.com/vimark1/typist/pull/94
+5. https://github.com/poush/H2/pull/84
 
 ### Blog Posts
 
