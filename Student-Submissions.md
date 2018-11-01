@@ -1468,7 +1468,7 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 
 1. https://yatsenkojulia.wordpress.com/2018/11/01/first-pull-request-for-hacktoberfest-2018/
 1. https://yatsenkojulia.wordpress.com/2018/11/01/second-pull-request-for-hacktoberfest-2018/
-1. 
+1. https://yatsenkojulia.wordpress.com/2018/11/01/third-pull-request-for-hacktoberfest-2018/
 1. 
 1. 
 
