@@ -1722,9 +1722,10 @@
 
 1. https://mycbprogramming.wordpress.com/2018/10/10/hactoberfest-part-1-osd600/
 1. https://mycbprogramming.wordpress.com/2018/10/15/hactoberfest-part-2-osd-600/
-1. 
-1. 
-1. 
+1. https://mycbprogramming.wordpress.com/2018/10/31/hactoberfest-part-3-osd600/
+1. https://mycbprogramming.wordpress.com/2018/11/01/hactoberfest-part-4-osd-600/
+1. https://mycbprogramming.wordpress.com/2018/11/01/hactoberfest-part-5-osd-600/
+1. https://mycbprogramming.wordpress.com/2018/11/01/hactoberfest-finale/
 
 
 ***
