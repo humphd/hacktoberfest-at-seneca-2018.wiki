@@ -1623,27 +1623,26 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 
 ### Issues
 
-* 
-*
-*
-*
-*
+* https://github.com/cmangos/issues/issues/1705 
+* https://github.com/docker/docker.github.io/issues/7369
+* https://github.com/cjlcarvalho/crazy-robots/issues/1
 
 ### Pull Requests
 
 1. https://github.com/cmangos/mangos-tbc/pull/250 
-1. 
-1. 
-1. 
-1. 
+2. https://github.com/cmangos/mangos-tbc/pull/253
+3. https://github.com/cmangos/mangos-tbc/pull/254
+4. https://github.com/cjlcarvalho/crazy-robots/pull/22
+5. https://github.com/docker/docker.github.io/pull/7603
 
 ### Blog Posts
 
-1. https://operationaladam.wordpress.com/2018/10/02/hacktoberfest-diving-into-spooky-code/ 
+0. https://operationaladam.wordpress.com/2018/10/02/hacktoberfest-diving-into-spooky-code/ 
 1. https://operationaladam.wordpress.com/2018/10/09/hacktoberfest-update/
-1. 
-1. 
-1. 
+2. https://operationaladam.wordpress.com/2018/10/31/hacktoberfest-update-2/
+3. https://operationaladam.wordpress.com/2018/10/31/hacktoberfest-update-3/
+4. https://operationaladam.wordpress.com/2018/10/31/hacktoberfest-update-4/
+5. https://operationaladam.wordpress.com/2018/10/31/hacktoberfest-update-5/
 
 
 
