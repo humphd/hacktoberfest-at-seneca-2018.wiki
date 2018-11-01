@@ -798,6 +798,7 @@
 1. https://medium.com/@jagmeetb/hacktoberfest-week-3-57107c7c7be6
 1. https://medium.com/@jagmeetb/hacktoberfest-week-4-1b193994195
 1. https://medium.com/@jagmeetb/hacktoberfest-week-5-e7a5187ecfae
+1. https://medium.com/@jagmeetb/hacktoberfest-recap-deeb710ffe1d
 
 
 ***
