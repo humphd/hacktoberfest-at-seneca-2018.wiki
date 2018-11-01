@@ -1504,27 +1504,30 @@
 
 ### Issues
 
-*
-*
-*
-*
-*
+
+* https://github.com/jsonmc/jsonmc/issues/2441
+* https://github.com/Showndarya/Hacktoberfest/issues/547
+* https://github.com/naveentata/Sortings-in-different-Languages/issues/35
+* https://github.com/naveentata/Sortings-in-different-Languages/issues/16
+* https://github.com/jsonmc/jsonmc/issues/2697
+
 
 ### Pull Requests
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. https://github.com/jsonmc/jsonmc/pull/2449
+2. https://github.com/Showndarya/Hacktoberfest/pull/1889
+3. https://github.com/naveentata/Sortings-in-different-Languages/pull/74
+4. https://github.com/naveentata/Sortings-in-different-Languages/pull/75
+5. https://github.com/jsonmc/jsonmc/pull/2699
+
 
 ### Blog Posts
 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab1/
+2. yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab2/
+3. yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab3/
+4. yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab4/
+5. yuzhouchen.wordpress.com/2018/10/31/hacktoberfest-2018-lab5/
 
 
 ***
