@@ -742,7 +742,7 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 3. http://ruihui.me/OSD600/2018/10/31/pull-request-3/
 4. http://ruihui.me/OSD600/2018/10/31/pull-request-4/
 5. http://ruihui.me/OSD600/2018/10/31/pull-request-5/
-6. 
+6. http://ruihui.me/OSD600/2018/11/01/hacktoberfest-wrap-up/
 
 ***
 ## [@itchylol742](https://github.com/itchylol742) - Allan Zou
