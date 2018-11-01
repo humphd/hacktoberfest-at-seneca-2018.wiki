@@ -1411,6 +1411,7 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 1.  https://medium.com/@xiaochenwang/release-0-2-part-3-193a5e62c772
 1.  https://medium.com/@xiaochenwang/release-0-2-part-4-2866d99dd11a
 1.  https://medium.com/@xiaochenwang/release-0-2-part-ccc3bbdfd03a
+1.  https://medium.com/@xiaochenwang/osd600-assignment1-final-blog-c59775f34e3d
 
 
 ***
