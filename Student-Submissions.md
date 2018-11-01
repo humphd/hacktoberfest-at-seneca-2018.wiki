@@ -738,7 +738,7 @@
 
 1. http://ruihui.me/OSD600/2018/10/08/first-pull-request-for-hacktoberfest/
 2. http://ruihui.me/OSD600/2018/10/16/pull-request-2/
-3. 
+3. http://ruihui.me/OSD600/2018/10/31/pull-request-3/
 4. 
 5. 
 
