@@ -762,7 +762,7 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 1. https://github.com/30-seconds/30-seconds-of-code/pull/767
 1. https://github.com/30-seconds/30-seconds-of-code/pull/805
 1. https://github.com/Asiatik/codezilla/pull/327
-1. https://github.com/DDDGamer/factorio-cheat-sheet/pull/74
+1. https://github.com/deniszholob/factorio-cheat-sheet/pull/74
 1. https://github.com/techgaun/active-forks/pull/16
 
 ### Blog Posts
