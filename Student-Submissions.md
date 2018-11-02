@@ -1784,13 +1784,13 @@ https://mordax.io/blog/seneca/2018/11/01/Hacktober-End.html
 
 1. https://github.com/RomchyFCC/GitHub-Practice-For-All/pull/162
 1. https://github.com/mupraj10/bollywoodmoviejson/pull/38
-1. 
+1. https://github.com/mupraj10/bollywoodmoviejson/pull/40
 1. 
 1. 
 ### Blog Posts
 
 1. https://derrickwhleung.wordpress.com/2018/10/31/hacktoberfest-pr-1-github-practice-for-all
 1. https://derrickwhleung.wordpress.com/2018/11/02/hacktoberfest-pr-2-bollywoodmoviejson/
-1. 
+1. https://derrickwhleung.wordpress.com/2018/11/02/hacktoberfest-pr-3-bollywoodmoviejson-part-2/
 1. 
 1. 
