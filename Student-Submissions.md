@@ -1775,7 +1775,7 @@ https://mordax.io/blog/seneca/2018/11/01/Hacktober-End.html
 
 * https://github.com/RomchyFCC/GitHub-Practice-For-All/issues/149
 * https://github.com/mupraj10/bollywoodmoviejson/issues/32 (https://github.com/mupraj10/bollywoodmoviejson/issues/37)
-* 
+* https://github.com/mupraj10/bollywoodmoviejson/issues/39
 * 
 *
 
@@ -1790,7 +1790,7 @@ https://mordax.io/blog/seneca/2018/11/01/Hacktober-End.html
 ### Blog Posts
 
 1. https://derrickwhleung.wordpress.com/2018/10/31/hacktoberfest-pr-1-github-practice-for-all
-1. 
+1. https://derrickwhleung.wordpress.com/2018/11/02/hacktoberfest-pr-2-bollywoodmoviejson/
 1. 
 1. 
 1. 
