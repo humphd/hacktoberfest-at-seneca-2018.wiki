@@ -23,7 +23,7 @@
 1. https://stuartcrust.com/2018/10/hacktoberfest-week-three/
 1. https://stuartcrust.com/2018/10/hacktoberfest-week-four/
 1. https://stuartcrust.com/2018/10/hacktoberfest-week-five/
-1. Soon 👀 
+1. https://stuartcrust.com/2018/11/hacktoberfest-a-month-of-open-source/
 
 
 ***
