@@ -973,6 +973,8 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 1. https://mordax.io/blog/seneca/2018/10/15/Logic-cleanup.html
 1. https://mordax.io/blog/seneca/2018/10/15/Logic-cleanup.html //2 in 1 post
 
+### Conclusion post  
+https://mordax.io/blog/seneca/2018/11/01/Hacktober-End.html
 
 ***
 ## [@mphan6](https://github.com/mphan6) - Matthew Phan
