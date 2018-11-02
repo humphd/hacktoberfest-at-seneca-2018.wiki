@@ -1668,7 +1668,7 @@ https://mordax.io/blog/seneca/2018/11/01/Hacktober-End.html
 1. https://github.com/project-travel-mate/Travel-Mate/pull/545	
 1. https://github.com/project-travel-mate/Travel-Mate/pull/548
 1. https://github.com/project-travel-mate/Travel-Mate/pull/549
-1. 
+1. https://github.com/project-travel-mate/Travel-Mate/pull/550
 
 ### Blog Posts
 
