@@ -882,9 +882,9 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 
 1. https://medium.com/@jrkong.hfd/first-hacktoberfest-pr-from-docker-to-a-readme-edit-8d6821b2f628
 1. https://medium.com/@jrkong.hfd/hacktoberfest-pr-2-updating-travis-cis-github-check-report-c16bdde50a73
-1. 
-1. 
-1. 
+1. https://medium.com/@jrkong.hfd/updating-coin-logic-for-a-python-mario-clone-c440059466b4
+1. https://medium.com/@jrkong.hfd/fixing-an-url-edge-case-in-vs-codes-terminal-f17c34777a07
+1. https://medium.com/@jrkong.hfd/my-first-hacktoberfest-takeaways-61af6842010e
 
 
 ***
