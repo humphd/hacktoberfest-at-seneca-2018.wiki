@@ -1677,7 +1677,7 @@ https://mordax.io/blog/seneca/2018/11/01/Hacktober-End.html
 1. https://joshuajadulco.wordpress.com/2018/11/01/3rd-pr-for-hacktoberfest/
 1. https://joshuajadulco.wordpress.com/2018/11/02/4th-pr-for-hacktoberfest/
 1. https://joshuajadulco.wordpress.com/2018/11/02/5th-pr-for-hacktoberfest/
-1. (WIP)
+1. https://joshuajadulco.wordpress.com/2018/11/02/hacktoberfest-prs-afterthoughts/ 
 
 
 ***
