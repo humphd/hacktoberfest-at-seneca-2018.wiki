@@ -985,7 +985,7 @@ https://mordax.io/blog/seneca/2018/11/01/Hacktober-End.html
 * https://github.com/Showndarya/Hacktoberfest/issues/337
 * https://github.com/30-seconds/30-seconds-of-code/issues/833
 * https://github.com/TheBastionBot/Bastion/issues/118
-* https://github.com/rgehan/hacktoberfest-2k18-katas
+* https://github.com/rgehan/hacktoberfest-2k18-katas/issues/1008
 * https://github.com/danilowoz/create-vue-content-loader/issues/1
 * https://github.com/SwitchbladeBot/switchblade/issues/396
 
@@ -1003,7 +1003,8 @@ https://mordax.io/blog/seneca/2018/11/01/Hacktober-End.html
 2. https://medium.com/@matt.t.phan/hacktoberfest-pt-2-92dab4ec3654 (I posted this last week, but it was missing)
 3. https://medium.com/@matt.t.phan/hacktoberfest-pt-3-4a2e3017c56
 4. https://medium.com/@matt.t.phan/hacktoberfest-pt-4-203d29b72485 
-1. 
+5.
+6. https://medium.com/@matt.t.phan/hacktoberfest-conclusion-4622786706e8
 
 
 ***
