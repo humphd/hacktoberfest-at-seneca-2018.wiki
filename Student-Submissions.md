@@ -601,7 +601,7 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 1. https://coreyjames.me/2018/10/30/hacktoberfest-adding-sound-and-images-to-a-react-app/
 1. https://coreyjames.me/2018/10/30/hacktoberfest-bug-fixes-and-styling-in-nodechat-app/
 1. https://coreyjames.me/2018/10/30/hacktoberfest-added-user-is-typing-feature-using-react-and-socketio/
-
+1. https://coreyjames.me/2018/11/05/hacktoberfest-2018-my-experience/
 
 ***
 ## [@danielbogomazov](https://github.com/danielbogomazov) - Daniel Bogomazov
