@@ -1798,3 +1798,4 @@ https://mordax.io/blog/seneca/2018/11/01/Hacktober-End.html
 1. https://derrickwhleung.wordpress.com/2018/11/02/hacktoberfest-pr-3-bollywoodmoviejson-part-2/
 1. https://derrickwhleung.wordpress.com/2018/11/04/hacktoberfest-pr-4-bollywoodmoviejson-part-3/
 1. https://derrickwhleung.wordpress.com/2018/11/04/hacktoberfest-pr-5-closing-bollywoodmoviejson-and-other-repositories/
+1. https://derrickwhleung.wordpress.com/2018/11/04/hacktoberfest-conclusion/
