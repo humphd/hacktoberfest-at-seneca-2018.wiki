@@ -1776,10 +1776,11 @@ https://mordax.io/blog/seneca/2018/11/01/Hacktober-End.html
 ### Issues
 
 * https://github.com/RomchyFCC/GitHub-Practice-For-All/issues/149
-* https://github.com/mupraj10/bollywoodmoviejson/issues/32 (https://github.com/mupraj10/bollywoodmoviejson/issues/37)
+* https://github.com/mupraj10/bollywoodmoviejson/issues/32 
+* https://github.com/mupraj10/bollywoodmoviejson/issues/37
 * https://github.com/mupraj10/bollywoodmoviejson/issues/39
-* https://github.com/mupraj10/bollywoodmoviejson/issues/43, https://github.com/mupraj10/bollywoodmoviejson/issues/44
-*
+* https://github.com/mupraj10/bollywoodmoviejson/issues/43
+* https://github.com/mupraj10/bollywoodmoviejson/issues/44
 
 
 ### Pull Requests
@@ -1788,11 +1789,11 @@ https://mordax.io/blog/seneca/2018/11/01/Hacktober-End.html
 1. https://github.com/mupraj10/bollywoodmoviejson/pull/38
 1. https://github.com/mupraj10/bollywoodmoviejson/pull/40
 1. https://github.com/mupraj10/bollywoodmoviejson/pull/45
-1. 
+1. https://github.com/mupraj10/bollywoodmoviejson/pull/46
 ### Blog Posts
 
 1. https://derrickwhleung.wordpress.com/2018/10/31/hacktoberfest-pr-1-github-practice-for-all
 1. https://derrickwhleung.wordpress.com/2018/11/02/hacktoberfest-pr-2-bollywoodmoviejson/
 1. https://derrickwhleung.wordpress.com/2018/11/02/hacktoberfest-pr-3-bollywoodmoviejson-part-2/
-1. 
-1. 
+1. https://derrickwhleung.wordpress.com/2018/11/04/hacktoberfest-pr-4-bollywoodmoviejson-part-3/
+1. https://derrickwhleung.wordpress.com/2018/11/04/hacktoberfest-pr-5-closing-bollywoodmoviejson-and-other-repositories/
