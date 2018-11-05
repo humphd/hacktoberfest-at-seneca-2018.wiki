@@ -1778,7 +1778,7 @@ https://mordax.io/blog/seneca/2018/11/01/Hacktober-End.html
 * https://github.com/RomchyFCC/GitHub-Practice-For-All/issues/149
 * https://github.com/mupraj10/bollywoodmoviejson/issues/32 (https://github.com/mupraj10/bollywoodmoviejson/issues/37)
 * https://github.com/mupraj10/bollywoodmoviejson/issues/39
-* 
+* https://github.com/mupraj10/bollywoodmoviejson/issues/43, https://github.com/mupraj10/bollywoodmoviejson/issues/44
 *
 
 
@@ -1787,7 +1787,7 @@ https://mordax.io/blog/seneca/2018/11/01/Hacktober-End.html
 1. https://github.com/RomchyFCC/GitHub-Practice-For-All/pull/162
 1. https://github.com/mupraj10/bollywoodmoviejson/pull/38
 1. https://github.com/mupraj10/bollywoodmoviejson/pull/40
-1. 
+1. https://github.com/mupraj10/bollywoodmoviejson/pull/45
 1. 
 ### Blog Posts
 
