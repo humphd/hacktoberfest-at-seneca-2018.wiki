@@ -488,6 +488,7 @@ Final blog post: https://muchtarosd600.home.blog/2018/11/01/hacktoberfest-retros
 1. https://vincent20180916.blogspot.com/2018/10/my-third-hacktoberfest-2018-journey.html
 1. https://vincent20180916.blogspot.com/2018/10/my-third-hacktoberfest-2018-journey_31.html
 1. https://vincent20180916.blogspot.com/2018/10/my-fifth-hacktoberfest-2018-journey.html
+1. https://vincent20180916.blogspot.com/2018/11/my-hacktoberfest-2018-journey-reflection.html
 
 ***
 ## [@alexander-ponomaroff](https://github.com/alexander-ponomaroff) - Alexander Ponomaroff
