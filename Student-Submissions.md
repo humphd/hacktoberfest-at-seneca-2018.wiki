@@ -1476,8 +1476,7 @@ https://mordax.io/blog/seneca/2018/11/01/Hacktober-End.html
 1. https://yatsenkojulia.wordpress.com/2018/11/01/second-pull-request-for-hacktoberfest-2018/
 1. https://yatsenkojulia.wordpress.com/2018/11/01/third-pull-request-for-hacktoberfest-2018/
 1. https://yatsenkojulia.wordpress.com/2018/11/01/fourth-pull-request-for-hacktoberfest-2018/
-1. 
-
+1. https://yatsenkojulia.wordpress.com/2018/11/06/fifth-pull-request-for-hacktoberfest-2018/
 
 ***
 ## [@yevseytsev](https://github.com/yevseytsev) - Andriy Yevseytsev
