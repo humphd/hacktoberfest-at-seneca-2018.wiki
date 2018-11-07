@@ -196,6 +196,7 @@
 1. https://stevenleopensourceblog.wordpress.com/2018/10/11/osd600-release-0-2/ (under week three subheading)
 1. https://stevenleopensourceblog.wordpress.com/2018/10/11/osd600-release-0-2/ (under week four subheading)
 1. https://stevenleopensourceblog.wordpress.com/2018/10/11/osd600-release-0-2/ (under week five subheading)(wip)
+1. https://stevenleopensourceblog.wordpress.com/2018/11/06/hacktoberfest-review/
 
 
 ***
